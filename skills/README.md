@@ -3,17 +3,15 @@
 [2026/04/20, meng shao @shao__meng, 世界上所有 Skills 本质上可以归纳为四类: 设计、技术、管理和身体 ](https://x.com/shao__meng/status/2046026766503092242)
 
 
-# 1Skills 清单
+# 📊 1 图表与可视化
 -------
 
-## 📊 1.1 图表与可视化
+## 1.1 excalidraw
 -------
 
-### 1.1.1 excalidraw
--------
 
-| 技能名称 | 开源地址 | 简要描述 | 安装方式 |
-|:-------:|:------:|:-------:|:-------:|
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [`excalidraw-diagram-generator`](https://skills.sh/github/awesome-copilot/excalidraw-diagram-generator) | [`awesome-copilot/skills/excalidraw-diagram-generator`](https://github.com/github/awesome-copilot/tree/main/skills/excalidraw-diagram-generator) | 从自然语言描述生成 `Excalidraw` 图表, 支持流程图、关系图、思维导图和系统架构图. | `npx skills add https://github.com/github/awesome-copilot --skill excalidraw-diagram-generator` |
 | [`excalidraw-diagram`](https://skills.sh/axtonliu/axton-obsidian-visual-skills/excalidraw-diagram) | [`axtonliu/axton-obsidian-visual-skills`](https://github.com/axtonliu/axton-obsidian-visual-skills) | 从文本内容生成 Excalidraw 图表, 支持三种输出模式(Obsidian、Standard、Animated). | `npx skills add https://github.com/axtonliu/axton-obsidian-visual-skills --skill excalidraw-diagram` |
 | [`excalidraw`](https://skills.sh/davila7/claude-code-templates/excalidraw) | [`davila7/claude-code-templates`](https://github.com/davila7/claude-code-templates) | `Excalidraw` 文件操作代理, 通过子代理委托防止上下文耗尽. | `npx skills add https://github.com/davila7/claude-code-templates --skill excalidraw` |
@@ -22,17 +20,27 @@
 | [`bruc3van/bruce-drawio`](https://github.com/bruc3van/bruce-drawio) | [`bruc3van/bruce-drawio`](https://github.com/bruc3van/bruce-drawio) | 图表生成技能, 适用于 OpenClaw. 用自然语言生成流程图、架构图等, 并发回文件给你. | NA |
 | [](https://github.com/liujuntao123/smart-excalidraw-next) |
 | [](https://github.com/kostyay/pi-k-excalidraw) |
+| 手绘白板风格技术讲解视频生成器 | [goatbroai/whiteboard-video](https://github.com/goatbroai/whiteboard-video) | [2026/09/24, Simon聊AI @HanZhang415188, Codex + Excalidraw 带你一句话出片: 手绘白板风格视频, 不露脸、不剪辑、高质感](https://x.com/HanZhang415188/status/2103030353174630574) 这篇讲的是作者如何用 Codex + Excalidraw 搭一套"一句话出片"的手绘白板视频流水线: 输入一行选题, 自动产出 1080p 成片、横竖封面、发布稿和资料来源, 全程不露脸、不剪辑. 文章分三块——白板形式的优劣与运营判断(先写定位、一期只答一问、开场别留白纸、数字先查再写、每平台单写文案、守住红线); Skill 的七步流程(查证→先写旁白后配画面→Logo/贴纸/漫画像→画场景看静帧→封面→渲染验收→发布稿); 以及几条写死的规矩: 字幕区与水印区是禁区、不变的写进配置、scenes.js 是唯一手写源. 核心观点是: 制作被压到一分钟, 账号比拼的只剩选题与判断. | Codex, Claude Code | ⭐ | 5 |
+| Excalidraw CLI | [excalidraw/cli](https://github.com/excalidraw/cli) | Excalidraw CLI 已发布! 登录您的 Excalidraw+ 账户, 或使用本地文件. |
 
-### 1.1.2 draw-io
+
+## 1.2 draw-io
 -------
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [`drawio`](https://skills.sh/bahayonghang/drawio-skills/drawio) | [`bahayonghang/drawio-skills`](https://github.com/bahayonghang/drawio-skills) | AI 驱动的 Draw.io 图表生成, 支持设计系统、实时浏览器预览. | `npx skills add https://github.com/bahayonghang/drawio-skills --skill drawio` |
-| [](https://github.com/Agents365-ai/drawio-skill) |
-| [](https://github.com/DayuanJiang/next-ai-draw-io) |
+| [](https://github.com/Agents365-ai/drawio-skill) | 架构图半年没更新了? 别再打开 http://draw.io 手动画一下午了. 最近看到个 drawio-skill, 直接让 AI 帮你生成 http://Draw.io 图, 连代码库、Terraform、K8s 配置都能反推架构图. |
 
-### 1.1.3 mermaid
+几个比较实用的点:
+1️⃣ UML、时序图、网络拓扑、泳道图等 11 种模板
+2️⃣ 生成的是可编辑源文件, 不是只能看的图片
+3️⃣ 支持 PNG、SVG、PDF 导出
+4️⃣ 内置 1 万+官方图形, AI、云服务这些素材也有
+| [](https://github.com/DayuanJiang/next-ai-draw-io) |
+| [](https://github.com/pmlaowangba-lab/drawio-generator) |
+
+## 1.3 mermaid
 -------
 
 
@@ -45,15 +53,17 @@
 | [`okooo5km/beautiful-mermaid-cli`](https://github.com/okooo5km/beautiful-mermaid-cli) | [`okooo5km/beautiful-mermaid-cli`](https://github.com/okooo5km/beautiful-mermaid-cli) | 通过命令行渲染美人鱼图, 使用 beautiful-mermaid, 以漂亮的 SVG/PNG/ASCII 形式呈现. | NA |
 
 
-### 1.1.4 paper-framework-figure-studio-pro
+## 1.4 paper-framework-figure-studio-pro
 -------
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [](https://github.com/c-narcissus/paper-framework-figure-studio-pro) | 250 |
 
-### 1.1.5 科研绘图
+## 1.5 科研绘图
 -------
+
+[2026/10/24, riba2534 @riba2534, Opus 5.5 的牛逼之处, 画这种技术架构图基本都是无需任何画图 Skill 直出, 文档写得多的人自然知道含金量有多少. 在几年前, 我一度以为资深的研发和初级的研发的竞争力, 就是因为资深的研发文档里的图画得好.](https://x.com/riba2534/status/2113983972409856266)
 
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
@@ -61,16 +71,27 @@
 | NA | [](https://github.com/Haojae/scipilot-figure-skill) | 原来科研画图的瓶颈不在工具, 而在决策——手上一堆数据, 不知道用什么图讲清结论.
 这个项目直接把“先思考后绘制”做成了8步流程: 先剖析数据类型和样本量, 按论证目标推荐图型, n<10的均值柱会被主动拦截, 再按期刊规范渲染.
 v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看图例遮挡和灰度可读性, 发现后回改直到通过. 画图的正确顺序被重新定义了.  | 391 |
+| [](https://github.com/yjz211/vivid-figures-skill) | 264 |
+| [](https://github.com/dream-rec/dreampaper) | 252 |
+| [](https://github.com/ChenLiu-1996/figures4papers) | 做科研画论文图, 从此不必每次都从 Matplotlib 配色开始折腾了. figures4papers 这款论文绘图 Skill, 专给 Codex、Claude Code、Cursor 使用. 把数据丢进去, 柱状图、折线图、雷达图、趋势图这些论文级图表, 它直接就能给你生成出来.  |
 
 
-### 1.1.6 其他绘图
+## 1.6 手绘风格
+-------
+
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
+| 手绘风格与排版图型提示词库(Hand-drawn Style & Layout Prompter) | [yang0/handraw-style](https://github.com/yang0/handraw-style) | 本项目整理了 001–274 种手绘风格 与 118 种排版图型(社媒卡、信息图、漫画分镜). 不管是做小红书爆款图文、公众号题图、知识科普长图, 还是绘制多格叙事条漫, 你都不需要背诵复杂的画风术语, 也不需要费心构思版面结构——只要选定风格编号与排版编号, 告诉 AI 你想表现的主题, 就能立即获得经过实测验证的中英双语生图提示词, 直接复制到支持生图的 AI 工具中出图. | Claude Code | ⭐ | 2,836 |
+
+
+## 1.6 其他绘图
 -------
 
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [`yofine/skills/blueprinter`](https://skills.sh/yofine/skills/blueprinter) | [`yofine/skills`](https://github.com/yofine/skills) | 按照"平面工程蓝图"风格指南, 使用 HTML/CSS 生成技术图表. | `npx skills add https://github.com/yofine/skills --skill blueprinter` |
-| [`yizhiyanhua-ai/fireworks-tech-graph`](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 专为 Claude Code 打造的技术图生成 Skill, 一句话就能出图, 效果直接起飞: ✅ 自动识别图类型, ✅ 智能语义形状 + 颜色编码(流程蓝、控制橙、数据绿…)✅ 支持玻璃态、Neon 等高级风格✅ 高清 SVG + PNG 一键导出 8 种图类型 + 5 种视觉风格, AI/Agent 常见 Pattern 全覆盖！ |
-| [`architecture-diagram`](https://skills.sh/cocoon-ai/architecture-diagram-generator/architecture-diagram) | [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) |
+| [`yizhiyanhua-ai/fireworks-tech-graph`](https://github.com/yizhiyanhua-ai/fireworks-tech-graph) | 专为 Claude Code 打造的技术图生成 Skill, 一句话就能出图, 效果直接起飞: ✅ 自动识别图类型, ✅ 智能语义形状 + 颜色编码(流程蓝、控制橙、数据绿…)✅ 支持玻璃态、Neon 等高级风格✅ 高清 SVG + PNG 一键导出 8 种图类型 + 5 种视觉风格, AI/Agent 常见 Pattern 全覆盖！ | ⭐⭐ | 2,295 |
+| [`architecture-diagram`](https://skills.sh/cocoon-ai/architecture-diagram-generator/architecture-diagram) | [Cocoon-AI/architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | ⭐⭐⭐⭐ | 2,295 |
 | NA | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 让 Claude 用自然语言描述生成精美的架构图、流程图、时序图、数据流图和状态生命周期图, 支持深色/浅色主题切换和多种图片格式导出, 基于 Cocoon-AI 的 architecture-diagram-generator fork 重写而成. 用户只需用大白话描述系统架构或流程, Claude 就会生成一个单文件 HTML, 内含精细渲染的技术图. |
 | [ZeroZ-lab/gmdiagram]()
 | [](https://github.com/openclaw/skills/tree/main/skills/matthewyin/diagram-generator)
@@ -82,9 +103,13 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [](https://pixelpoint.io/skills/animate-text) |
 | [](antvis/chart-visualization-skills) | 一个数据分析 skills 交互式图表仪表盘. 不用手动画图, 不用先整理成复杂 BI 看板, 不用写一堆前端代码, 直接把 Excel 数据发给 agent, 就能自动生成: 经营仪表盘, 趋势图, 渠道关系图, 透视表, KPI 卡片, 信息图, 数据叙事报告, 交互式图表仪表盘. |
 | [](https://github.com/oh-my-mermaid/oh-my-mermaid)
-| 岚叔动态架构图 | [cclank/lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) | [岚叔 @LufzzLiz](https://x.com/LufzzLiz/status/2070440720394256403) 的动态架构图 Skill, 实现原理: 把文章或架构内容先压缩成一份结构化 JSON spec, 再由本地 Python + Pillow 渲染出黑底手绘风格的 PNG、GIF 和可编辑的 Excalidraw JSON. |
+| 岚叔动态架构图 | [cclank/lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram) | [岚叔 @LufzzLiz](https://x.com/LufzzLiz/status/2070440720394256403) 的动态架构图 Skill, 实现原理: 把文章或架构内容先压缩成一份结构化 JSON spec, 再由本地 Python + Pillow 渲染出黑底手绘风格的 PNG、GIF 和可编辑的 Excalidraw JSON. | ⭐⭐⭐⭐ | 582 |
+| [](https://github.com/bybit-exchange/svg-diagram) | 写技术文档让 Claude Code 顺手配张架构图, 出来的 SVG 经常会存在一些连线、字体问题. svg-diagram 这个 Agent Skill, 给 Agent 定了一套画图的规矩, 框的高度按字号算, 连线拐弯只走曲线, 箭头离目标框留 11 像素. 配一个零依赖的检查器, 读的是最终 SVG 文件, 12 项检查覆盖转义、留白、字体、重叠和配色, 报错直接写明「边距 11, 应为 20 到 25」 | 283 |
+| [](https://github.com/lilyzhng/chalkboarding) |
+| [](https://github.com/caru-ini/stack-diagram) |
+| [](https://github.com/nilbuild/stick-scene) |
 
-## 2 🌐 浏览器自动化
+# 2 🌐 浏览器自动化
 -------
 
 
@@ -93,10 +118,10 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [`agent-browser`](https://skills.sh/vercel-labs/agent-browser/agent-browser) | [`vercel-labs/agent-browser`](https://github.com/vercel-labs/agent-browser) | 浏览器自动化 CLI, 用于 AI agents 与网站交互、导航、填写表单、截图、提取数据. | `npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser` |
 | [](https://github.com/anysearch-ai/anysearch-skill) |
 
-## 🔧 代码与开发工具
+# 3 🔧 基础代码与开发工具
 -------
 
-### 代码提交
+## 3.1 代码提交
 -------
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
@@ -105,7 +130,7 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [`gh-stack`](https://github.github.com/gh-stack) | 将大型变更拆分成小型、可审查的拉取请求, 这些请求相互构建——结合原生 GitHub 支持和 gh stack CLI. |
 
 
-### 代码检视
+## 3.1 代码检视
 -------
 
 
@@ -123,17 +148,17 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [](https://github.com/amElnagdy/guard-skills) |
 | [](https://github.com/hyhmrright/brooks-lint) |
 | [](https://github.com/alibaba/open-code-review) | 7,438 |
+| [](https://github.com/sgl-project/sglang-omni/blob/main/.claude/skills/code-review/coding-style.md) | [2026/11/20, 扣子是谁呀 @owmio39659, 分享 sglang 赵晨阳治理开源社区 AI slop 、垃圾冗余代码的终极杀器【代码独裁者】, 用一个 skill分析出代码的坏习惯并杀掉, 核心点如下: ](https://x.com/owmio39659/status/2123594972125659470)
 
-
-### 代码重构
+## 3.3 代码重构
 -------
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [`simplify`](https://skills.sh/brianlovin/claude-config/simplify) | simplify 是一款代码专业简化与优化技能, 核心定位为「代码清晰度专家」, 专注于在完全保留代码原有功能的前提下, 按照项目标准化规范优化代码的结构、命名、格式, 提升代码的可读性、一致性和可维护性, 拒绝过度精简的「炫技式」代码, 适配开发全流程的代码优化、规范统一需求, 目前已在 opencode、GitHub Copilot、gemini-cli 等主流开发工具中落地. | `npx skills add https://github.com/brianlovin/claude-config --skill simplify` |
+| [](https://github.com/lencx/skills) | 整个代码库进行系统性的架构降熵、规范化归一、模块解耦和复杂度治理, 将其逐步演进为一个高度规整、极易理解、极易维护、适合大量 Agent 并行开发的工程系统. [Keel 是一个给编码 Agent 用的架构 Skill](https://x.com/lencx_/status/2126485811264934335), 可以做架构决策、评审已有方案和治理长期演进中的边界漂移. 遇到模块职责、接口契约、依赖方向或状态归属的问题, Keel 会先明确谁负责、谁能拍板、按什么标准判断, 再找可能改变结论的证据. 影响小、容易撤回的选择, 简短比较就够. 涉及公开接口或持久化数据时, 就把兼容、迁移和恢复的条件说清楚. |
 
-
-### 代码分析
+## 3.4 代码分析
 ------
 
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
@@ -141,9 +166,9 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [yzddmr6/repo-analyzer](https://github.com/yzddmr6/repo-analyzer) |
 | [KieranGao/general-readme-skill](https://github.com/KieranGao/general-readme-skill) |
 | improve | [shadcn/improve](https://github.com/shadcn/improve) | 负责审计任何代码库并为其他代理编写实现计划. 这个想法是: 用你最有能力的模型来完成智能积累——理解代码库、 判断什么值得做、编写规范——然后把执行交给更便宜的模型. 这个技能本身从未实现任何东西. 计划就是产品. | ALL | ⭐ | 5,022 |
+| "反向 grill-me"| [](https://github.com/Mola-maker/knowledge_alignment) | [2026/11/28, lihua chen @molamaker11, 写了一个折磨自己的skill, 类似于反向的grill me. 让ai在你彻底理解它改了什么之前动不了😂](https://x.com/molamaker11/status/2126598098097250403)在 AI 完成代码后强制开发者解释因果链, 对抗黑盒知识债. 它想解决的问题是: AI 很快能写出 LSM-tree、限流器、并发队列之类的代码, 但开发者自己未必真懂; 一旦 review 或线上出问题, 就没人能解释、调试、背锅. AI 写完代码之后, 反过来“拷问”开发者, 直到开发者能用自己的话解释清楚; 解释不清就记录为 Knowledge Debt.  |
 
-
-### HandOff
+## 3.5 HandOff
 -------
 
 
@@ -154,7 +179,7 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [](https://github.com/limin112/branchnew) | [2026/06/09, 实践哥MinLi @MinLiBuilds, 一个 skill 成为 TOP 1% Context 管理大师, 比官方好用 100x 的 /fork](https://x.com/MinLiBuilds/status/2064326837971595509) |
 | handoff | [dazuiba/handoff](https://github.com/dazuiba/handoff) | 在 Claude Code / Codex 会话中直接把任务委托给 DeepSeek 或其他模型, 它最典型的用法是让 Claude 负责规划和审阅、DeepSeek 负责执行, 省钱的同时不损失战力.  DeepSeek 成跑腿的了. | NA | ⭐ | 65 |
 
-### HTML
+## 3.6 HTML
 -------
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
@@ -162,24 +187,33 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [plannotator/effective-html](https://github.com/plannotator/effective-html) |
 
 
-### 领域开发
--------
-
-
-#### Linux
+## 3.7 Linux
 -------
 
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [](https://github.com/bitoranges/owlwatch)
+| [](https://github.com/livialima/linuxupskillchallenge) |
 
-#### 内核开发
+## 3.8 内核开发
 -------
 
-| 技能名称 | 开源地址 | 简要描述 | 安装方式 |
-|:-------:|:------:|:-------:|:-------:|
-| [lore-mirror](https://github.com/pengdonglin137/lore-mirror/tree/master/docs/skills) | [pengdonglin137/lore-mirror](https://github.com/pengdonglin137/lore-mirror) | `lore-mirror`: 搜索内核邮件列表 API — inbox 发现、搜索语法、邮件/线程读取<br>`kernel-dev`: 内核开发辅助 — 代码阅读、特性演进、补丁回移 (backport)、动态跟踪. |
+几个做的不错的内核日报
+
+[LFL Linux 内核前线见闻录](https://www.linuxfrontline.cn/?start=0&per=6)
+
+
+### 3.8.1 一些内核相关的 skills
+-------
+
+#### 3.8.1.2 内核特性开发
+-------
+
+
+
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [linux-kernel-development](https://github.com/oywjun/opencode-skills/tree/main/skills/linux-kernel-development) |
 | [h0x0er/ebpf-skill](https://github.com/h0x0er/ebpf-skill) | [h0x0er/ebpf-skill](https://github.com/h0x0er/ebpf-skill) | [An eBPF skill for coding agents](https://www.reddit.com/r/eBPF/comments/1sjd34d/an_ebpf_skill_for_coding_agents/)
 | [ebpf](https://skills.sh/mohitmishra786/low-level-dev-skills/ebpf) | [mohitmishra786/low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) | 内核 eBPF 开发指导 | `npx skills add https://github.com/mohitmishra786/low-level-dev-skills --skill ebpf` |
@@ -188,7 +222,41 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [ebpf-observability](https://skills.sh/bagelhole/devops-security-agent-skills/ebpf-observability) | [bagelhole/devops-security-agent-skills](https://github.com/bagelhole/devops-security-agent-skills) | 内核 eBPF 开发指导 | `npx skills add https://github.com/bagelhole/devops-security-agent-skills --skill ebpf-observability` |
 | [rust-ebpf](https://skills.sh/huiali/rust-skills/rust-ebpf) | [huiali/rust-skills](https://github.com/huiali/rust-skills) | rust 的内核 eBPF 开发指导| `npx skills add https://github.com/huiali/rust-skills --skill rust-ebpf` |
 | [](https://github.com/happydog-intj/luban-skill/blob/master/skills/linux-kernel.skill/SKILL.md) | Linux 内核编码风格 Skill. 蒸馏自 Linux 内核源码、Documentation/process/coding-style.rst、 Linus Torvalds 的代码审查邮件(LKML)、Greg KH 的贡献者指南.  触发词: 「Linux 内核风格」「像内核一样写 C」「kernel style」「写底层 C」.  适用: 系统级 C 代码、驱动、嵌入式、底层库开发. |
+| Kernel Dev | [tzussman/kernel-dev-skill](https://github.com/tzussman/kernel-dev-skill) | 一个 Claude Code 插件(市场), 捆绑 Linux 内核开发工作流程的技能. 提供了 4+ Skill, 通过 b4 向邮件列表提交补丁或者拉取邮件列表的补丁; git-bisect 提供非交互式 git 二分, 配合 vng 启动测试进行内核回归; git-rebase 提供 git reword, squash/fixup, reorder 等操作; virtme-ng 通过 vng 在内核虚拟机中启动和执行命令; | Claude Code | ⭐ | 1 |
+
+#### 3.8.1.1 补丁分析
+-------
+
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
+| [lore-mirror](https://github.com/pengdonglin137/lore-mirror/tree/master/docs/skills) | [pengdonglin137/lore-mirror](https://github.com/pengdonglin137/lore-mirror) | `lore-mirror`: 搜索内核邮件列表 API — inbox 发现、搜索语法、邮件/线程读取<br>`kernel-dev`: 内核开发辅助 — 代码阅读、特性演进、补丁回移 (backport)、动态跟踪. |
+| 华为 openEuler 内核大佬谢秀奇的 Skill 集合 | [xiexiuqi/my-public-skills](https://gitee.com/xiexiuqi/my-public-skills) | 华为 openEuler 内核大佬谢秀奇的 Skill 集合, 提供 linux-kernel-analyzer: Linux 内核性能分析专家, linux-performance-insights: Linux 性能洞察 - 自动化性能日报, openeuler-kernel-pr-reporter: openEuler 内核 PR 报告生成, openeuler-kernel-reviewer: openEuler 内核代码审查专家. kernel-sig-meeting-manager: openEuler Kernel SIG 双周例会全周期管理助手. |
+| | [](https://github.com/tamnd/kernel-index) |
+| | [](https://github.com/jlelli/claude-kernel-reviews) |
+| | [](https://github.com/masoncl/review-prompts) | 提供 `/kreview`, `/kdebug`, `/kverify` |
+| | [](https://github.com/higebu/skills) | [linux-kernel-patch-reviewer](https://mcpmarket.com/zh/tools/skills/linux-kernel-patch-reviewer) 该技能通过专门的两阶段流水线自动化复杂的 Linux 内核补丁审查过程. 它启动四个并发子代理, 用于分析格式化、代码质量、样式合规性(与 checkpatch.pl 集成)和安全漏洞的补丁. 在并行分析之后, 维护者级别的代理会综合所有发现, 给出最终结论——Acked-by、Needs v2 或 NAK. 对于内核开发者来说, 这个工具是必不可少的, 他们希望在向 Linux 内核邮件列表(LKML)提交补丁前发现回归、样式错误或安全漏洞. |
+| NVIDIA AI 辅助开发 | [NVIDIA/boro](https://github.com/NVIDIA/boro) | [Boro: NVIDIA 面向 AI 辅助 Linux 内核开发的开源项目](http://www.linuxeden.com/a/165848), [2026/10/09, phoronix, Boro: NVIDIA's Open-Source Effort For AI-Assisted Linux Kernel Development](https://www.phoronix.com/news/NVIDIA-Boro-Linux-Kernel-AI) | ALL | ⭐ | 41 |
+
+### 3.8.2 一些内核相关的 MCP
+-------
+
+### 3.8.3 邮件列表跟踪
+-------
+
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
+| Linux Kernel Weekly Reports | [miniLQ/linux-kernel-weekly](https://github.com/miniLQ/linux-kernel-weekly) | 一个 Agent, 自动爬取 lore.kernel.org 最近一周的邮件列表, 使用 AI 分析问题类型、严重程度和修复方案, 生成一周的周刊. 自动化生成的 Linux 内核开发周刊, 追踪最新的内核开发动态、补丁讨论和重要更新. |
+| LKML-BOT: Linux 内核邮件列表智能监控机器 | [hust-open-atom-club/lkml-bot](https://github.com/hust-open-atom-club/lkml-bot) | [官网](https://hust.openatom.club/projects/lkml-bot). LKML-BOT 是一款基于 NoneBot 2 框架构建的智能邮件列表监控机器人, 专为 Linux 内核开发者和开源社区成员量身定制. 支持①多平台实时推送; ② 智能 PATCH 系列识别; ③ 灵活的过滤规则系统 |
+| Kernel Digest (LKML Dashboard) | [EArakoni/OSH](https://github.com/EArakoni/OSH) | [官网](https://devpost.com/software/kernel-digest-lkml-dashboard). Linux 内核邮件列表(LKML)仪表盘: 由 AI 驱动的 Linux 内核补丁摘要. 每天阅读 3 小时邮件(600+封邮件)缩短至 15 分钟, 释放内核开发权. |
+| NA | [PTracer A Linux Kernel Patch Trace Bot](https://arxiv.org/abs/1903.03610v1) | 持续监控 Linux 主线 Git, 自动标记 bug 修复补丁, 输出每日补丁风险清单, 适合集成进日报 Agent 做安全 / 稳定性维度分析. |
+| Sashiko — Linux 基金会开源 Kernel Patch AI Review Agent | [sashiko-dev/sashiko](https://github.com/sashiko-dev/sashiko) | Sashiko, 专为 LKML 补丁设计的 Agentic Code Review Agent, 监控 `lore.kernel.org`, 抓取补丁, 内置多阶段内核专属审查协议, 支持 Gemini/Claude/Ollama, 有 CLI + Web UI. 借助 [masoncl/review-prompts](https://github.com/masoncl/review-prompts) 完成内核补丁 review. 核心能力: 7×24 小时实时监听 lore.kernel.org LKML 所有新提交补丁; 9 阶段 AI 代码审查流水线, 识别隐藏 bug、安全缺陷、规范问题; 内置完整 LKML 邮件解析、补丁 diff 抽取、子系统分类逻辑; 可二次开发: 增加每日数据聚合模块, 自动汇总 24 小时所有补丁生成日报; 优势: 工业级成熟项目, Google 内核团队生产环境运行; 支持 Rust/C 内核双解析; Apache2.0 开源协议. 官网 [sashiko.dev](https://sashiko.dev). 参见社区报道 [2026/03/17, Introduce Sashiko (agentic review of Linux kernel changes)](https://lore.kernel.org/all/7ia4o6kmpj5s.fsf@castle.c.googlers.com) |
+| [](https://atomgit.com/osperf/osperf.cn) | [Linux 内核性能日报](https://osperf.cn/reports/kernel-daily/2026/08/2026-08-05) |
+| [](https://github.com/kernel-patches/vmtest) |
 | [](https://atomgit.com/linux-dev/CVE-Agent) | Linux 内核 CVE 修复补丁自动回合 Agent |
+
+
+| [](https://github.com/kworkflow/patch-hub) |
+| [](https://github.com/sjp38/hackermail)
 
 
 #### ANDROID
@@ -218,12 +286,12 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 -------
 
 
+
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [`humanizer-zh`](https://skills.sh/op7418/humanizer-zh/humanizer-zh) | [`op7418/humanizer-zh`](https://github.com/op7418/humanizer-zh) | 去除中文文本中的 AI 生成痕迹, 使文本听起来更自然、更像人类书写. | `npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh` |
 | [`humanizer`](https://skills.sh/softaworks/agent-toolkit/humanizer) | [`softaworks/agent-toolkit`](https://github.com/softaworks/agent-toolkit) | 去除文本中的 AI 生成痕迹, 使文本听起来更自然、更像人类书写. | `npx skills add https://github.com/softaworks/agent-toolkit --skill humanizer` |
 | [stop-slop](https://skills.sh/hardikpandya/stop-slop/stop-slop) | [`hardikpandya/stop-slop`](https://github.com/hardikpandya/stop-slop) | 系统性消除 AI 写作中刻板、模板化的表达模式(被称为 Slop), 让 AI 生成的文本摆脱机器感, 更贴近人类自然、真实的写作风格, 同时也能指导人类作者规避同类写作陋习, 提升文本质量. | `npx skills add https://github.com/hardikpandya/stop-slop --skill stop-slop` |
-| [`translate-book`](https://github.com/deusyu/translate-book) | [`deusyu/translate-book`](https://github.com/deusyu/translate-book) | 整本书全自动翻译工具, 支持 PDF、DOCX、EPUB 等格式, 使用并行子代理处理长文本, 支持断点续译, 翻译完可一键导出带目录的 HTML、Word、EPUB、打印版 PDF.  | `git clone https://github.com/deusyu/translate-book.git && cd translate-book && npm install`
 | [`geekjourneyx/md2wechat-skill`](https://github.com/geekjourneyx/md2wechat-skill) | [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | 用 Markdown 写公众号文章, 像发朋友圈一样简单 | NA |
 | [`Fenng/tech-doc-style-chinese`](https://github.com/Fenng/tech-doc-style-chinese) | [`Fenng/tech-doc-style-chinese`](https://github.com/Fenng/tech-doc-style-chinese) | 本项目只是一份面向中文技术文档、产品文案与界面文案的写作 Skill. 这份 Skill 的目标很明确: 中文技术写作应更克制、更准确、更易读. 不追求宣传感, 也不试图把所有内容都写成统一模板, 而是聚焦几类高频问题. |
 | [](https://github.com/luoling8192/technical-writing) |
@@ -235,7 +303,11 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | 写稿 Agent | [dongbeixiaohuo/writing-agent](https://github.com/dongbeixiaohuo/writing-agent) | 280 |
 | | [](https://github.com/Hello-SimpleAI/chatgpt-comparison-detection) | 1,382 |
 | De-AI Prompt Enhancer & Writer Booster SKILL | [](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL) | 452 |
-
+| [](https://github.com/Pluviobyte/rnskill) | 参见 [2026/07/05, 雪踏乌云 @Pluvio9yte, 开源史上最强去AI味Skill- [人话.skill]](https://x.com/Pluvio9yte/status/2073597713409863793).  作者耗时十余小时实测十款热门去 AI 味 Skill, 开源自制「人话.skill」. 实测发现工具用途差异极大, 并非都适配中文技术稿. 其中 3 款适配改稿、2 款适合拆解规则、2 款负责长期写作风格定制, 剩余 3 款侧重 AI 文本检测、简易提示词、前端设计, 和文字去 AI 化无关. 作者不单一选用工具, 而是提取各项目规则自制自查清单, 规避 AI 典型句式、防止专业术语被改写、平衡句子节奏. 实测最优适配模型为 Opus4.6, GPT 系列效果较差, 文末预告后续分享该 Skill 详细用法与 AI 短视频生产流程. [2026/07/05, 雪踏乌云 @Pluvio9yte, 开源史上最强去AI味Skill- [人话.skill]](https://x.com/Pluvio9yte/status/2073597713409863793) | NA | ⭐ | 335 |
+| 公文写作 DNA | [](https://github.com/larashero3-dotcom/lieflat-gongwen) | 通过102万字语料提炼的公文写作 skill, 把公文写作风格变成可测量、可验收的量化数据 |
+| 一个基于 283 万字语料统计的去 AI 味 | [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) | [2026/11/05, 躺在废墟里 Lieflat @lieflat_3, 跑完520万字和50万次判断, 我做了可能是全网最硬核的「去AI味」Skill. ](https://x.com/lieflat_3/status/2118355780474937831) |
+| [](https://github.com/AIScientists-Dev/academic-humanizer) | 专门给学术写作“去 AI 味”的开源 Skill: Academic Humanizer. 它不是简单删除“此外、值得注意的是”这些高频词, 而是从六层检查论文: 常见AI句式、学术写作中的空泛表达、必要的学术规范、论点与证据是否匹配、个人与目标期刊的语言风格, 以及基金申请书的特殊写法. |
+| [](https://github.com/Dodaios/ste80-humanizer) | 最近一直在琢磨怎么给 AI 写的内容去掉 AI 味, ste80-humanizer 这个 Skill 的思路, 我觉得比单纯删词聪明一些. 它分两遍改. 第一遍按维基百科整理的 26 种 AI 写作痕迹清掉套话, 第二遍借 Karpathy 提过的方法, 把句子往航空维修手册那套简明英语靠八成. 改写时每个事实都保留, 数字不动, 原文前后矛盾的地方还会标出来. 作者的测试里, 不装这个 Skill 直接改, 模型编了一句引言, 还把「40+ 客户」改成了「40 来个」. Claude Code、Codex、Cursor 都能装, 中文稿也能用, 只是英文专用的词表那部分不生效.  |
 
 ### PPT
 -------
@@ -259,6 +331,14 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 
 [2026/06/26, 柴郡🔔｜Crypto+AI Plus @0xCheshire, 转发一下 B 站博主的锐评 PPT skills: ](https://x.com/0xCheshire/status/2070323205177548827)
 
+[2026/09/29, 最佳 Codex 与 Claude Code PPT Skills (2026)](https://agentskillshub.top/best/ppt-presentation), 生成幻灯片与演示的 AI 技能——HTML deck、麦肯锡风 PPTX、图优先 PPT、营销幻灯.
+
+[2026/11/17, Tintycke @Tynric_carter, 办公室 Skill 从夯到拉(纯主观)](https://x.com/Tynric_carter/status/2122546747457335787) 讲 PPT 类, Word 文档类, Excel 与财务类, PDF 类, 会议纪要类, 邮件类, 日程待办类, 简历类, 翻译与本地化类, 视觉与演示素材类等按照"夯爆了, 顶级, 人上人, NPC, 拉完了"进行了排名.
+
+[2026/11/25, 裴同学 @LucasPei181034, 2小时AI直出一套PPT课件，效果惊艳](https://x.com/LucasPei181034/status/2125488507166884194) AI 做 PPT 两月大升级: 告别“文生图再转可编辑”的繁琐——旧方案字体错位、背景涂抹、阴影残留，后期调校耗时。新方案直出原生可编辑PPT，四步搞定：投喂资料→AI搭框架→定风格→一键生成。文字格式精准、画面干净，连过渡动画节奏都恰到好处。2小时产出惊艳课件，从“曲线救国”到“一步到位”，彻底解放排版精力。完整实操与工具拆解见AI原创虚拟课程，扫码了解。
+
+
+
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [`pptx`](https://skills.sh/anthropics/skills/pptx) | [`anthropics/skills`](https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md) | Anthropic 旗下 Claude Skills 体系的 PPTX 处理技能, 借助 [python markitdown 库](https://pypi.org/project/markitdown) 封装了 PPTX 读取、编辑、从零创建的脚本指令, 同时提供专业的 PPT 设计规范和严格的内容/视觉质检流程, 让大模型可标准化制作、处理 PPTX 文件. | `npx skills add https://github.com/anthropics/skills --skill pptx` |
@@ -280,7 +360,18 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [](https://github.com/zarazhangrui/beautiful-html-templates) |
 | [](https://github.com/GordenSun/GordenSuperPPTSkills) |
 | [](https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/presentation/presentation-structure/SKILL.md)
+| DashiAI PPT Skill · 大师 PPT / 网页 PPT / 可编辑 PPTX | [](https://github.com/chuspeeism/dashiAI-ppt-skill) | 1,753 |
+| [](https://github.com/crazyykhllc-bit/CyberPPT) |
+| 生成和美化可编辑原生 PPT 的 Agent Skill | [zhouwei713/luobo-ppt](https://github.com/zhouwei713/luobo-ppt) | [2026/09/29, zhouluobo @zhouluobo WorkBuddy里的神仙skill, 直接帮我实现了PPT自由. ](https://x.com/zhouluobo/status/2104859645823103245), [2026/10/09, zhouluobo @zhouluobo, 国庆假期我花了 1.9 亿 Token 攒了一个 PPT skill, 开源了](https://x.com/zhouluobo/status/2108446526452244658) | ALL | ⭐ | 105 |
+| [](https://github.com/brycewang-stanford/many-ppt-skills) | 值得知道的 AI 幻灯片 Skill 全在这一页, 并排对比 —— 让你挑对一个, 然后接着干活. 在图库里看中哪张, 照 60 秒做出同款 三步走, 就能做出你自己的那一份. 收录 227 个 skill, 其中 39 个人工读过 · 合计 303,918 star · HTML 路线 83 个 · PPTX 路线 79 个 · 双路线 25 个 |
 
+
+### Excel
+-------
+
+| 技能名称 | 开源地址 | 简要描述 | 安装方式 |
+|:-------:|:------:|:-------:|:-------:|
+| [](https://github.com/sbroenne/mcp-server-excel)
 
 ### 视频创作
 -------
@@ -295,7 +386,8 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
-| [](https://github.com/kepano/obsidian-skills) | 配合 [Obsidian 微信读书 插件](https://github.com/zhaohongxuan/obsidian-weread-plugin)
+| [](https://github.com/kepano/obsidian-skills) | 配合 [Obsidian 微信读书 插件](https://github.com/zhaohongxuan/obsidian-weread-plugin) |
+| [](https://github.com/obsidianmd/obsidian-skills) |
 
 ### 英语
 -------
@@ -334,6 +426,10 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 -------
 
 
+[2026/06/05, 花叔 @AlchainHust, 做完女娲和达尔文skill, 我发现自己缺的最后一块Skill拼图: MetaSkill](https://x.com/AlchainHust/status/2062699252913221707), [OpenSquilla 的 Meta-Skill Authoring Guide](https://github.com/opensquilla/opensquilla/blob/main/docs/authoring/meta-skills.md) 完成女娲、达尔文两套技能工具后, 作者又继续补齐了 AI 技能体系缺失的 MetaSkill 环节. 女娲负责生成单个技能, 达尔文实现技能自动迭代优化, 但海量技能难以自主串联, 复杂任务仍需手动编排流程, 成为核心短板. 作者从 [OpenSquilla](https://github.com/opensquilla/opensquilla) 这个 AGENT 看到了答案, 把「组织」这件事做进 agent 的底座, 让它自己来, 而不是等我一条条配. 从 1.0 的智能路由到 3.0 的 [MetaSkill](https://github.com/opensquilla/opensquilla/blob/main/docs/authoring/meta-skills.md), 走的都是「卷 Harness 不卷模型」这一条路. 1.0 智能路由可本地判定任务难度, 跨厂商自动匹配高低成本模型, 显著节省 token 开销; 3.0 MetaSkill 能自动读取本地全部技能, 依靠自然语言生成带执行流程、安全校验的复合工作流, 让 AI 自主编排任务.
+
+[2026/06/12, 歸藏(guizang.ai) @op7418, 万字长文: 做了些爆款 Skills 以后, 我对 Skills 的看法](https://x.com/op7418/status/2065232309310427565) 当下大众仅将 Agent 视作聊天工具, 实则它会拉大用户能力差距, 而 Skill 可弥合该鸿沟. Skill 是封装专家流程、审美与工具调用的可复用能力单元, 区别于易复制、难落地的单纯提示词, 依托 “轻运行层、厚能力包” 架构, 搭配测试与失败约束持续迭代. 设计类 Skill 核心是把专业审美转化为模型执行规则, 稳定输出质量. Skill 分发需图文案例、社区评价加持, GitHub 适合底层托管, 社交平台用于种草传播. 其边界将拓展至浏览器、硬件、游戏等场景, 人工沉淀与机器自动沉淀互为补充. Skill 生命周期源于真实业务需求, 经打磨、分发、反馈迭代形成复利, 是 Agent 时代稀缺的可商用能力载体.
+
 ### Skills 查找
 -------
 
@@ -344,9 +440,11 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 ### Skills 创建
 -------
 
-[2026/05/15, 金尘马 @jinchenma_ai, 你都不知道自己的经验有多值钱！一行代码不用写, 三招把你日常的工作沉淀为skill. ](https://x.com/jinchenma_ai/status/2055266758735671703)
+[2026/05/15, 金尘马 @jinchenma_ai, 你都不知道自己的经验有多值钱！一行代码不用写, 三招把你日常的工作沉淀为skill.](https://x.com/jinchenma_ai/status/2055266758735671703)
 
-[2026/06/18, Mr Panda @PandaTalk8, 如何沉淀 SKILL: 把重复劳动变成可复用的能力 ](https://x.com/PandaTalk8/status/2067534592416915618)
+[2026/06/18, Mr Panda @PandaTalk8, 如何沉淀 SKILL: 把重复劳动变成可复用的能力](https://x.com/PandaTalk8/status/2067534592416915618)
+
+[2026/06/30, Louis Wei @LouisWeiiii, AI Agent 的 skill 怎么写——从 prompt 到 skill 的完整教程](https://x.com/LouisWeiiii/status/2071900848737960287)
 
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
@@ -360,8 +458,10 @@ v2.1还加了出图后的视觉自检闭环: 程序查缺字裁切, AI读图看�
 | [](https://github.com/Romanescu11/hermes-skill-factory) |
 | [](https://clawhub.ai/lifenglei/duange-zero-skill) | [程序员端哥 @duange6099, 那我写个零基础skill得了, 对skill-creator增强交互sop,这样以后更方便批量产出skill了, 说干就干, 然后就有了duange-
 zero-skill](https://x.com/duange6099/status/2058553267089719393)
-| YAO(Yielding AI Outcomes) Meta Skills | [](https://github.com/yaojingang/yao-meta-skill) | 姚金刚老师把元Skill(yao-meta-skill), 把一次性 Prompt 变成可运营的技能资产. 把 AI Agent 的技能开发, 从「写 prompt」真正升级成了「工程化」. 它不是又一个 prompt 工具, 而是完整的 Skill OS:<br>1. 用平台无关的 Skill IR, 把意图、触发条件、输入输出、边界、证据要求固化成语义合约<br>2. 一键编译输出到 OpenAI、Claude、Cursor、VS Code 等多目标<br>3. 内置 Output Eval Lab + Review Studio 2.0, 做证据驱动的发布门禁与盲评<br>4. 全生命周期治理: adoption drift 追踪、权限探针、操作手册、持续迭代闭环;<br>核心理念直击当前最大痛点: 「The goal is not to generate more prompt text, but to produce reusable AI assets and real operational outcomes.」 从 1.0 的「把工作流打包」进化到 2.0 的「建一个技能、测一个技能、包一个技能、管一个技能」. 想把你团队里反复出现的决策流程、研究流程、内容生成流程, 变成真正可复用、可传承、可审计的 Agent 能力？这个项目就是那套方法论 + 工具链. [2.0升级方案](https://doc.laoyao.cn/unyyhc), [2.0与1.0的对比报告](https://doc.laoyao.cn/l3lkgm) | NA | ⭐ | 1,537 |
-| writing-great-skills | [writing-great-skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-great-skills) | [2026/07/01, meng shao @shao__meng, `/writing-great-skills` @mattpocockuk 的新 Skill, 教咱们用最少但最有行为牵引力的结构, 把 Skill 写成能稳定触发、分层加载、清楚完成、持续删减的“可预测工作流”. ](https://x.com/shao__meng/status/2072126769986220157) 1. Skill 的根本目标是过程可预测; 2. 触发方式有成本权衡; 它区分两类 Skill: Model-invoked: 模型能自动发现并调用. User-invoked: 只有用户点名才会触发; 3. description 是触发器, 不是简介; 4. 信息层级决定 Skill 是否清爽; 它提出一个三层结构: · SKILL.md 中的步骤: 模型必须按顺序做的事. SKILL.md 的参考: 模型运行时需要随手查看的规则、定义、事实. 外部参考文件: 只在特定场景需要加载的材料. 5. 每个步骤都要有完成标准, 它特别强调 completion criterion. 一个步骤不能只写“分析清楚”“完成检查”这种模糊目标, 而要让模型能判断“是否已经完成”. 6. 拆分 Skill 不是为了整洁, 而是为了控制注意力什么时候拆？7. leading word 是压缩行为的关键词;  | 152,211 |
+| YAO(Yielding AI Outcomes) Meta Skills | [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) | 姚金刚老师把元Skill(yao-meta-skill), 把一次性 Prompt 变成可运营的技能资产. 把 AI Agent 的技能开发, 从「写 prompt」真正升级成了「工程化」. 它不是又一个 prompt 工具, 而是完整的 Skill OS:<br>1. 用平台无关的 Skill IR, 把意图、触发条件、输入输出、边界、证据要求固化成语义合约<br>2. 一键编译输出到 OpenAI、Claude、Cursor、VS Code 等多目标<br>3. 内置 Output Eval Lab + Review Studio 2.0, 做证据驱动的发布门禁与盲评<br>4. 全生命周期治理: adoption drift 追踪、权限探针、操作手册、持续迭代闭环;<br>核心理念直击当前最大痛点: 「The goal is not to generate more prompt text, but to produce reusable AI assets and real operational outcomes.」 从 1.0 的「把工作流打包」进化到 2.0 的「建一个技能、测一个技能、包一个技能、管一个技能」. 想把你团队里反复出现的决策流程、研究流程、内容生成流程, 变成真正可复用、可传承、可审计的 Agent 能力？这个项目就是那套方法论 + 工具链. [2.0升级方案](https://doc.laoyao.cn/unyyhc), [2.0与1.0的对比报告](https://doc.laoyao.cn/l3lkgm) | NA | ⭐ | 1,537 |
+| writing-great-skills | [writing-great-skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-great-skills) | [2026/07/01, meng shao @shao__meng, `/writing-great-skills` @mattpocockuk 的新 Skill, 教咱们用最少但最有行为牵引力的结构, 把 Skill 写成能稳定触发、分层加载、清楚完成、持续删减的“可预测工作流”. ](https://x.com/shao__meng/status/2072126769986220157) 1. Skill 的根本目标是过程可预测; 2. 触发方式有成本权衡; 它区分两类 Skill: Model-invoked: 模型能自动发现并调用. User-invoked: 只有用户点名才会触发; 3. description 是触发器, 不是简介; 4. 信息层级决定 Skill 是否清爽; 它提出一个三层结构: · SKILL.md 中的步骤: 模型必须按顺序做的事. SKILL.md 的参考: 模型运行时需要随手查看的规则、定义、事实. 外部参考文件: 只在特定场景需要加载的材料. 5. 每个步骤都要有完成标准, 它特别强调 completion criterion. 一个步骤不能只写"分析清楚", 完成检查"这种模糊目标, 而要让模型能判断"是否已经完成". 6. 拆分 Skill 不是为了整洁, 而是为了控制注意力什么时候拆?7. leading word 是压缩行为的关键词;  | 152,211 |
+| qiaomu-meta-skill | [joeseesun/qiaomu-meta-skill](https://github.com/joeseesun/qiaomu-meta-skill) | 把一句「把这个流程做成 Skill」, 变成一个真正能被发现、能稳定触发、能通过验证、还能一键开源的 Skill. [2026/08/04, 向阳乔木 @vista8, 推荐体验: 开源一个元 Skill, 就是生成 Skill 的 Skill](https://x.com/vista8/status/2084637837371351222) | Claude Code<br>OpenCode | ⭐ | 2,58 |
+
 
 
 ### Skills 进化
@@ -395,8 +495,10 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 
 
 
-### Skills 安全检查
+### Skills 评分
 -------
+
+[](https://x.com/snwiki238337/status/2099052462653002157)
 
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
@@ -408,9 +510,10 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [agent-scan](https://github.com/snyk/agent-scan) | Snyk Agent Scan 发现并扫描机器上的 Agent 组件, 以便及时注入以及漏洞(包括代理、MCP 服务器、技能). |
 | [`bug-hunter`](https://github.com/codexstar69/bug-hunter) | [`codexstar69/bug-hunter`](https://github.com/codexstar69/bug-hunter) | AI 驱动的对抗性 Bug 发现工具, 通过三个 AI 代理互相辩论(Hunter 发现 Bug、Skeptic 质疑发现、Referee 最终裁决)来发现真实漏洞并安全地自动修复它们, 消除误报和修复引入的回归问题. 支持 STRIDE 威胁建模、CWE/CVSS 评分、依赖 CVE 扫描、战略性修复规划, 兼容 TypeScript、JavaScript、Python、Go、Rust 等多种语言和主流框架.  | `npx skills add codexstar69/bug-hunter` 或 `npm install -g @codexstar/bug-hunter` |
 | NA | [thedaviddias/skill-check](https://github.com/thedaviddias/skill-check) | Skill-Check 通过清晰的诊断、自动修复支持、质量评分和可选的安全扫描来验证客服技能. | NA |
-| NA | [darkrishabh/agent-skills-eval](https://github.com/darkrishabh/agent-skills-eval) | agent-skills-eval 给同一个 prompt 跑两遍——一遍带技能、一遍不带——再用评审模型对照断言打分, 看技能到底有没有实际效果. CLI 一行命令就能跑, SDK 可以嵌入 CI 或自定义流水线, 任何走 OpenAI chat API 的后端都能接. 输出是 JSON 制品加静态 HTML 报告, 目录结构完全贴合 agentskills 规范. |
+| NA | [darkrishabh/agent-skills-eval](https://github.com/darkrishabh/agent-skills-eval) | agent-skills-eval 给同一个 prompt 跑两遍——一遍带技能、一遍不带——再用评审模型对照断言打分, 看技能到底有没有实际效果. CLI 一行命令就能跑, SDK 可以嵌入 CI 或自定义流水线, 任何走 OpenAI chat API 的后端都能接. 输出是 JSON 制品加静态 HTML 报告, 目录结构完全贴合 agentskills 规范. 参见 [2026/01/22, Testing Agent Skills Systematically with Eva](https://developers.openai.com/blog/eval-skills) | 769 |
 | []() | [](https://skillguard.vip)
 | [](https://github.com/nvidia/skillspector) | 7,234 |
+| Guizang Skill Review | [](https://github.com/sugarforever/guizang-review-skill) | 2 |
 
 
 
@@ -432,7 +535,8 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://github.com/Autoloops/upskill) |
 | [](https://github.com/rohitg00/skillkit) |
 | [](https://github.com/steipete/agent-scripts/blob/main/skills/skill-cleaner/SKILL.md)
-| [](https://github.com/zjunlp/SkillNet) |
+| [](https://github.com/zjunlp/SkillNet) | |
+| [](https://github.com/Shpigford/chops) | Claude Code、Cursor、Codex 这些工具用多了, Skills 和 Agent 配置很容易越堆越乱. Chops 是一个 macOS 原生 App, 专门把分散在各处的配置集中管理: ① 统一搜索、整理、编辑 Skills 和 Agent, 还能自己建集合; ② 内置编辑器, Cmd+S 就能保存; ③ 磁盘里的配置有变化, App 会实时同步; ④ 整理时不会直接改动原始文件; 不用再为了改一个 Skill 翻半天 dotfiles. |
 
 
 ## 科研
@@ -452,6 +556,8 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [`dailypaper-skills/paper-reader`](https://skills.sh/huangkiki/dailypaper-skills/paper-reader) | [`huangkiki/dailypaper-skills`](https://github.com/huangkiki/dailypaper-skills) | 学术论文阅读助手(Paper Reader), 专注 CV/DL 领域, 支持 Zotero 集成和 Obsidian 笔记保存. 按优先级获取: arXiv HTML > arXiv PDF > DOI > WebSearch 标题 的顺序获取和下载论文. | `npx skills add https://github.com/huangkiki/dailypaper-skills --skill paper-reader` |
 | [`paper-mentor-skill`](https://github.com/sellerbubble/paper-mentor-skill) | [`sellerbubble/paper-mentor-skill`](https://github.com/sellerbubble/paper-mentor-skill) | 用于深入理解学术论文的 Claude Code Skill, 基于多 Agent 架构, 从 HuggingFace Papers 搜索相似论文, 提取研究方向和核心概念, 基于 Bloom 分类法生成问题, 提供交互式学习体验 | `npx paper-mentor-skill install` 或 `git clone https://github.com/sellerbubble/paper-mentor-skill.git ~/.claude/skills/paper-mentor` |
 | [`huggingface/skills/hf-cli`](https://skills.sh/huggingface/skills/hf-cli) | [huggingface/skills](https://github.com/huggingface/skills) | [向阳乔木 @vista8, 如果你喜欢到 Huggingface 读最新的AI论文. 可以安装官方的 cli](https://x.com/vista8/status/2053489584009552020) |
+|  Auto Paper Digest (APD) | [brianxiadong/auto-paper-digest](https://github.com/brianxiadong/auto-paper-digest) | 自动获取 AI 前沿论文 → 下载 PDF → 生成视频讲解 → 发布到 HuggingFace/抖音 → 门户网站展示 | Codex | ⭐ | 550 |
+| [](https://github.com/aeroxy/paper-bro) |
 
 
 ### 论文撰写
@@ -476,6 +582,16 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://github.com/HKUSTDial/Supervisor-Skills) | 将博导十年科研经验炼化为可直接调用的 AI 技能. 从 Idea 构思到论文投稿, 你的 AI 科研副导师. |
 | [](https://github.com/zLanqing/codex-claude-academic-skills) |
 
+
+### 数学思考
+-------
+
+| 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:---:|:----:|:---:|:-------:|:--------:|
+| [](https://github.com/sugarforever/math-coach) | [2026/09/16, VerySmallWoods @verysmallwoods, 为了提高 AI 辅导的效率和效果, 我写了一个 Skill - Math Coach](https://x.com/verysmallwoods/status/2100210142851543291) 核心思路是让 AI 辅导数学时, 主动把这些"本来要我一轮轮追问才问得出来"的工作提前做好: - 先摸一摸你的水平和已经掌握的知识, 而不是上来就假设; - 优先用最简单够用的方法, 避免一上来就搬高阶工具; - 用到的定理、符号、技巧都主动点名讲清楚; - 几何、坐标这类题目会直接画图; - 主动询问是否想来几道练习题 |
+
+
+
 ## 数字员工(蒸馏)
 -------
 
@@ -495,6 +611,7 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [`pua-debugging`](https://skills.sh/tanweai/pua/pua-debugging) | [`tanweai/pua/pua-debugging`](https://github.com/tanweai/pua/tree/main/skills/pua-debugging) | 以大厂 P8 级工程师要求为核心, 融合大厂 PUA 激励话术、标准化调试方法论和强制化主动执行规则, 倒逼 AI 以工程化 Owner 视角端到端解决调试问题, 彻底规避被动排查、浅尝辄止的问题, 同时配套压力升级、抗合理化、自检清单等机制保障调试效果. 由[探微安全实验室](https://github.com/tanweai)出品. 官网 [pua-skills](https://pua-skill.pages.dev). @passluo 受此启发, [给你的 AI 一套大厂 P8 的 Soul, 让它的 Coding 表现提高 30%](https://x.com/passluo/status/2030908109145903310) | `npx skills add https://github.com/tanweai/pua --skill pua-debugging` |
 | [`nopua`](https://skills.sh/wuji-labs/nopua/nopua) | [`wuji-labs/nopua`](https://github.com/wuji-labs/nopua) | NoPUA - 用爱与信任释放AI的无限潜能, 反对PUA式方法, 通过信任和鼓励提升AI表现, 隐藏bug发现能力提升104% | `npx skills add https://github.com/wuji-labs/nopua --skill nopua` |
 | 别骂了, 我记住了 | [](https://github.com/wwtlitee/dont-scold-me-remembered) | 把"AI 又犯蠢了"变成下一次真的能生效的项目规则. dont-scold-me-remembered 是一个面向 Codex / Agent 工作流的失败记忆 Skill. 它的作用不是"检测脏话然后卖萌", 而是识别用户对 AI 的愤怒、生气、烦躁、强烈不满, 把这类情绪视为一个高优先级失败信号. Skill 会先进入 pending_failure, 等真正的问题点明确后, 再把可复用教训写进项目规则文件. 这是一个通过感知用户情绪来触发规则蒸馏的 skill. 简单说就是你一生气肯定是AI犯蠢, 他就会自己找原因然后蒸馏成项目规则. | ⭐ | 7 |
+| 升维 | [QianWenFlow/qwskill](https://github.com/QianWenFlow/qwskill) | 问题反复出现, 你却说不清它出在哪, 怎么改都不对, 甚至觉得自己被困住了, 这时候就可以用它找到出路. 不限领域. 这个 Skill 的英文名叫 Zoom Out, 意思是镜头拉远. 镜头贴得太近, 只能看到眼前困住你的那一处; 拉远以后, 才看得见问题真正出在哪里: 可能根本不是细节没改好, 而是方法错了, 甚至问题本身就问错了. 「升维 Skill」做的就是这件事: 帮你跳出当前的局部视角, 站到更高的维度, 看清问题到底是什么、出在哪, 再给出正确的解法 [2026/11/04, 千文Flow @QianWenFlow, qwskill 开源「升维 Skill」: 跳出当前局部视角, 从更高维度找到正确解法](https://x.com/QianWenFlow/status/2117930213787238500), [2026/09/19, 千文Flow @QianWenFlow, qwskill 开源: 一键解决创作者缺少可持续内容素材的问题](https://x.com/QianWenFlow/status/2101127221222183368) |
 
 
 ### 女娲 Skills
@@ -549,8 +666,27 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 ### 书籍思想
 -------
 
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [](https://github.com/kangarooking/cangjie-skill)
 | [](https://github.com/virgiliojr94/book-to-skill)
+| 书籍双语翻译 | [yihong0618/bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) | 手动一本本做双语书, 纯属在浪费生命——这个道理, 是看完 bilingual_book_maker 的文档才反应过来的. 它把 epub、txt、srt 这类文件丢给大语言模型, 一键生成多语言版本, 省事得超出预期. ① 模型接得杂: OpenAI、Claude、Gemini、DeepL, 本地 Ollama 也能上<br>② 翻译套路借鉴了吴恩达的三步翻译法, 出来的稿子比直译靠谱<br>③ epub、txt、md、srt、pdf 都在支持范围, 日常够用.<br>④ 带测试模式,  先跑几段试试水, 再决定要不要花用量, 挺体贴.<br>⑤ Python 装好依赖即可运行, 急着处理外文资料的人可以直接上. | Claude Code | ⭐ | 9,800 |
+| [`translate-book`](https://github.com/deusyu/translate-book) | [`deusyu/translate-book`](https://github.com/deusyu/translate-book) | 整本书全自动翻译工具, 专门解决 AI 翻译整本书的问题. 支持 PDF、DOCX、EPUB 等格式, 使用并行子代理处理长文本, 支持断点续译, 翻译完可一键导出带目录的 HTML、Word、EPUB、打印版 PDF. 以前把几百页的书直接扔给 AI, 不是上下文爆掉, 就是翻到后面前后不一致. 这个项目干脆把整本书拆开, 让多个子 Agent 并行翻译, 最后再整合成完整译本. PDF、DOCX、EPUB 都能处理, 直接配合 Claude Code 使用. 对于技术书、外文资料这种大部头, 比一章一章复制给 AI 省事太多. 以后啃外文书, 可能真的只剩一句话: 把这本书翻成中文. |
+| [](https://github.com/dmoshehun-prog/learn-from-materials) | 将复杂材料转化为可追溯、可测验、可做笔记的学习网页 |
+| [](https://github.com/Tyrion-hb/page-aligned-paper-translation) | 把英文论文翻成一份和原文逐页对应的中文 PDF. 这个 Claude 技能翻出来的第 n 页, 正好对应原文第 n 页, 跨页跨栏的句子也在原来断开的地方断开, 图表保持矢量. |
+
+
+### 翻译工程
+-------
+
+
+
+| 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
+|:-------:|:---:|:----:|:---:|:-------:|:--------:|
+| [](https://github.com/funstory-ai/BabelDOC) | 看英文论文最烦的, 往往不是看不懂, 而是翻译后排版全乱. 最近发现 BabelDOC, 专门解决 PDF 翻译这件事. ① 整篇 PDF 直接生成中英双语版本; ② 支持左右对照、原译穿插等排版方式; ③ 公式、表格、图片和图注尽量保持原位置; ④ 扫描 PDF 也能处理; ⑤ 长文可以自动拆分翻译, 再合并回来; 不用一边看论文一边疯狂切翻译窗口, 读英文资料会轻松不少. | 9,467 |
+| [](https://github.com/echohive42/AI-reads-books-page-by-page) | 3,182 |
+| [Cuimao777/cuimao-translator](https://github.com/Cuimao777/cuimao-translator)
+
 
 ### 知识学习
 -------
@@ -568,12 +704,17 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | | [](https://github.com/imcuttle/flipbook-app) | Flipbook Canvas, 能把每张 AI 生成的图变成一棵可以无限点击探索的知识树. 长按图片任意位置, 系统会自动识别你点的内容, 联网搜索相关资料, 然后生成一张全新的详细图解, 层层递进. 每张图都带有百科风格的文字标注和说明, 图上的文字还能直接框选复制. 生成过程实时可见, 甚至可以分享链接让别人同步观看画面逐步呈现. 还能导出成离线静态网站, 带语音朗读, 不依赖服务器就能浏览. 把静态的 AI 生图变成了动态的探索游戏, 适合喜欢用视觉化方式整理知识点或做演示的朋友. [2026/06/05, GitHubDaily @GitHub_Daily, 最近看到一个开源项目 Flipbook Canvas, 挺有意思, 能把每张 AI 生成的图变成一棵可以无限点击探索的知识树. ](https://x.com/GitHub_Daily/status/2062889733131526324) |
 | | [](https://github.com/WUBING2023/ExamPass-Assistant) | 把零散的课堂讲义(PPT/Word/PDF)自动整理成结构化复习笔记和可交互的测试题. 跑在指定课程目录下, 把 PPTX、DOCX、PDF 课件扫一遍, 用 Claude 抽关键概念, 吐两类东西出来. |
 | X Made Easy Skill | [baibanbao/x-made-easy-skill](https://github.com/baibanbao/x-made-easy-skill) | 把一切困难的知识做成一本浅显的书. 1910 年, 工程师汤普森(Silvanus P. Thompson)写了一本《微积分入门》(Calculus Made Easy). 开篇第一句话是: "本书旨在把你从预备的恐惧中解救出来", 他做的事情很简单: 先把那两个吓人微分和积分符号翻译成大白话: 微分就是"一点点", 积分就是"加起来". 然后说, 看, 就这么回事.  这个技巧就是把任何一门知识都用同样方法处理, 我已经用它制作了《奥数轻松学》、《Skill轻松学》、《概率轻松学》系列书籍. | NA | ⭐⭐⭐⭐ | 70 |
-
-
-### 翻译工程
--------
-
-[Cuimao777/cuimao-translator](https://github.com/Cuimao777/cuimao-translator)
+| | [](https://github.com/lilyzhng/chalkboarding) | [2026/09/08, lily zhang @lily_gpupoor, 开源 /黑板讲解技能 https://github.com/lilyzhng/chalkboarding, 黑板讲解图表获得了很多喜爱, 所以我们将其作为一项技能发布, 现在你可以为你的博客制作出精彩的图表了！](https://x.com/lily_gpupoor/status/2097182792014840146) | 8 |
+| 机构级研究报告 Agent Skill | [alchaincyf/huashu-report](https://github.com/alchaincyf/huashu-report) | 规范从 2026 年顶级机构报告实物反向提炼, 42 份采集/41 份进量化基线(Stanford/McKinsey/BCG/OpenAI/PwC/World Bank 等), 六种报告原型 + 8 种图表模式 + 可复用生产流水线, 跨 agent 通用. [2026/09/15, 花叔 @AlchainHust, 正式开源！比橙皮书skill更强10倍的Huashu-Report来了！](https://x.com/AlchainHust/status/2099730914792079743) | Claude Code | ⭐ | 178 |
+| | [](https://github.com/DozenTwelve/Papermorph) | 让 Claude Code 装上 Papermorph 这个 Skill 后, 给它一本课本 PDF, 就能做成带旁白的互动网页课, 故事能做成纸偶动画, 书还能做成纪录片和竖屏短片. 公式、图形会跟着讲解一步步变化, 章节里还有小测验和练习. 作者放出来的示例里, 线性代数做了 40 章, 方程组对应的平面能在 3D 里拖着看. 我最喜欢给小朋友做的绘本, 比如「小马过河」, 动画会停下来让孩子在画面里点出要找的东西, 点错了也不会被说错. 做出来的都是静态网页, 不用服务器和数据库, 每一章也能导出成带字幕的 1080p 视频. 旁白可以用免费语音, 想要角色配音才需要接付费服务.  | ALL | ⭐ | 178 |
+| [](https://github.com/dmoshehun-prog/learn-from-materials) | 几百页的 PDF 甩给 AI, 它吐出来的那份总结, 你真敢原封不动收下？反正我心里犯嘀咕. 哪怕读着再顺溜, 也保不齐哪句是书上原话, 哪句是模型自个儿添的.
+一个 Agent Skill, 唤作 learn-from-materials, 专治这号毛病: 1️⃣ 材料先整个捋一遍, PDF、EPUB、Word、PPT、网页统统能喂2️⃣ 搭个能追溯源头的知识库3️⃣ 吐出个能互动的学习网页, 顺带导出一份 Markdown |
+| [](https://github.com/echohive42/AI-reads-books-page-by-page) | 家人们, 几百页的PDF直接丢给AI, 开头几页还算认真, 往后基本就开始糊弄, 最后总结全靠瞎编. AI-reads-books 这个开源项目, 干脆换了个“笨办法”: 让AI老老实实一页一页把书啃完. 每啃完一页就抽出知识点, 塞进本地知识库; 攒到一定页数再出一份阶段总结. 整本书啃完后, 再把前面的知识点和阶段总结串起来, 一份完整总结就有了. 不追求快, 就老老实实读完. 本地跑, 数据不出机器.  |
+| [](https://github.com/sugarforever/math-coach) | 这个仓库是一个 AI 家教行为指令包, 作用就一句话: 让 AI 不甩答案, 而是像真人教练一样带你搞懂数学. 具体来说: 你贴一道题, 它先问你怎么想, 而不是直接给解.卡在哪就针对性讲那个概念, 用类比、画图帮你理解. 懂了之后再给更深的解法、关联知识. 自动出难度匹配的练习题巩固 |
+| [](https://github.com/SSShooter/ebook-to-mindmap) | ebook-to-mindmap 是个挺实用的开源工具, 值得推荐一把, 电子书转思维导图、转文字总结都很快. 书籍核心内容靠它就能迅速抓住. EPUB、PDF 格式都支持, 前言之类无关内容会自动跳过, Google Gemini 和 OpenAI 的 AI 服务也接得上. |
+| [](https://github.com/heartleo/zlib) | Z-Library 居然被人做成 AI Skill 了, 找书、下载、导入微信读书一条龙！🔥直接把 Z-Library 搬进终端, 支持按书名、作者、ISBN 搜索, 筛选语言、年份和 EPUB/PDF 格式. 最棒的是, 下载的电子书还能直接发送到 Kindle、导入微信读书！而且支持 Claude Code、Codex, 通过 MCP 和 Skill 让 AI 帮你找书、管理电子书. 支持 macOS、Windows、Linux, 需要 Z-Library 账号.  |
+| [](https://github.com/DozenTwelve/Papermorph) | 只要给 Claude Code 安装 Papermorph 这个 Skill, 再喂进去一本课本 PDF, 它就能生成一套带旁白的互动网页课程, 故事部分可以做成纸偶风格的动画, 整本书还能转成纪录片或者竖屏短视频. 公式和图形会随着讲解进度逐步演变, 每个章节里都嵌入了随堂小测和练习题. 作者公布的样例当中, 线性代数被拆成了 40 章, 方程组所对应的平面支持在 3D 场景里拖拽查看. |
+| 数模军械库 | [cjh-solver/MathModeling-Skills-Arsenal](https://github.com/cjh-solver/MathModeling-Skills-Arsenal) | 适合有题目、数据和人工判断, 希望把建模任务、证据和成果组织起来的个人或团队. 覆盖国赛、美赛、MathorCup 等竞赛; 格式与 AI 使用要求以本届官方规则为准. |
 
 
 ## 互联
@@ -611,6 +752,8 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | 东方财富 SKILL | [dfcfs/finskillshub](https://marketing.dfcfs.com/views/finskillshub/index) | 有粉丝在通达信 MCP 那篇文章下面跟我说东方财富有 SKILL, 我搜一下了, 确实有, 还有每天 API KEY 领取, 大家赶紧薅个羊毛. |
 | 通达信 | [通达信 Skill](https://vip.tdx.com.cn/site/app/pc-mall/main.html#/page_product_mcp) | 发现还是有很多人找不到实时的A股数据, 有的要么数据很贵, 要么数据延迟, 通达信很有格局, 直接将自家的数据打包成MCP, 可以直接通过AI调用, 后期我可以让AI帮我盯板块, 很多我忽视的概念板块也可以用到了 |
 | 基金经理 · 郑希观点库 Skill | [lyra81604/zhengxi-views](https://github.com/lyra81604/zhengxi-views) | 很多关于"某基金经理怎么看 X"的回答, 听起来头头是道, 其实是模型凭印象编的——查无此言. 这个 skill 解决的就是这个问题: 它的根基是郑希(易方达权益投资管理部副总经理、基金经理)本人留下的原始文本, 任何结论都能追溯到"哪一年、哪一篇、原话是什么". | NA | ⭐ | 1,129 |
+| AI 时代的伯克希尔 | [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | AI 时代的伯克希尔: 基于 Claude Code / Codex 的价值投资研究框架. 巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究.  | NA | ⭐ | 12,392 |
+| [](https://github.com/brokermr810/QuantDinger) | 9,556 |
 
 [2026/06/13, Smartpig @Smartpigai, 美股投资者用 Codex, 别只拿来写代码. 这 10 个 Skills 更适合美股研究、交易复盘、财经内容创作者: ](https://x.com/Smartpigai/status/2065796990408245709). 美股研究链路就是: 宏观 → 行业 → 个股 → 财报 → 估值 → 技术面 → 组合 → 复盘
 不要一次全装. 重点不是让 AI 替你荐股, 而是把重复的投研动作变成标准流程.
@@ -647,10 +790,16 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [opencli](https://skills.sh/joeseesun/opencli-skill/opencli) | [joeseesun/opencli-skill](https://github.com/joeseesun/opencli-skill) | [opencli](https://github.com/jackwener/opencli) 的 Claude Code Skills. | `npx skills add https://github.com/joeseesun/opencli-skill --skill opencli` |
 | TrendRadar | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 告别信息过载, 你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅, 支持关键词精准筛选. AI 智能筛选新闻 + AI 翻译 + AI 分析简报直推手机, 也支持接入 MCP 架构, 赋能 AI 自然语言对话分析、情感洞察与趋势预测等. 支持 Docker , 数据本地/云端自持. 集成微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 等渠道智能推送.  | NA |
 | [](https://github.com/cclank/news-aggregator-skill) |
+| [](https://eliteai.tools/agent-skills/daily-news-digest) |
+| 24小时AI更新雷达｜伯乐Skill | [](https://github.com/LearnPrompt/ai-news-radar) |  伯乐Skill(Scout Skill)帮你从一堆信源里选出千里马, 并把分散消息合并成可追踪的AI故事线.  在线示例网站 [AI News Radar](https://learnprompt.github.io/ai-news-radar), [2026/06/30, 卡尔的AI沃茨 @aiwarts, 大更新我的 AI 热点 Skill, 这次把国内外自媒体大神都包圆了](https://x.com/aiwarts/status/2071949054570099072) | ⭐ | 1,514 |
 
 
 ### 公众号
 -------
+
+[2026/09/14, 生于Ai @LaurentJehanno, GitHub 上, 这 5 个神级写作 Skill, 能解决公众号写作 90% 的问题](https://x.com/LaurentJehanno/status/2099424963312926983)
+
+[2026/11/27, 马佳彬 @majiabin, WechatBuddy: 微信公众号历史文章采集和流量监控](https://x.com/majiabin/status/2126133333507924377) WechatBuddy 是一款免费开源的微信公众号历史文章采集与流量监控工具, 采用 HTTP 代理方案, 无需 RPA 或 Hook, 仅需在电脑微信打开一篇公众号文章获取会话凭证即可运行. 配置需安装本地代理根证书、开启采集代理并关闭其他代理软件, 通过刷新文章完成凭证获取. 工具支持设置采集数量、间隔与抖动等防风控参数, 串行采集历史文章并存储为 HTML 与 Markdown 格式, 同时保留图片与精选评论, 支持数据导出. 流量监控功能可跟踪指定文章的数据变化并导出. 因微信凭证仅有效 30–60 分钟, 工具内置后台自动保活续期机制. 作者明确免责声明, 强调合规使用, 并持续维护更新.
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
@@ -668,10 +817,21 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://github.com/yaojingang/yao-open-skills/tree/main/skills/yao-weread-skill) | yao-weread-skill 用来把微信读书账户数据生成一份完整的个人阅读可视化报告. 它不是简单导出阅读时长, 而是把阅读节律、书架资产、分类偏好、作者与出版社偏好、笔记密度、划线长度和高频笔记短语汇总到一份中文 HTML 报告中, 便于做年度复盘、知识管理回顾和阅读画像展示. |
 | [](https://github.com/haidang1810/md2html) |
 | [](https://github.com/punk2898/wechat-group-stats) | NA | [2026/06/04, Punk(2898 🙌💎)@punk2898, 开源一个 Skill, 100% 不会被封禁的微信群聊分析工具 🔥](https://x.com/punk2898/status/2062354507754029175) | NA |
+| wechat-article-search 搜索微信公众号文章 | [wuchubuzai2018/expert-skills-hub/wechat-article-search](https://github.com/wuchubuzai2018/expert-skills-hub/blob/main/skills/wechat-article-search/SKILL.md) | 作者拆解 WorkBuddy 自带的 Deep Research 功能的时候, 发现在执行的过程中配备了一个可以搜索公众号文章的 skill, 叫做 WeChat Article Search. 底层原理就是公众号文章给搜狗搜索开了一个口子, 然后这个 skill 实际上就是通过调用搜狗的接口去爬文章. 当然这里面的反爬和解析做了很多优雅的设计, 技术大佬可以去学习一下 |
+| Moore 微信公众号文章下载器 | [](https://github.com/Moore-developers/moore-wechat-article-downloader) | 164 |
+| 下载微信公众号文昭为 MD |  [](https://github.com/Noisepoint/mp-weixin-to-md) | 2 |
+| 将 Markdown 转换为微信公众号排版 | [plugins/wechat-converter](https://community.obsidian.md/plugins/wechat-converter) | 将 Markdown 转换为微信公众号排版, 并支持一键发送到微信公众号(支持自定义 CSS和公众号贴图)、飞书、小红书、知乎、微博、CSDN 等 20+ 平台. |
+| 微信读书(WeRead)增强工具包 | [teng-lin/weread-omni](https://github.com/teng-lin/weread-omni) | 集成 Agent、API、SDK、CLI 与插件, 内置 40 项操作; 支持阅读微信公众号、书架与笔记读写、书籍导入及 AI 权限. |
+| NA | [zhouwei713/luobo-gzh-design](https://github.com/zhouwei713/luobo-gzh-design) | [2026/11/18, zhouluobo @zhouluobo, 我自己的公众号排版工具, 开源了. ](https://x.com/zhouluobo/status/2123018626127327708), [在线使用地址](https://gzh.chatgptdaily.com.cn/) |
 
 
 ### 内容创作
 -------
+
+[2026/11/25, 大卫｜AI抄作业 @AI_DVD6,
+我把 18 个自媒体 Skill 跑了一遍, 真正能留下的只有 3 个！](https://x.com/AI_DVD6/status/2123980071287349717)
+
+[2026/11/27, 龙海 @longhaiqwe123, 人人都用得上的 AI 写作指南: 怎么和 AI 做好分工, 以及我的 7 步创作全流程(附 20+ 工具推荐](https://x.com/longhaiqwe123/status/2126234083684704454) 作者提出“人做判断, AI做执行”的分工原则: 选题、文风、结构由人把控, 素材抓取、格式转换、批量配图等重复劳动交由AI. 流程基于本地Markdown, 分七步推进: ① 创意和选题: 自主确定选题与切入角度; ② 找素材: 提供链接、书名等源头, 让AI统一抓取并转为本地文本; ③ 定行文细节: 人定行文细节与降维要求, AI列清单、调结构并批量重写; ④ 补充真实材料: AI先整理旧笔记并留实测占位, 人补真机截图与数据; ⑤ 配图和图床: AI批量生成手绘风信息图并上传图床, 人只审核样稿; ⑥ 审核与去 AI 味: 人通读去AI味, 将禁用词与文风规则沉淀为跨端遵循的规范; ⑦ 发布与多平台同步: 终稿同步至X、公众号、墨问. 核心观点: 输出只是结果, 持续阅读、实践与思考积累的一手经验才是内容质量的来源, AI仅放大执行效率, 无法替代人的品味与判断. |
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
@@ -682,6 +842,12 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://github.com/KKKKhazix/khazix-skills) |
 | [](https://github.com/seochecks-ai/slopless) |
 | [](https://github.com/joeseesun/qiaomu-novel-generator) |
+| 内容调研与写作 | [ComposioHQ/awesome-claude-skills/content-research-writer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer) | 可以帮你查资料、补引用、搭提纲、优化开头, 还能逐段给修改意见. 写公众号深度文章、行业分析、案例拆解时很有用. |
+| 营销文案技能库 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 主要解决标题、卖点、价值表达和行动引导. 做公众号标题、课程介绍、服务推广和文章结尾 CTA, 都可以参考它的写法. |
+| [](https://github.com/heise3/academic-deai) | 论文初稿丢给 AI 润色一遍, 回来满篇「提供了新的视角」「具有重要意义」, 数字倒是没少, 读着就是一股模板味. academic-deai 这个开源 Skill, 专门做中英文学术编辑, 删掉空泛开头、重复收尾和机械的段落. 它更在意的是别把结论改走样, 数字、引文、术语和证据强度都盯着, 不许替作者加码. |
+| [Doubao Case Finder｜一句话帮你找到能直接用的豆包工作案例](https://bytedance.larkoffice.com/docx/VkLPdkg1lolQxIxqrxTcSgTunOh) | [2026/11/18, PamelaAI·H @pamelaaaaa1218, 感觉豆包在 AI 办公这块儿真是越来越猛了！](https://x.com/pamelaaaaa1218/status/2123065406290325673)
+| [native-subtitle-quote-image](https://x.com/ChengYi3629/status/2125475772471337095) | [2026/11/25, 程意 @ChengYi3629, 室友用我开源的 skill 做小红书, 一个半月一个新号从 0涨到 1000 粉, 已经开通了蒲公英！](), [2026/11/25, 我根据程意老师 @ChengYi3629   的Skill 沉淀了这个全自动流量Agent](https://x.com/MMMusol/status/2125479287914664102), [自动化流量Agent, 框框出名人金句图, 时间成本几乎为零](https://agent.creao.ai/install/7b56baaa-8bc5-4d5a-9bb8-2cba5eae13cf?version=d9d38d5f-3bea-45ad-abf0-8db61b37150b)
+| [](https://github.com/SpaceZephyr/creator-buddy) |
 
 
 ### 封面制作
@@ -696,6 +862,9 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://github.com/tmchow/illo-skill) | 143 |
 | [](https://github.com/baileyh8/hermes-feishu-streaming-card) | 340 |
 | [](https://github.com/yangchuansheng/visual-ip-illustrations) | 119 |
+| [](https://github.com/op7418/guizang-material-illustration) | [2026/07/08, 歸藏(guizang.ai) @op7418, 开源一个非常漂亮的文章配图 Skill](https://x.com/op7418/status/2074728162018152817) | 741 |
+| [](https://github.com/oil-oil/oil-showcase) | [oil-oil @I_am_oil_oil, 上次为了展示 Oil UI 里面的新 SKill Oil Art Landing, 我做了几张演示图片, 那篇帖子的数据还不错, 我觉得一定程度是我做的那个演示图既有设计感, 也能够讲清楚功能. ](https://x.com/I_am_oil_oil/status/2125229778961850480)
+| [](https://github.com/joeseesun/qiaomu-mac-software) | 把正在用的 Mac 应用、它们的原生图标和你的桌面背景, 变成一张可分享的海报. 助手根据本机可见的使用日期提议候选, 你挑选自己愿意推荐的软件.  |
 
 ### 视频制作
 -------
@@ -703,6 +872,9 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [](https://github.com/liangdabiao/ecom-details-image) |
+| [](https://github.com/moluyao/ai-talking-head-edit) |
+| [](https://github.com/academa-labs/manimgx) |
+| [](https://github.com/Aaryan1524/Visualize) | 一句话生成可离线的交互网页. 通过3D动画讲解发动机、电池、手表等原理, 可拖动旋转, 气流火焰都看得见; 也可以2D动画讲解算法、网络协议、机器学习等抽象概念, 配数据包流动动画. |
 
 ### 发布
 -------
@@ -732,6 +904,10 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [](https://www.ui-skills.com) |
 | [](https://github.com/pbakaus/impeccable) |
 | [](https://github.com/nexu-io/html-anything)
+| [](https://github.com/oil-oil/oil-ui) |
+| 萝卜设计 | [zhouwei713/luobo-design](https://github.com/zhouwei713/luobo-design) | [2026/10/31, zhouluobo @zhouluobo, 我又花了上亿Token攒了一个设计skill, 开源了. ](https://x.com/zhouluobo/status/2116484499915915393)
+| [](https://github.com/google-labs-code/stitch-skills) | 让 Agent 写页面, 功能能跑起来, 界面却总是那几个样子, 圆角卡片配紫色渐变, 一眼就知道是 AI 做的. Google Labs 团队把 AI 设计工具 Stitch 配套的一套 Skill 开源了, Claude Code、Codex、Cursor、Gemini CLI 装上就能直接调 Stitch 出设计稿. 一句话描述就能生成新界面, 也能改现有页面, 或者一次出几个版本. 比如说一句「首页做三个深色模式的版本」, 它就交给 Stitch 去画. 反过来也行, 扫一遍现有的前端代码, 整理出一份 DESIGN.md 设计规范, 或者把整个前端导进 Stitch 接着改. 设计定了能转成 React、React Native 代码, 还能按设计稿生成一段带转场和缩放的演示视频. 三个插件一共 15 个 Skill, 全装或者挑着装都行. 里面有个 taste-design 专门用来避开千篇一律的 AI 界面, 我觉得这个最对路. 用之前要先按文档把 Stitch 的 MCP 服务接好.  |
+| [](https://github.com/JimLiu/open-artifact) | 前身是 baoyu-design.  本项目由 baoyu-design(旧地址会自动跳转到这里) 演变而来. baoyu-design 把 claude.ai 风格的 Artifact 类型带到了本地编码 Agent 上, 每种类型一个 skill. Open Artifact 把它们重做成一套开放、不绑定任何 Agent 的格式: 一个本地守护进程(daemon)、一个页面框架、一个 /open-artifact skill, 再为每个 Agent 应用各配一个插件. |
 
 ## 旅行
 -------
@@ -739,7 +915,13 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
 | [alibaba-flyai/flyai-skill](https://github.com/alibaba-flyai/flyai-skill)
+| 出行路书工作流 skill | [awangwang123/jianhao-travel-planner](https://github.com/awangwang123/jianhao-travel-planner) | 联网实查 + 多源交叉验证, 产出可核验、能执行的旅行攻略. 覆盖吃住行游拍避全维度, 附美食情报卡、基准骨架与校验工具, 支持一键部署在线版. |
 
+
+## 购物
+-------
+
+https://github.com/Usagi-org/ai-goofish-monitor
 
 ## 知识产权
 -------
@@ -754,7 +936,7 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 
 | 技能名称 | 开源地址 | 简要描述 | 安装方式 |
 |:-------:|:------:|:-------:|:-------:|
-
+|  | [](https://github.com/Ssupercoder/Salary-Negotiation-Skill) | 524 、
 
 ## 商业诊断
 -------
@@ -762,7 +944,8 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | vibe-check | [TexasBedouin/vibe-check](https://github.com/TexasBedouin/vibe-check) | 让AI帮你做产品发现再写代码, 原来还能这样. vibe-check是一个指导零基础的人从模糊想法到可构建蓝图的skill, 用JTBD和ODI方法让Claude Code像产品教练, 而不是只会写代码. 产出结构化计划+HTML原型, 包含用户流程、技术决策、增长环等, 特别适合vibe coding. | ALL | ⭐ | 266 |
-
+| [](https://github.com/Jakeschincariol/founder-skill) | 开公司最贵的坑是先花几千美元做产品, 再发现没人买, 这套 skills 想把这个顺序倒过来.
+Jakeschincariol/founder-skill 是 Jakeschincariol 的 11 个 Claude skills 合集, 它把董事会、营销总监、CFO、消费者小组、定价、竞品、品牌、运营、发布计划各拆成一个可调用的技能. |
 
 ## Compute Use
 -------
@@ -770,6 +953,8 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | 技能名称 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:-------:|:---:|:----:|:---:|:-------:|:--------:|
 | [](https://github.com/wechat-miniprogram/ai-mode-demo) | 218 |
+| [](https://github.com/vercel-labs/agent-desktop) |
+
 
 # Skills 集合
 -------
@@ -798,9 +983,13 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [agent-skill.co](https://agent-skill.co) | 由 Hailey Cheng (Cheng Hei Lam) 维护的社区驱动型 AI Agent 技能索引仓库, 是 SKILL.md 开放标准的重要贡献者, 核心定位为「AI 智能体技能百科全书」. 该仓库收集了全球工程团队实际创建和使用的真实 Agent Skills, 区别于批量生成的技能库, 所有技能均经过社区验证和质量把控. 技术上采用纯文本 SKILL.md 格式, 无需安装配置即可使用, 兼容 Claude Code、Codex、Antigravity、Gemini CLI、Cursor、GitHub Copilot、Windsurf 等 10+ 主流 AI 工具. 内容覆盖 AI 平台模型、云基础设施、开发者工具、Google 生态、商业生产力、安全网络智能等 6 大领域, 收录了 Anthropic、OpenAI、Google、Cloudflare、Vercel、Microsoft 等 50+ 官方技能库及数百个社区技能, 是 AI 开发者发现、使用和分享高质量 Agent Skills 的核心枢纽. 参见 [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills). |
 | [lobehub](https://lobehub.com/zh/skills) | 面向每个 Agent 的 Skills 市场 |
 | [skillhot](https://skillhot.savs-ai.com) | [savanna0425/skillhot](https://github.com/savanna0425/skillhot) 每天更新的开源 Agent Skills 中文发现站、分类索引与 GitHub 榜单发现适合你的 Agent Skills. 持续整理可安装的 Skills 与配套 Agent 工具, 用准确中文简介帮你更快选对.  |
+| [](https://github.com/qufei1993/skills-hub) |
+| [](https://linkly.ai/zh/skills) | Agent Skills 榜单. 每日更新的 Skills 排行榜, 根据安装量、增长趋势和社交热度排名, 排名靠前的都很实用 |
 
 ## Skills 集合仓库
 -------
+
+[2026/11/26, Daiyu @DAIYU_Ultra, 全球前 20 Skills 必装榜(图文版)](https://x.com/DAIYU_Ultra/status/2125938314805145995)
 
 | 仓库 | 描述 |
 |:---:|:----:|
@@ -862,7 +1051,10 @@ zero-skill](https://x.com/duange6099/status/2058553267089719393)
 | [`RefoundAI/lenny-skills`](https://github.com/RefoundAI/lenny-skills) | 86个从 Lenny's Podcast 中提炼的产品管理技能, 由世界顶级产品领导者(包括 Shreyas Doshi、Marty Cagan、Elena Verna 等 90+位嘉宾)的智慧结晶, 专为产品经理、创始人和产品团队打造, 让 Claude 能协助完成真实产品工作. 目标: 将 100+ 期播客中的产品管理精华转化为 AI 代理可用的技能. 技术: 86 个 Markdown 格式的技能文件, 覆盖招聘与团队建设、用户研究与发现、战略与规划、交付与执行、领导力与协作、增长与变现、销售与上市、职业发展、AI 与技术等 9 大分类, 包括 writing-prds(写PRD)、evaluating-candidates(评估候选人)、stakeholder-alignment(利益相关者对齐)、prioritizing-roadmap(路线图优先级)等实用技能, 支持 CLI 一键安装. 使用场景: 撰写 PRD、评估候选人、设计产品策略、制定产品愿景、管理技术债务、运行有效会议、进行用户访谈、分析用户反馈、优化增长循环、设计定价策略、提升留存率、处理利益相关者关系等产品管理全流程.  | ⭐⭐⭐⭐ |
 | [iamzifei/show-me-the-money](https://github.com/iamzifei/show-me-the-money) | 381 |
 
+### 必装 Skills 集合
+-------
 
+[2026/11/06, zhouluobo @zhouluobo, WorkBuddy二十大神级skill, 装机必备. ](https://x.com/zhouluobo/status/2118653626017260015)
 
 # 安装 Skills
 -------

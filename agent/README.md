@@ -27,13 +27,30 @@
 [Implementation of 17+ agentic architectures designed for practical use across different stages of AI system development.](https://github.com/FareedKhan-dev/all-agentic-architectures)
 
 
-
-
 [2026/05/17, sitin @sitinme, 在 prompt 里写了 10 遍 mandatory 还是翻车, 直到我改了一行代码！](https://x.com/sitinme/status/2055830942875631877)
 
 ReAct 框架(Reasoning + Acting, 推理 + 行动), 是一种让 AI 智能体通过"思考 - 行动 - 观察"循环与外部工具交互、逐步解决复杂任务的核心架构范式.
 Plan-and-Solve: 先规划再执行的解耦式架构, 适合需要长远规划的复杂任务.
 Reflection: 执行→反思→优化的三步循环, 适合追求高精度的关键任务.
+
+[橙皮书 Orange Book--写给每一个想用 AI 做事的人](https://www.huasheng.ai/orange-books), 最系统的 AI 编程中文资料, 来自真实产品开发与内容创作实践. 每一本都免费.
+
+[Codex 橙皮书: 从安装到实战案例的全链路 Codex 使用指南(非官方开源, 含可下载 PDF)](https://github.com/bozhouDev/codex-orange-book)
+
+[AI 粉皮书, 从零开始, 把AI用起来](https://betteropc.com/learnai)
+
+[harness-perf-benchmark](https://konghayao.github.io/harness-perf-benchmark)
+[B站 AI 无限竞技场](https://www.bilibili.com/blackboard/era/aiarena.html?page=home#home)
+
+[Awesome AI Pedia](https://github.com/Awesome-AI-Pedia/Awesome-AI-Pedia), 一个全面的 AI 知识库与博客平台
+
+[2026/11/11, Guanlan Dai @guanlan, 我们正在跨 26,040 次代理运行中消耗高达 100B 个 token 来回答一个问题: 当你切换模型时, 是否也应该切换 harness？我们的 v1.0 FrontierHarness 排行榜基于单一模型对 harness 进行排名.  V1.1 将其扩展到 21 个 harness × 5 个模型 × 62 个任务 × 4 次尝试, 是 v1.0 的 72 倍规模. 结果正在实时公布. 链接见下🧵](https://x.com/guanlan/status/2120192585235046712). [实时排行榜](https://frontierharness.org/live) 每次运行都在 @Runta 运行时中执行, 受限于相同的限制, 并在完成后立即显示其结果、尝试次数和令牌成本. 排行榜会随着运行结果的到来而变化. 每个测试框架 × 模型组合在完成 248 次运行后即为最终结果. 62 个任务涵盖软件工程(20)、科学与数学(10)、系统(8)、数据(7)、机器学习(6)、安全(5)以及其他领域(6). 测试框架包括 Claude Code、Codex、Pi、Oh My Pi、Hermes Agent、Cline、ZCode、KimiCode、DeepSeek Harness、Grok Build、Antigravity、OpenCode 和 Copilot.
+
+[深入理解 AI Agent: 设计原理与工程实践](https://github.com/bojieli/ai-agent-book)
+
+[2026/11/22, Chasen @chasen_liao, 为了方便大家理解 Pi, 我用 Gemini 4 Neon 做了一个交互式可视化网页, 把这些设计拆开讲: ](https://x.com/chasen_liao/status/2124352577852821919)
+
+[Sixteen levels from writing software to shipping AI systems.](https://ai-engineer-roadmap-2026.vercel.app) 是一个交互式 AI 工程师成长路线图, 部署在 Vercel 上, 主要面向想从普通软件工程转到“AI 应用/LLM 工程”的人. 它更像一张可点击的学习地图, 而不是课程平台或代码仓库. 核心思路是: 2026 年的 AI 工程师大多数不是从零训练大模型, 而是把模型接进真实产品里——做 RAG、Agent、工具调用、评估、安全、部署和成本控制
 
 
 
@@ -70,7 +87,7 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [Gemini CLI]()
-| [Codex]()
+| [Codex]() | [2026/06/29, Gorden Sun @Gorden_Sun, Codex 如何应用于办公和知识场景](https://x.com/Gorden_Sun/status/2071484947391823966), [2026/09/29, Hardy Chen @Chchenhao0129, Codex设置姥爷级教学](https://x.com/Chchenhao0129/status/2104778881475789091)
 | [OpenCode](https://github.com/anomalyco/opencode)
 | [Droid]()
 | [AmpCode](https://ampcode.com/news/neo)
@@ -94,7 +111,7 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 终端 AI 编码代理, 基于 badlogic/pi-mono, 提供完整的开发工具链. | Pi | ⭐⭐⭐ |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 终端 AI 编码代理, 基于 badlogic/pi-mono, 提供完整的开发工具链. [Pi Coding Agent 中文学习蓝皮书](https://github.com/xiaomoBoy/pi-bluebook) | Pi | ⭐⭐⭐ |
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | LangChain 官方出品的、专门做「深度自主研究」的实验级 AI Agent 框架, 核心能力是让 AI 自动完成复杂的长流程调研、分析、总结. 提供 [deepagents CLI](https://github.com/langchain-ai/deepagents/tree/main/libs/cli) | deepagents | *** |
 | [HKUDS/AutoAgent](https://github.com/HKUDS/AutoAgent) | 香港大学数据科学实验室开发的开源大语言模型代理框架, 实现了完全自动化和零代码的LLM代理创建与部署 | 多模型 | ⭐⭐⭐⭐ |
 | [](https://github.com/earendil-works/pi) | 58,524 |
@@ -195,9 +212,19 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 | [](https://github.com/lizyoko9/bitdance-agenthub) | 140 |
 
 
+## Person Agent
+-------
+
+[DeepTutor](https://github.com/HKUDS/DeepTutor)
+
 ## 其他
 --------
 
+[2026/07/02, 苏乐 @ai_suxiaole, WorkBuddy 从 0 到 1: 一份让妈妈也能用的 AI 助手教程](https://x.com/ai_suxiaole/status/2072514519990223112)
+[2026/07/01, 程序员小灰 @XiaohuiAI666, WorkBuddy 保姆级入门教程(完结篇)](https://x.com/XiaohuiAI666/status/2072156656323232245)
+[2026/07/07, AI搞钱Hacker @gaoqian2580, WorkBuddy进阶玩法](https://x.com/gaoqian2580/status/2074288985325899857)
+[2026/11/25, Cheery @cheery9998, 在小红书刷到一条 5.7 万收藏的 WorkBuddy 入门攻略, 把里面最核心、新手照着做就能立刻见效的部分压缩成了 5 步清单, 分享给大家. ](https://x.com/cheery9998/status/2125477082004091355)
+[2026/11/27, 白骏知识分享 @cj3214567667, 帮你讲清楚, WorkBuddy 和 Codex 的区别在哪](https://x.com/cj3214567667/status/2126134768006054059). 写周报、做 PPT、整理表格、批量处理本地文件，找 WorkBuddy 这类办公智能体更对路。修 Bug、重构、补测试、代码审查、提 PR，那就用 Codex，或者 Claude Code、Cursor 这类编程智能体。真正把它们分开的，还是前面那几条：能自己验证的测试闭环、隔离环境、仓库级上下文、对审查友好的 diff 流程。简易用之前，先看看自己的 IP
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
@@ -254,6 +281,13 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 | [](https://github.com/Agions/synerix) |
 | [](https://github.com/ruvnet/agent-harness-generator) | 把任何一个 GitHub 仓库变成它自己的 AI Agent——带专属 CLI、MCP 服务、记忆和签名认证, 能直接 npm 发布. 你通过浏览器或者命令行告诉它你要什么, 它生成一个完整的 npm 包, 里面有专属的 npx 命令、MCP 服务、项目记忆、权限策略和 Ed25519 签名认证. 这套框架可以跑在 Claude Code、Codex、pi、Hermes 等 8 个 Agent 平台上, 还内置了 19 种垂直场景模板(开发、研究、交易、法律等)| NA | ⭐ | 272 |
 | [](https://github.com/topcheer/ggcode) |
+| [pool](https://github.com/poolsideai/pool) | Poolside 做的编码智能体, 既能在终端里用, 也能当 ACP 服务或客户端, 还能脚本化批量跑任务. 能按好几种方式跑: 直接在终端里交互、当 ACP 服务端、当 ACP 客户端, 或者用 pool exec 非交互执行. |
+| [](https://github.com/HKUDS/OpenOPC)
+| [](https://github.com/babygoton/WorkDaddy) | WorkBuddy、CodeBuddy 桌面端增强助手: 签到猫猫旅行成长计划查询、多账号独立备份、点切即用; 免打扰模式让 AI 无人值守跑长任务; 跨账号会话迁移、异常中断自动续接; 暂存/快捷提示词; 毛玻璃主题与更多实用功能. [让 WorkBuddy 更好用](https://workdaddy.dev/zh-cn), 切换账号时自动复制当前会话, 换个账号也能接着聊. 再加上主题、会话工具和自定义自动化, 让 WorkBuddy 更顺手. |
+| [](https://github.com/makecindy/cindy) | Cindy 是一个开源、开箱即用的 AI Agent. 连接你的多台电脑与手机, 把熟悉的 Agent、模型和已有订阅放在一起, 培养一个懂你工作方式的伙伴.
+| [](https://github.com/y5ez3g/facadecode) |
+| [0xfe-project/eta](https://github.com/0xfe-project/eta) | 一个跑在你自己机器上的开源多智能体工作台, 核心卖点是“本地主权 + 自带模型账号(BYOK)+ 状态完全可见可改”. 它不是又一个云端 Agent SaaS, 而是把 Claude Code / Codex 那类“助手”搬回你本地, 并且把记忆、提示词、工具、协议全部摊开给你看|
+| [](https://github.com/botiverse/oar) | 前 Kimi 大佬 @xiaoxxchan 参与的开源项目 OAR. 已经被 DeepSeek Harness 用上了   句话: 它让你的产品用同一套代码, 统一调度各种 Coding Agent 我再详细说一下, 它解决了什么问题. 假设你想做一个自己的 AI 编程工具, 让用户自己随便选: 用 Claude Code、Codex, 还是 DSH、甚至是 Pi 等等 |
 
 
 # Design
