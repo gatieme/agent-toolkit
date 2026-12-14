@@ -156,7 +156,47 @@ X 原始文章: [Loop engineering: the 14-step roadmap from prompter to loop des
 
 [2026/09/28, dontbesilent @dontbesilent, 怎样把你的经验教给 AI？这套方法已经间接带来七位数收入](https://x.com/dontbesilent/status/2104255377248575788) 这套把个人经验教给AI的方法核心是: 先定义具体任务, 让AI生成初版, 再用真实案例测试, 定位错误是目标、过程还是表达问题, 接着将纠正整理成可复用的通用规则, 必要时用理论解释规则原理, 最后用正例、反例和跨领域案例复测. 制作中可调用已有Skill辅助. 关键价值在于人基于现实判断指出AI错误, 将其沉淀为规则, 形成迭代闭环, 让AI真正解决现实问题.
 
-[2026/11/19, WquGuru @wquguru, 监督一个比你聪明的人: 拆解土豆姐的 Agent 与 Lint 工程哲学(长文慎点)](https://x.com/wquguru/status/2123269893588152709) [土豆姐 @poteto](https://x.com/@poteto)的 Agent 工程哲学, 本质是把"监督强者"制度化: 不靠提示词劝 AI 自觉, 而靠代码库、类型、Lint、测试和验证工具逼它就范. ① **需求阶段**先让 Agent 用大白话复述问题、反向采访人类, 减少误解; ② **认知阶段**用 `/how`、`/why`、`/teach`、`/recall` 查运行链路、历史动机和近期上下文; ③ **规划阶段**少写纸面长计划, 改用 README、短验证清单和可丢弃原型拿实证; ④ **架构阶段**用 `/architect` 跨模型出候选接口, 再交叉评审, 发现多处补丁、any、强转等逃生舱口就推翻重画. ⑤ 最关键的是**纠错防线**: 每次人工纠正都要升级为机器约束, 优先级是架构消灭问题 → 类型/Lint/CI → 测试 → Skill/文档 → 人工审查. 注释和 AGENTS.md 只做最后兜底, 因为自然语言不可执行, 还容易被 Agent 当成偷懒借口. ⑥ 后用 Feature Map、Agent 专用 CLI、截图录屏、状态图和形式化**验证**, 让 Agent 自己跑应用、交证据. 人类不再逐行盯代码, 而是审目标、边界、数据结构和验证产物——这才是"将将"而非"将兵".
+[2026/12/02, 数字生命卡兹克 @Khazix0918, Prompt和Skill之后, 我们可能都得学一点「AI管理学」. ](https://x.com/Khazix0918/status/2127977232861974939) 这篇文章提出了一个核心命题: AI时代正催生一门全新的"AI管理学". 作者用"3000个Agent"的思想实验揭示了一个关键矛盾——智能供给可以指数级增长, 但人类驾驭智能的能力增长极其缓慢, 我们正以前所未有的速度获得超出自身驾驭力的生产力. 要驾驭这种规模, 人需要六种核心能力: 定义问题(知道什么值得做)、系统抽象(把复杂任务拆成可协作结构)、建立真值(构建验证机制防止集体犯错)、配置智能(按边际收益分配Token资源)、制度设计(把个人判断编译成可复用的系统约束), 以及价值治理(用清晰的价值观约束AI力量的边界). 文章最深刻的洞见在于: 当解题能力可以被大量购买时, "出题水平"才是真正的瓶颈; 而验证成本将决定智能规模的上限. 更吊诡的是, 若教育变成让AI替我们思考, 我们反而会失去驾驭AI最需要的能力——人类依然需要读书、实践、保持好奇心, 甚至可能比任何时代都更需要.
+[2026/12/02, Yooee @Yooeec3, 每个人都应该读的一篇文章！！！学好AI管理, 学习在未来同时调度3000个高水平Agent！](https://x.com/Yooeec3/status/2128037890328527209)
+
+
+[2026/12/03, Mr Panda @PandaTalk8, 你的野心, 就是你 Agent 的瓶颈](https://x.com/PandaTalk8/status/2128738976299385057)
+[2026/12/03, bbshare @shadouyoua, 你的野心, 才是 Agent 真正的瓶颈(翻译自Anthropic Claude Code 团队)](https://x.com/shadouyoua/status/2128283015654912060)
+[2026/12/02, 夙愿学长 @suyuan1711, 【译】你的野心, 才是 Agent 的瓶颈(Your Ambition is your Agent's Bottleneck)](https://x.com/suyuan1711/status/2128042140987253054)
+[2026/12/03, 唯庸 @weiyong_wang, [译] 你的野心, 就是 Agent 的瓶颈: 把目标放大 10 到 100 倍, 再学会验证、决策与砍掉](https://x.com/weiyong_wang/status/2128379446453584334)
+这篇文章指出: 制约 AI Agent 发挥威力的瓶颈, 往往不是模型能力, 而是人自身的保守预估和模型的自我低估. 作者借 1900 年代美国工厂换电动机仍沿用旧布局的史实说明, 真正的跃升需要重画蓝图, 而非“旧计划提速”. 当“把东西做出来”的成本骤降后, 瓶颈便转向验证产出、拍板取舍、果断砍掉不该留的东西. 文章提出“倍率之梯”(2→100 倍)、工期除以 30 的练习, 以及清空待办、用二十次实验替代争论、把拿不准的直接做出来、主动打造替代自己产品的野心, 并强调回滚率、IMPOSSIBLE.md 等纪律. 核心是: 先用十倍目标揪出真瓶颈, 再以扎实验证和止损纪律守住“十倍经得起验证的产出”.
+
+[2026/12/03, Leo @double_burger_2, 很多人用了半年 Coding Agent, 最后得出两个极端结论: 要么觉得它只适合打杂写点小功能, 要么觉得它只会批量吐垃圾代码](https://x.com/double_burger_2/status/2128147020489896276) Anthropic Claude Code 团队的 [Addy Osmani(@addyosmani)这篇长文](https://x.com/addyosmani/status/2128026328871952420), 专门拆解了团队该怎么把 AI 从 2 倍提速推到 10 倍、100 倍产出, 同时不把产品堆成垃圾场.
+
+
+[2026/11/30, MarkBai｜鲸鱼娘的人类运营 @MarkBaii, 当 Agent 替你工作时, 如何保持独立思考？](https://x.com/MarkBaii/status/2127214025541050517)
+
+[2026/12/02, 云辰 Cyan @CyanCloud77, 观察到最近的几个 Vibe Coding 范式的变化 👇](https://x.com/CyanCloud77/status/2128060568863117586) ① Pstack  > Superpowers, 越来越多人开始使用 Pstack; ② 代码既是事实, 不要让 ADR 充斥你的仓库, 及时更新ADR;  ③ 不要有注释, 过时的注释只会害了你; ④ 建立Loop 或者自动化的过程, 就是建立一个相信 Agent 的过程, 没有通用范式, 只有耐心指导; ⑤ 御三家: Claude > Gemini >> GPT, Gemini 更适合国人体质.
+
+[2026/12/03, 星川 ✨ StarFlow @star_flow_ai, 还别说, 土豆姐的「许愿式编程」真有点东西！](https://x.com/star_flow_ai/status/2128304306256572430)
+
+Greg Isenberg 这篇走红的 AI Agent 实战指南 [2026/12/03, GREG ISENBERG @gregisenberg, How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)](https://x.com/gregisenberg/status/2128546860163879229), 核心不是那几个提示词模板, 而是把「用 AI」从聊天框拉回工程化. 大家用的是同一个 Claude、Grok Bot 或 Gemini, 差别全在模型外面那层纯文本脚手架. 全文七步: ① 先像给新员工交需求简报那样写清目标(Goal)、上下文(Context)、完成标准(Done looks like)、避坑(Avoid)和自查(Check your work); ②再给它装上记忆系统, 建 `brain/` 记忆文件夹(`AGENTS.md` 定规则, `me.md`、`voice.md`、`facts.md`、`taste.md` 存人设与审美, `people/`、`projects/` 分页, `handoff.md` 交接文档); ③ 编写你自己的技能库, 把重复工作沉淀成一页 `SKILL.md`; ④ 用评测(Evals)来测试它, 用 `evals` 题库加 `PASS/FAIL` 裁判做质检, 改一处、考一遍、涨了才留; ⑤ 打磨你的品味和主观能动性, 用 taste.md 把「毙掉理由」写成审美红线, 并给 Agent 划清自主边界; ⑥ 同时运行多个 Agent, 多 Agent 并行时由「经理」派活、异模型质检; 最后接工具、设定时晨报与夜间复盘. 最值钱的是坚持把记忆、技能、评测都存成本地纯文本. 模型每三个月洗牌, 文件在你手里, 模型就成了可替换插件. ⑦ 接入工具并设好定时任务, 真正卡住多数人的不是 Token 额度, 是自己的验收时间——说不清「什么叫好」, 写不出非黑即白的评测题. 执行成本归零后, 拼的就是品味和愿不愿花一下午把标准写下来. 今晚先建个 brain 文件夹就够了. 翻译版本 [2026/12/04, TigerTide · AI @TigerTide1024, 如何把 AI Agent 用到炉火纯青(Claude、Grok Bot、Gemini 等)](https://x.com/TigerTide1024/status/2128827130964582533), [2026/12/04, 唯庸 @weiyong_wang, [译] 如何把 AI Agent 用到强得离谱: 简报、记忆、Skill、评测、品味, 七步搭起模型外面那套体系](https://x.com/weiyong_wang/status/2128802786020057188)
+
+[2026/11/27, Kobin @KobinFlow, 别再往 Agent 里堆 MCP 和多代理了: 拆透 2026 顶流方案后, 我只留了这套三层个人 OS](https://x.com/KobinFlow/status/2126269790088052769) 这篇文章主张: 与其不断往个人 Agent 里堆 MCP 和「多代理」, 不如把系统建在三层确定性工程上——纯文本状态、按需执行、物理护栏. 作者先用真实账本点破「加法陷阱」: 关掉界面开关的 69 个 Skill 仍在启动时吃掉约 10k Token; PixelLeak 式越界让 Agent 把 13,000+ 张内网截图挂上公开仓库, 凸显安全盲区. 随后给出三层: `~/.paos/brain/` 共享纯文本大脑, 200 行 MEMORY.md 作指针, 靠 /triage 与 /reflect 形成闭环; 执行层按 CLI 与受限 MCP 分流, 用渐进式披露控佣, 80% 的活单兵直跑, 多代理只在冷启动盲审等场景使用; 护栏层是 OS 沙盒加工具权限双锁、PreToolUse 词法门禁(Fail-Closed)以及预算、步数、修复次数三道熔断. 最后给出零依赖仓库 [minimal-personal-agent-os](https://github.com/kobingogo/minimal-personal-agent-os), 30 秒装好并点亮第一道红灯. 核心结论: 可靠的个人 AI OS 不靠塞更多框架, 而靠把概率模型关进确定性笼子.
+
+[2026/11/29, 李简AI @Guluhehe, 穿越语言的迷雾: Context、Memory 和 Knowledge 究竟在讨论什么？](https://x.com/Guluhehe/status/2127018820636479857) 11 月 AI 圈集中涌现了 Anthropic 的 Memory(含 Dreaming 机制)、Notion 的 Shared Context System、LangChain 的 Knowledge Factory(Curator Agent)等概念, 看似相近却各有侧重. 本文指出, Memory、Knowledge、Context 并非互斥的信息类型: Memory 侧重 Agent 的经历, Knowledge 侧重提炼后的规范, Context 则是当前任务按需装配的信息. 在多人多 Agent 协作下, 还需单独关注 Work State, 即工作推进到哪、谁负责、哪些条件未满足. 由此可将工程版图分为三域: Context Engineering 解决“给当前执行者提供什么信息”, Memory/Knowledge Engineering 解决“如何让经验持续积累并复用”, Coordination/State Engineering 解决“如何让不同参与者可靠接续”. 并举例对比 TeamAI 与 LoopForge、teamEvolver 的 True Replay、LoopForge 与 Multica, 说明相似项目实则解决不同问题. 最终建议先问三个问题, 再决定建什么系统, 而非被术语带偏.
+
+类似 Pocock(mattpocock/skills), pstack(cursor/plugins/pstack), tstack(t3dotgg/tstack), Osmani(addyosmani/agent-skills) 的"AI 编程技能包"(Skill Pack 近一年爆发. 社区的 [Simon Hakansson](https://github.com/0fflineDocs) 做了 [四家并排的"Skill Packs"看板](https://simonhakansson.com/skill-packs), 每日从 GitHub 同步上游变更的单页看板(页面上有 POCOCK/POTETO/THEO/OSMANI 四栏, 以及 UPDATES、SOURCES 区, 标注“Upstream changes checked daily").
+
+[2026/12/07, MM逗 @he_meiling85787, 看完土豆姐的 AI 提示词 X 推文, 我把"4 句心法"重做成了一套 6 步人机协作协议(附 5 套通用指令)](https://x.com/he_meiling85787/status/2129787645236842623) MM 逗看完土豆姐 Lauren Tan 的 AI 提示词推文及《All Code Is Slop (Except Mine)》演讲, 把她的“4 句心法”重做成 6 步人机协作协议. 土豆姐靠多 Agent 并发月合 2500–3000 个 PR、回滚率约 0.5%, 其“信任金字塔”很反直觉: 架构、校验、测试垫底, 自然语言提示词是最脆弱的顶层. 真正拉开差距的不是背咒语, 而是人机分工——人定目标、给标准、拍板; AI 探索、补全、执行、交证据. 文章拆出目标驱动、意图对齐、认知增强、证据驱动 4 条逻辑和 7 个坑(狂想无约束致幻觉、提示词长不背锅、清单只能降频), 并补入“自主执行”“持续进化”, 升级为 Amber AI Collaboration Protocol V1.0(目标→对齐→认知→执行→证据→进化), 按任务复杂度动态伸缩. 文末附 5 套通用指令: 突破局部优化、真实意图对齐、专家认知补全、证据驱动验证、错误复盘沉淀. 结论: 多背提示词不如挑一个头疼任务把协议跑通一次.
+
+[2026/12/12, meow @meow2149, 跟着土豆姐学 AI 编程, 11 个值得收藏的 Agent 实战技巧](https://x.com/meow2149/status/2131425675798270280) ① 让 Agent 用自己的话复述需求; ② 不断扩充自己的专业词汇; ③ 尝试妄想式提示词(Delusional Prompts); ④ 不要过早接受 Agent 的第一版结果; ⑤ 不要过度追求最小改动; ⑥ 在提示词中加入 empirical; ⑦ 将更多 Token 投入实证与形式化验证; ⑧ 通过消融实验精简 Agent 指令; ⑨ 构建信任 Agent 的反金字塔(Inverse Pyramid); ⑩ 多 Agent 并行时, 只关注必要的决策信息; 11 先实现原型, 再讨论方案;
+
+[2026/12/11, Royce Chen @rchen1386, 土豆姐「许愿式编程」实测: 快 109 倍、砍掉一半代码, 还揪出 22 个隐藏 Bug](https://x.com/rchen1386/status/2131179709283336578) 博主在模拟支付项目中实测“许愿式编程”: 要求提速100倍后中位提速109倍且结果一致; 删一半代码净砍56.3%、29个API零破坏; 把6个历史Bug转成属性测试, 另揪出2个隐藏漏洞; 提炼46条不变量, 24条获证、22条反例全复现, 共查出22个真Bug. 结论是: 设定夸张目标加硬验收标准, 能逼AI跳出打补丁模式, 但需先备份并挂好测试.
+
+[2026/12/07, 蓝哥AI @0xlangeai, 关于 coding Agent 怎么在团队落地, @poteto  和 @ZoharEiny 这场争论把最核心的分歧摊开了: ](https://x.com/0xlangeai/status/2129798915251966198) @poteto 建议地基优先, 按"信任金字塔"来: 先改 codebase 和接口设计, 再补 lint、类型、测试等静态约束, 再加运行时和形式化验证, 最后才少量用 AGENTS.md、rules、Skills. 核心是一句话: Agent 重复犯错, 就把它写进可执行检查, 而不是再加一句提示词. @ZoharEiny 的方法时"治理优先". 多数团队没有 Grok Bot 那样的人才密度. 规模一大, 没有共享层就会出现重复建设, token 成本也会失控, 所以组织级共享平台、rules、Skills 得早点建. 所以这场争论其实没有绝对对错, 本质是「确定性代码地基」和「组织级共享治理」谁先谁后. 两派观点、关键数据和折中方案整理在一张图里了.
+
+[2026/12/07, Yu An @YuAnytq, 今年下半年一个很明显的信号: 很多人已经不怎么卷「哪个模型单次回答更强」了, 转而开始卷 Agent 能不能真的把活干完.](https://x.com/YuAnytq/status/2129927115160396246) 作者按研发卡点串起 5 个高星开源工具: ① `stablyai/orca` 并行编排已有订阅并隔离工作区; ② `bytedance/deer-flow` 提供沙箱与持久记忆, 支撑长时程任务; ③ `google-labs-code/stitch-skills` 把设计稿直连前端生成; ④ `wrong-nebula/forma` 以轻量 Rust 3D 引擎+MCP 降低建模成本; ⑤ `alibaba/open-code-review` 先做确定性筛选, 再把逻辑缺陷交给大模型省 Token. 落地顺序是调度底座→垂直任务工具→合并前审查, 核心是把确定性动作交给传统管线, 只让大模型做推理节点. 先用 deer-flow 或 orca 搭好任务调度和沙箱边界 → 按垂直任务挂 stitch-skills 或 forma → 最后用 open-code-review 做合并前审查. 真正省钱又稳定的工程链路, 都是把确定性动作收回给传统代码和管线, 只把需要推理的节点留给大模型.
+
+[2026/12/08, Pei @XiaotiaoWang, 2026年开发者用 Git Worktree 配合 Worktrunk、Crystal、Vibe-Kanban 等工具实现多 Agent 并发隔离, 避免改动冲突, 让编码从单线程升级为多线程. ](https://x.com/XiaotiaoWang/status/2130090067351732241) 2026年开发者用 Git Worktree 并发隔离: 原生零依赖秒级检独立目录共享历史; Worktrunk 一键建树自动复制环境链接缓存免重装; nimbalyst(原 Crystal) 桌面可视化管控多 Agent 工作树会话; Vibe-Kanban 任务卡片绑独立 Worktree 与 Agent 并行推需求. 掌握隔离, 编码从单线程升级多线程.
+
+[2026/12/11, 刘老板（赛博版）@boss_leo_liu, 《土豆姐 LaurenTan 与 Matt Palmer 的直播笔记》](https://x.com/boss_leo_liu/status/2131288328884613299)
+
 
 # 📊 1 结构化执行(Structured Execution)
 -------
@@ -209,6 +249,8 @@ X 原始文章: [Loop engineering: the 14-step roadmap from prompter to loop des
 
 [2026/11/20, Saurav @saurav_tweets, 最近一直在探索 vibecoding 老实说, 这基本上就是你需要的一切](https://x.com/saurav_tweets/status/2123724003781255599) 包含了 grill-with-doc, research, to-spec, impeccable, ui-ux-pro-max, frontend-design, react-best-practices, composition-patterns, supabase-postgres-best-practices, code-review, find-bugs, test-driven-development, webapp-testing, systematic-debugging, security-revie, verification-before-completio
 
+
+思考伙伴工具清单 [@mattpocockuk 的 grill-me](https://github.com/mattpocock/skills), [@obra 在 v7.0.2 中的头脑风暴功能](https://github.com/obra/superpowers), [doc-coauthoring](https://github.com/anthropics/skills)
 
 ### 1.1.1 Specification Driven WorkFlow
 -------
@@ -276,8 +318,11 @@ yibie @yibie, Superpowers 6: 用 Fable 5 跑 25 个自治实验, 砍掉 60% 成�
 | [stvlynn/agentic-coding](https://github.com/stvlynn/agentic-coding) | 语言和框架无关的 Agent 驱动项目模板, 任何 Agent 打开仓库应先读 AGENTS.md 获取规则、文档地图和演进策略. 提供完整文档体系: docs/project/(项目概览、架构、边界)、docs/frontend/(Feature-Sliced Design 约定)、docs/backend/(Domain-Driven Design 分层约定)、docs/operations/(开发、CI/CD、部署指南)、docs/quality/(测试与代码审查期望)、docs/decisions/(架构决策记录 ADR)、deploy/(Docker/Kubernetes 部署资产). 技术栈: Makefile 100%(纯模板仓库). 适用于需要标准化项目结构和文档体系、让 AI Agent 快速理解项目约定的团队. | 任何能读 Markdown 的 AI 编码代理 | ⭐ | 28 |
 | [dualface/ste-zh](https://github.com/dualface/ste-zh) | 一个面向 AI Agent 的任务汇报规范 skill. 借鉴航空与工业界严谨的 ASD-STE100(Simplified Technical English, 简化技术英语)原则, 约束 Agent 用清晰、严密且无歧义的中文汇报工作结果. Agent 的日常汇报常常过程冗长、推测含糊, 或者漏掉关键的验证证据. 显式激活 ste-zh 后, Agent 将遵循受控中文规范进行汇报: 关键信息先行、实证说话、状态固定、一目了然. 未激活时, 任何回复都不受影响 | ALL | ⭐ | 869 |
 | [](https://github.com/ricocc/vibe-workflow) |  Vibe Workflow 是一个按需调用的 Skill, 用来整理网站和 Web App 的开发约定, 并让每次改动都有迹可循.  设计规范、开发命令和验收标准可以留在项目里. 之后换个会话继续做, AI 也能查到该按什么约定改、怎么验证. 你可以只说这次要做什么, 例如整理开发文档、修一个问题, 或者审查当前改动. Agent 只读取当前任务需要的项目资料和模板.  小改动走简短的实现和检查, 涉及一整条用户流程时, 再按需补规格或计划. |
+| [](https://github.com/RinDig/icm-architect) | 将流水线拆分为带编号的文件夹: 顺序由编号决定, 上下文由嵌套层级承载, 状态写在 Markdown 里. 一个智能体顺着目录树往下读, 就能完成多智能体框架的工作. 不需要编排 YAML, 也不需要调度器队列: 步骤 03 负责写入, 步骤 04 负责读取, 调试层的大部分工作都省了; 重构模式会把旧仓库整理成文件夹、契约、工厂、产物、废弃文件, 先绘制地图, 再动手移动. 其真正主张不是「文件夹比代码优雅」, 而是「当状态能被 ls 出来, 一半编排代码就没有存在的理由」. 它把多智能体框架里最贵、最难调的那部分——谁先跑、状态存哪、跑歪从哪一步开始——从内存和日志里搬回文件系统, 让一个 Agent 顺着目录树读下去就能顶替一整个编排层. 所有工作区都由 sequence(编号步骤)、shelf(同形文件集合)、catalog(向下指路的小索引) 三块积木搭成, 组合成 Pipeline、Record library、Knowledge bundle、Context map、System map, 可嵌套. 每步结尾挂一个 check(人 / 脚本 / 小模型), 错了当场拦住, 不带病进下一步. [2026/12/08, 沐阳 @yyyole, 有没有可能, 一个文件夹, 就是一个Agent Harness?](https://x.com/yyyole/status/2129980943100489904) |
 
-### Domain-Driven Design (DDD)
+
+
+### 1.1.3 Domain-Driven Design (DDD)
 -------
 
 
@@ -542,6 +587,8 @@ input event
 
 [2026/11/21, River Leaf @riverleaf88, AI 编程多智能体编排层 / 控制面产品综述](https://x.com/riverleaf88/status/2124089345271558344) AI 编程正从单线程 Agent 迈向多 Agent 并行编排. 生态分三层: 执行层(Claude Code、Codex、Amp 等)负责实际写代码; 云端异步层(Devin、Jules、Copilot Agent)做 Issue-to-PR; 编排控制面(T3 Code、Paseo、Multica、Herdr 等)不造模型, 只调度本机已装 Agent, 解决并发隔离、状态可视化与远程审批. 编排层裂变为五派——桌面 Worktree 并行、终端 TUI 复用、本地 Daemon+手机遥控、团队看板/ChatOps、高自治 Swarm 实验. 共性是靠 Git Worktree 或沙盒隔离、BYOA 不锁模型、把滚动日志沉淀为可审 Diff. 选型逻辑: 个人多开选 T3/Paradev/Crystal, 终端党选 Herdr/cmux, 离桌审批选 Paseo/Lody, 团队流程选 Multica/Paperclip/Raft. 趋势是执行层上吞协作、编排层下沉闭环, "1–2 个引擎 + 1 个控制面"将成标配.
 
+[2026/12/02, Edison @Edison_aware, 【译】从零设计多 Agent 编排工具: 核心架构与工程取舍 ](https://x.com/Edison_aware/status/2128014506366550262)
+[2026/12/02, Edison @Edison_aware, 【译】如何从零构建一个多智能体编排器(下) ](https://x.com/Edison_aware/status/2128151933399744855) 这篇多智能体编排工具(第二部分)主要探讨了从Demo走向生产级的工程问题.
 
 ## 2.1 Agent/subAgent Teams
 -------
@@ -643,6 +690,8 @@ input event
 ### 2.2.3 Agent Teams Workflow
 -------
 
+[2026/12/01, Su @Sukiea1008, `/swarm`完整实战手册: 5套现成指令, 随时随地拥有一个项目组](https://x.com/Sukiea1008/status/2127760101973098874) `/swarm` 把单 AI 串行干活变成多 Agent 并行协作: 主窗口当协调者拆任务, 各执行者独立上下文同时开工, 再由审校员统一核查打回. 适合能并行的活(一稿多平台改写、竞品调研、产品对抗评审、策略风控、多市场本地化), 不适合必须串行的长流水线. 用好的关键是像管项目: 先放一份 `brief.md` 统一口径, 各人写入独立文件物理隔离; 故意让增长派与审美派互相挑刺; 审校标准要写成可核查的硬规矩, 别写"提高质量". 起步 3–4 人足够, 从 0 到 1 的核心判断仍由人把关. 配合 /learn 沉淀经验、/btw 旁路提问不打断主线, 一个人也能跑出小团队的节奏.
+
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [jayminwest/overstory](https://github.com/jayminwest/overstory) | 多智能体编排工具, 将单个编码会话转变为多智能体团队, 通过 tmux 在 git 工作树中生成工作代理, 通过自定义 SQLite 邮件系统协调它们, 并通过分层冲突解决合并它们的工作. 可插拔的 AgentRuntime 接口允许在 Claude Code、Pi、Gemini CLI 或自定义适配器之间切换. | 多 Agent 支持 | ⭐ | 1,196 |
@@ -682,6 +731,8 @@ input event
 
 Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Parallel Workflow 完成多 Agent 并行编排和管理. 最终组合多个 Agent 协同工作, 保障复杂任务的高效完成.
 
+[2026/11/21, River Leaf @riverleaf88, AI 编程多智能体编排层 / 控制面产品综述](https://x.com/riverleaf88/status/2124089345271558344) AI 编程正经历第三次范式转移: 从 Copilot 行级补全, 到 Claude Code 等单线程 Agent, 如今进入多 Agent 并行编排时代. 工具生态分三层: ① 执行层(Amp、Claude Code、Cursor 等原生引擎)、② 云端异步层(Devin、Jules 等 Issue-to-PR 沙盒)、③ 编排层(T3 Code、Paseo、Multica 等 BYOA 调度器, 复用本地 Agent 不造轮子). 编排层又分五派: ① 桌面并行工作区派(GUI + Git Worktree): 桌面 worktree 并行(T3 Code、Paradev)、② 终端原生与极客复用派(TUI / Multiplexer: Herdr、cmux、③ 自托管控制面与移动远程派(Local Daemon + Mobile)自托管移动遥控(Paseo、Lody)、④ 团队协作、看板与工单派(Project Management/ChatOps): Multica、Paperclip)、⑤ 高自治集群/Swarm 实验派. 选型核心在匹配习惯: 个人多开选轻量 GUI, 终端党与远程 SSH 用 TUI/持久化服务, 常离工位要手机审批选自托管 Daemon, 团队研发则上带预算熔断与审计的看板控制面. 趋势是执行层向上吞并轻度协作, 编排层向下深耕闭环, 未来标配为「1~2 个底层引擎 + 1 个控制面」.
+
 ### 2.3.1 (multi)Agent Parallel Orchestrator
 -------
 
@@ -714,7 +765,7 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [](https://github.com/gastownhall/gastown) | 16,990 |
 | [](https://github.com/y5ez3g/facadecode) | Facade Code 在你的机器上运行一群 AI 编程 CLI. Agent 可以互相查找、发消息、读屏和往终端里打字. 你可从 Shell、VS Code 或任何支持 MCP 的应用指挥它们. 每台机器运行自己的 Orchestrator, 通过 SSH 互连. |
 | [](https://github.com/ericwang915/agent-hive) | 一只蜂后, 一群蜜蜂. 让你的编程 agent 像蜂群一样协作. 变成一支看得见、能定时、可指挥的小团队. 每个 agent 都是一只有名字、有表情、有分工的蜜蜂. 干活时上下浮动, 闲下来打瞌睡, 从青铜一路升到大师, 每升一级换一个造型.  |
-
+| [](https://github.com/awslabs/cli-agent-orchestrator) | CLI Agent Orchestrator (CAO) 是一个开源的多 Agent 编排框架, 面向 Claude Code、Kiro CLI、Codex CLI、Antigravity CLI、Hermes Agent、Kimi CLI、MiniMax Code、GitHub Copilot CLI、OpenCode、Oh My Pi 和 Cursor CLI 等 AI 编程 CLI. CAO 会把每个 Agent 运行在隔离的 tmux 会话中, 并通过 Model Context Protocol (MCP) 以 supervisor-worker 模式协调它们. 一个 supervisor Agent 可以并行、串行, 或以 swarm 方式把任务分派给多个专长不同的 Agent. |
 
 ### 2.3.2 (multi)Agent WorkFlow
 -------
@@ -729,6 +780,7 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [0xNyk/council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) | 18 个 AI 人格角色以结构化方式共同审议决策, 产生真正的多角度分歧而非单一模型的"换装表演". 核心理念: 结构化异议优于虚假共识. 采用极性配对设计(如苏格拉底摧毁假设 vs 费曼从第一原则重建), 多 Provider 自动路由(Claude/OpenAI/Gemini/Ollama/NVIDIA NIM/Cursor)将成员分散到不同 Provider 确保模型多样性. 三种审议模式: Full(3轮)/Quick(2轮)/Duo(2成员辩证). 20 个预定义领域 Triad 覆盖架构、策略、伦理、调试等. CC0 许可. | Claude Code<br>Codex<br>多 LLM Provider | ⭐⭐⭐ | 3,085 |
 | [mtarcure/claude-vibe-squad](https://github.com/mtarcure/claude-vibe-squad) | Claude、Codex、Gemini 都订阅了, 真干活时还是一个窗口聊到底, 什么任务都丢给同一个模型. Vibe Squad 的做法是只跟一个协调员对话, 它叫 Chrono, 把目标拆成任务, 再按活的性质挑专家和模型去干. 专家有 71 个, 分布在 Claude、Codex、Gemini、Kimi、Grok 五家, 每个专家的职责、思路、什么活必须拒绝, 全是一份 Markdown, 打开就能改. 每个任务单独开一个 git 工作树, 任务文件里写明只准改哪些文件, 测试过了才合并回来. 涉及安全或需要拿主意的活还要过一道审查, 审查的一定是另一家的模型, 不让一个模型给自己的活签字. 跑完的经验记进仓库外的私有 Markdown, 下次开工前先读一遍, 同一个坑不交两次学费. 行为全靠 Markdown 定义这点我挺认, 加个专家就是新写一份文档, 不用碰代码. Mac 上一个 tmux 会话就跑起来, 不用装后台服务. 手里几家订阅闲着的, 可以拿它把这些模型排上班.  | Claude Code<br>Codex<br>多 LLM Provider | ⭐ | 174 |
 | [](https://github.com/huacnlee/noop) | ⭐ | 192 |
+
 
 ## 2.4  Agent Operating System(One Person, One Software Company)
 -------
@@ -753,6 +805,8 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [crew44](https://github.com/getcrew44/crew44) | 本地优先的 AI 专业智能体编排器, 将已有编码 Agent 转变为协调团队(Go+React+Electron 架构). 核心概念: Runtime→Agent→Skill→Handover→Goal, 每角色绑定最合适模型, SKILL.md 技能累积复用, 独立 git worktree 隔离, 全部运行在 127.0.0.1 无遥测无云端. 支持 11 种 Runtime(Claude/Codex/Cursor/Gemini/OpenCode 等), macOS/Windows/Linux 三端, MIT 开源. | 多 Agent 支持(11种Runtime) | ⭐ | 328 |
 | [](https://agent-company.dev/) |
 | [](https://github.com/tutti-os/tutti) | 1,853 |
+| [](https://github.com/kobingogo/minimal-personal-agent-os) | 一键开箱的跨客户端个人 Agent OS; 统管 `Claude Code/Codex/.agents/Antigravity/Cursor` 五端: 1 秒五端税与断链扫描 paos matrix、50ms 跨端技能+插件切档 paos use -p、四端受管块记忆同步 paos sync、Claude+Codex 双端门禁 paos harden --all、Worktree 隔离与零记忆金鱼盲审 paos run -w / paos review、零端口原生巡检 paos cron): 实证论文与安全报告: Google/DeepMind/MIT Towards a Science of Scaling Agent Systems(arXiv:2512.08296)、keli-wen/agy-staff、Glow Labs PixelLeak(2026-09-29)、Apiiro / GitGuardian(2026-11)|
+| [](https://github.com/langbot-app/LangBot) | 它干的事特别接地气，就是把ai agent和可视化工作流一键塞进微信、企微、飞书、钉钉、telegram、discord和slack这些日常聊天软件里，内置知识库、mcp和插件市场，deepseek、claude、gemini、dify、n8n甚至本地ollama全都能直接接。做独立站客服、社群答疑或者给自己搭个手机随时派活的私人助理，以前挨个平台调机器人接口能把人折腾疯，现在套一层开源中台全打通，省出来的全是维护精力。|
 
 # 📝 3 持久化记忆(Persistent Memory)
 -------
@@ -764,6 +818,8 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 2. [九原客 @9hills, 尝试了多种 Agent Memory 实现, 只有两种我觉得还有点用.](https://x.com/9hills/status/2059050876921393287) 将记忆划分为 6 类: ① 条目类/向量类; ② 卡片类/知识卡片; ③ 图谱类/关系图谱; ④ 画像类/Profile; ⑤ 记忆块类/Context Block; ⑥ 轨迹摘要类/Memory Stream;
 
 3. [2026/11/06, 陈大黄 @realchendahuang, 目前 AI Agent 记忆的几个主流技术路线基本可以收敛为三类: ](https://x.com/realchendahuang/status/2118506982772785472). 第一类是全自动向量与图谱记忆库, 典型代表是 OpenViking、Mem0、Letta 这类项目. 第二类是纯静态结构化文档流, 也就是目前主流 IDE 和 Agent 广泛采用的规则文件与 Skills 架构. 第三类是混合投影模式, 以本地 Markdown 为唯一真源, 把向量检索降级为轻量辅助索引.
+
+[《AI 如何拥有记忆？Agent Memory：从认知原理到系统设计》—— 开源电子书：正文、手绘风格配图、PDF、在线阅读与配套实验](https://github.com/MakiLoop/hello-agent-memory) 这是一份系统介绍 Agent 记忆的图解式中英文学习指南。它从认知科学中的记忆分类讲起，厘清记忆与上下文、RAG 等概念之间的关系；再给出一套通用的工程框架，用它拆解当下有代表性的记忆系统；最后讨论如何评价、如何设计一个记忆系统。无论你正在开发 Agent 应用、研究长期记忆，还是想弄明白 AI 为什么能“记住”你（或为什么“记不好”），都可以从这里开始。
 
 ## 3.1 用户习惯记忆
 -------
@@ -791,10 +847,16 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 
 [2026/11/24, Berryxia.AI @berryxia, 终于等到真正的记忆模型！554B 的模型, 记忆只有 48 MiB: MemT 1.0 Pro 的取舍！](https://x.com/berryxia/status/2125077988110962757) MemT 1.0 Pro 以 48 MiB/轨迹固定记忆状态, 在 554B 模型上实现长程记忆: 历史再长, 状态不增, 128K 下端到端延迟快约 1.86 倍. 代价是精确回忆弱, LongMemEval-S 仅 33.80, 远低于文本记忆系统. 它适合存经验偏好, 原始记录与审计仍应交由外部存储, 内外分工是当前最务实路径.
 
+[2026/11/29, meow @meow2149, 如果自己开发一款 Agent, 长期记忆系统应该怎么设计？](https://x.com/meow2149/status/2126748351265968611), 1、记忆准入(Memory Admission), 2、分层记忆(Hierarchical Memory), 3、双路径写入(Dual-path Writing), 4、主动记忆检索(Active Memory Retrieval), 5、后台记忆整合(Dreaming), 6、时序记忆与遗忘(Temporal Memory & Forgetting), 7、记忆隔离与安全治理(Memory Scoping & Governance), 8、程序性记忆(Procedural Memory), 9、存储架构(Storage Architecture)
+
+
+
 ### 3.1.1 Prompt 记忆
 -------
 
 [2026/06/28, AYi @AYi_AInotes, 现在用 Hermes 最聪明的做法, 不是堆提示词, 而是给它搭一个会自己复盘迭代的记忆循环, 越用越贴合你的工作习惯, 能力拉满.](https://x.com/AYi_AInotes/status/2071166757184643504) 作者提出了一套使用 Hermes 的最佳实践, 核心靠一份 Memory.md, 精准落地 4 步流程, 跑「会话学习 - 记录沉淀 - 迭代优化」闭环, 每次对话都承接过往经验, 不再重复踩坑、反复重说偏好.
+
+[2026/12/11, Chasen @chasen_liao, 最近在研究 Agent 记忆。。。然后我又去逆向翻了一遍 Claude Code v2.1.337 的源码，想知道全靠本地 MD 具体是咋做的，还是很多值得学习的地方的 👇 ](https://x.com/chasen_liao/status/2131380888562974869). [感觉也可以学习下codex的，开源无需逆向：](https://github.com/openai/codex/tree/main/codex-rs/memories)
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
@@ -845,6 +907,9 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [mworldorg/markdown-memory](https://github.com/mworldorg/markdown-memory) | 跨平台文件式记忆与提示词桥接工具, 打通 claude.ai(规划) ↔ Claude Code(执行) ↔ Obsidian(长期记忆)的跨会话上下文壁垒. 提供 12 个 Claude Code 技能 + 1 个 claude.ai 技能(mm-web-bridge), 通过共享 Obsidian Vault 存储项目 passport/handoff/session 日志. 提示词桥接将 claude.ai 中的想法转为可粘贴的自含任务, 项目生命周期管理(init/resume/save/handoff/next), git 自动同步到 claude.ai Project Knowledge, 2 个 MCP 工具(secret_scan/health). 技术栈: Python/TypeScript/JavaScript/PowerShell, Node.js(npx 安装), stdio MCP server(TypeScript), Obsidian vault(Markdown). 适用于跨会话持久化项目记忆、跨聊天交接、会话保存与恢复和项目概览仪表盘. | Claude Code<br>claude.ai<br>Antigravity IDE | ⭐ | 26 |
 | [XiaomingX/awesome-ai-memory](https://github.com/XiaomingX/awesome-ai-memory) | Awesome AI Memory - 大语言模型长期记忆项目精选列表 | ALL | ⭐ | 176 |
 | [](https://github.com/lilysttail/Resurface) | [2027/11/26, LuckySSS @sss_lucky68727, 我们的开源记忆系统 Resurface, 拿了 AML 记忆挑战赛第二期 开源方法榜·文本赛道第一🥇(61.22), 单项「记忆治理」也是第一. 不让大模型总结, 每句话原样存下来. ](https://x.com/sss_lucky68727/status/2123676931619168517)
+| [](https://github.com/zk-org/zk) | Go 写的命令行笔记助手，核心定位是：帮你维护一个纯文本（Markdown）的 Zettelkasten 卡片盒或个人 Wiki。它不是编辑器、也不是笔记服务端，而是围绕你已有的编辑器与终端，负责"建笔记、找笔记、串链接、做整理"这一层。
+一句话概括：把"笔记库"当成一堆本地 Markdown 文件 + 一个 .zk/config.toml 配置，用 CLI 做索引和检索，用 LSP 把能力喂给编辑器. 灵感随手存，自动整理成笔记. ▪️ 标签、双链、全文搜索，旧知识随叫随到; ▪️ 写文章直接调用历史素材; ▪️ 纯 Markdown，接入 Obsidian 也方便. |
+
 
 ### 3.1.2 Embedding 记忆向量化
 -------
@@ -870,6 +935,8 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [410979729/scope-recall-hermes](https://github.com/410979729/scope-recall-hermes) | 为 Hermes agent 提供作用域隔离的持久化记忆系统, 解决 agent 在新窗口/聊天中遗忘一切的问题. 三层架构(Journal 来源层 → SQLite 真值层 → LanceDB 向量检索伴侣层), 当前轮次召回(prefetch), 持久共享记忆 vs 本地临时上下文的作用域隔离, 混合检索(词汇/FTS/BM25 + 向量语义 + RRF 融合排序), 写时治理(确定性去重/近重复保守合并/规则提取/噪音过滤), 夜间对话摘要(批量 LLM/启发式记忆整合), Experience Kernel MVP(playbook + preflight 工具). 技术栈: Python 3.11+, SQLite, LanceDB(可选), sentence-transformers(可选), Hermes Agent 插件体系. 适用于 AI agent 长期记忆持久化、多窗口/多平台记忆隔离与共享、可审计可重建向量索引的记忆系统. | Hermes Agent<br>Python 代理<br>MCP 客户端 | ⭐ | 100 |
 | [](https://github.com/IAAR-Shanghai/Awesome-AI-Memory) | 1,328 |
 | [](https://github.com/Elio896/dsh-familiar-memory) | 给 DeepSeek Harness 做的本地记忆层, 把「图记忆更准」当场证伪. 🔹实测 neuron 方案 100% 命中、70 条、2.93 分; bm25 94% 命中、66 条🔹图记忆激活扩散被否: 1 跳噪音从 33% 涨到 64%, 增量 0🔹作者自己拆归因: 多出的 6 个点全来自空查询兜底, 跟图没关系🔹权重从线性衰减改成指数衰减 base × 0.5^(天/半衰期)判断: 把否定结果写进 README 的人, 比晒周冠军的人可信.  |
+| [](https://github.com/vshulcz/deja-vu) | deja-vu 让编程智能体拥有记忆，且无需云端：它将你磁盘上已有的会话日志（Claude Code、Codex、Cursor、Gemini CLI、Hermes）索引为本地倒排索引。|
+
 
 ### 3.1.4 潜意识
 -------
@@ -882,8 +949,9 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [adelinamart/robrain](https://github.com/adelinamart/robrain) | 开源 AI Agent 团队共享记忆系统, 捕捉架构决策和被拒绝方案, 标记决策矛盾, 防止团队重复讨论已决定问题, 采用 PostgreSQL+pgvector 和 MCP 协议. | Claude Code<br>Cursor<br>Copilot | ⭐ | 54 |
 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | [2026/06/24, WquGuru @wquguru, Agent Memory 架构全景: 从规则文件、会话检索到反思与技能沉淀](https://x.com/wquguru/status/2069641926752780384), 统一长期记忆操作系统,用于自进化Agent应用、构建和评估,包含EverCore自组织记忆操作系统、HyperMem超图分层记忆和评估基准 | Claude Code<br>OpenClaw<br>Cursor<br>Ten Framework | ⭐⭐⭐ | 5,206 |
 | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 微软搞了个专门给 Claude Code、Codex 省钱的开源插件, 实测成本降低 18.4%～30.9%. 主要做三件事: 记住经验: 同一个项目踩过的坑, 下次不再重复. 精简工具: 自动移除长期不用的工具, 减少 Token 消耗. 打断死循环: 发现 Agent 反复报错, 提醒它换个思路. 支持 Claude Code、Codex、Copilot CLI 和 Pi. 微软在 277 个 SWE-Bench 任务上测试, 5 组模型配置全部降低了平均成本, 其中 4 组任务成功率还有提升. 我觉得最实用的是打断死循环. AI 有时候一个 Bug 能反复折腾几十轮, Token 就这么烧没了. [2026/11/06, AIGCLINK @aigclink, 微软给了一个Coding Agent降本工具, 让你的Codex、Claude Code等任务成本下降18.4%–30.9%](https://x.com/aigclink/status/2122174028626669605). |
-| [](https://github.com/dodo-labs-ai/mem-forge) | MemForge 把文档、工单、聊天记录炼成一份 Agent 能查的记忆层. 核心亮点: 🔹资料源三类: docs、tickets、chat, 答案带引用, 过期即失效;🔹Apache 2.0、beta 阶段, README 给了 5 步 Docker Compose 自建
-🔹本地端口 5174, 服务只监听 127.0.0.1, 不暴露公网;🔹新人第一天的场景写成 demo: 问 Agent「客户被扣了两次钱怎么处理」;判断: 团队记忆散在聊天记录里等于没有; 做成 Agent 能查的一层, 才谈得上入职当天就干活. |
+| [](https://github.com/dodo-labs-ai/mem-forge) | MemForge 把文档、工单、聊天记录炼成一份 Agent 能查的记忆层. 核心亮点: 🔹资料源三类: docs、tickets、chat, 答案带引用, 过期即失效;🔹Apache 2.0、beta 阶段, README 给了 5 步 Docker Compose 自建; 🔹本地端口 5174, 服务只监听 127.0.0.1, 不暴露公网;🔹新人第一天的场景写成 demo: 问 Agent「客户被扣了两次钱怎么处理」;判断: 团队记忆散在聊天记录里等于没有; 做成 Agent 能查的一层, 才谈得上入职当天就干活. |
+| [cyberxiaowan/cyber-xiaowan](https://github.com/cyberxiaowan/cyber-xiaowan) | Personal Agent 的轻量化外挂大脑: 帮你理顺工作、写作、商业与生活决策(3.0 正式版). 是一个面向 Claude Code、Codex、Cursor、Qoder、DSH、Grok Build 等 Agent 宿主 的公开 Agent Skill, 本质不是爬虫/机器人, 而是一套可安装的「思考操作系统」: 把混乱的情绪、决策、项目、商业问题, 拆成可判断、可验证、可推进的结构. |
+
 
 ## 3.2 知识图谱
 -------
@@ -898,7 +966,7 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [arisvas4/codified-context-infrastructure](https://github.com/arisvas4/codified-context-infrastructure) | 为 AI 编码代理提供结构化的上下文基础设施, 解决大型代码库中 AI 代理缺乏持久记忆的问题. 实现三层上下文架构: 热内存 (Constitution)、专业代理(Specialized Agents) 和冷内存(Knowledge Base + MCP), 支持按需加载上下文, 提高 token 使用效率, 适用于复杂代码库的 AI 辅助开发 | 多 Agent 支持 | ⭐ | 110 |
 | [agentic-stack](https://github.com/codejunkie99/agentic-stack) | 可移植的 AI 大脑系统, 提供跨不同 AI 编码工具的知识和技能迁移能力. 四层内存结构(working/episodic/semantic/personal)、审查协议、渐进式技能系统、FTS5 内存搜索、内容聚类 | 跨工具知识迁移、项目持久 AI 记忆库、持续知识体系改进、一致的工作流和技能集. Agentic-Stack 把 AI 代理的记忆、技能和协议打包成一个可复用的 `.agent/` 目录. 目前适配八种主流编码工具, 换工具时不用重新配置. 记忆系统分四层, 夜间自动把重复出现的模式聚类成候选经验, 你审核后才会归档. 附带 CLI 工具链, 方便管理技能、搜索记忆和审核经验教训. | 多 Agent 支持 | ⭐ | 110 |
 | [](https://github.com/MemTensor/memmy-agent) | [2026/09/09, 叫我阿杭 @Astronaut_1216, 我每天用Codex、Grok、DSH, 但不同工具之间无法统一保存记忆的问题终于被解决了！！！！](https://x.com/Astronaut_1216/status/2097606434548801798). [2026/11/25, 逸尘 @gengdaJ, 让你的Agent变得更聪明其实很简单, 只需要装上Memmy, 你电脑上所有文件、操作记录、Agent 聊天记录就能长期复利！](https://x.com/gengdaJ/status/2125394036269969813) | 1,736 |
-
+| [](https://github.com/geyonder/dsh-superagent-fleet) | [2026/12/03, OLDPAN @OLDPANN, 管理所有本地仓库的 DeepSeek Harness(DSH)总控台 + 跨 Claude Code / Cursor / Codex 通用的 .memory/ 纯 Markdown 记忆协议——手机一屏拍板、首页一句话派活, 换工具或开新窗口不再「失忆」. ](https://x.com/OLDPANN/status/2128165626070114771)
 
 ### 3.2.2 LLM WIKI/RAG
 -------
@@ -957,6 +1025,9 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [kdsz001/OpenWiki](https://github.com/kdsz001/OpenWiki) | 一个能治“收藏夹囤积症”的工具. 以前收藏一堆文章、链接、截图、段落, 真正要用的时候, 基本都找不到. 复制内容 → 弹窗保存 → AI 自动整理 → 生成自己的 Wiki 知识库. 最打动我的不是功能多, 而是它真的解决了一个痛点: 信息不是存下来就有用了. 能被重新找到、关联、总结、使用, 才算变成知识. 本地存储, AI 整理, 支持 Mac / Windows, MIT 开源. 适合研究、写作、产品、学习, 也适合所有“收藏了但从来不看”的人. | Claude Code | ⭐ | 403 |
 | [](https://github.com/HKUDS/RAG-Anything) | RAG 框架一大堆, 真要挑一个的话, 可以看看 HKUDS 的 RAG-Anything. 它走的是一个框架全包的路子, 作者叫它 All-in-One RAG Framework, 还说它是「下一代多模态 RAG 系统」. 它不是从零写的, 底座是同一个组织的 LightRAG. 项目配了一篇论文, arXiv 编号 2510.12323. 想知道它凭什么叫「Anything」, 读论文比翻代码快.
 仓库去年 6 月建的, 现在两万四千多星, 10 月 28 号还发了新版, 一直有人维护. MIT 许可, README 标的是 Python 3.10, PyPI 上的包名就叫 raganything. 手里的资料不只有文字、又想搭一套检索问答的, 可以从它开始. |
+| [](https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki) | Anthropic 开源了一个叫 knowledge-wiki 的项目, 专门解决一个常见痛点: 你有一大堆公司文档、合同、财报或产品资料要让 AI 反复查, 每次从头搜原文既烧钱, 又容易漏掉跨文件信息、把口径打架的数字混为一谈. 它的做法很直接: 先把这批文档只读一遍, 自动整理成带来源和日期的 Markdown 知识库; 以后每次提问只查知识库、不再重翻原始文件. 用便宜 15 倍的小模型 Haiku 5.5 查库, 答题分数只比 Sonnet 5.5 直接翻原文低 0.9 分. |
+| [](https://github.com/infiniflow/ragflow) | InfiniFlow 团队开源的 RAG(检索增强生成)引擎, 2024 年 4 月首次开源, Apache-2.0 协议, 目标是给大模型提供准确、可溯源的企业级上下文层, 解决复杂格式文档的检索问答问题. 截至目前 GitHub 约 9.5 万 Star, 是开源 RAG 赛道 Star 最高的项目之一, 并入选 GitHub Octoverse 2025 顶级开源项目.  |
+
 
 ### 3.2.3 Second Brain
 -------
@@ -978,16 +1049,16 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 
 [2026/09/08, 向阳乔木 @vista8, 把Obsidian变成你的最佳AI资讯阅读 + 学习笔记工具](https://x.com/vista8/status/2096995036563144899), 打开网址一键安装 [Qiaomu AI RSS](https://community.obsidian.md/plugins/qiaomu-ai-rss), 特色功能: 1. 收录46个精选 AI Newsletter, AI自动翻译改写, 一手海外资讯不错过. 2. 收录1000+ 独立博客RSS, 任意订阅获取他人新知. 比如tw93的潮流周刊, 阮一峰的博客等. 3. 选中任意文本/图片, 添加当天或指定笔记, 契合GTD标准用法, 阅读+学习一体.  4. 内置朱雀仿宋字体、行距、字体设置, 显著提升阅读愉悦度.
 
-
 [2026/09/04, Jackywine @Jackywine, 2026 我的 Obsidian 完整分享](https://x.com/Jackywine/status/2095750518941659567)
 
 [2026/06/29, mousepotato @iluciddreaming微信读书 CLI + Obsidian, 把阅读变成每日认知闭环](https://x.com/iluciddreaming/status/2071462130721923212)
 
+[2026/12/12, 我如何改造 Obsidian｜模板开发日志(三)](https://21obsidian.com/blog/flow-obsidian-devlog-03)
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [obsidian-ai-second-brain](https://github.com/helloianneo/obsidian-ai-second-brain) | [2026/04/13, Ian (伊恩) @ianneo_ai, 基于 Karpathy 的 LLM Wiki 方法把 Obsidian 和 Claude Code 接起来之后, 写东西的方式彻底变了！！](https://x.com/ianneo_ai/status/2043618182636961812) | 基于 Karpathy LLM Wiki 方法论的 AI 知识库方案, 通过 Obsidian + Claudian 插件 + Claude Code 构建个人知识管理系统, 支持素材自动整理、智能查询和知识库体检, 实现知识的复合增长. | ⭐ | 4 |
-| [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Claude + Obsidian知识伴侣, 基于Karpathy的LLM Wiki模式构建持久、复合的wiki库. 支持自动摄取源、智能查询、知识库体检和热缓存等功能, 提供10个技能和多智能体支持. | Claude Code | ⭐⭐⭐⭐ | 5,048 |
+| [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Claude + Obsidian 知识伴侣, 基于 Karpathy 的 LLM Wiki 模式构建持久、复合的 wiki 库. 支持自动摄取源、智能查询、知识库体检和热缓存等功能, 提供 10 个技能和多智能体支持. | Claude Code | ⭐⭐⭐⭐ | 5,048 |
 | [Obsidian-OpenCode-Knowledge](https://github.com/zxfccmm4/Obsidian-OpenCode-Knowledge) | 面向非技术用户的本地 AI 知识管理方案, 无需编程, 一键部署, 开箱即用. 支持多种 AI 服务提供商, 实现素材自动整理、智能查询和知识库体检, 以及社交媒体内容采集(小红书、抖音、Twitter/X、微博、B站、微信公众号等). | Obsidian + OpenCode + 多种 AI 服务 | ⭐⭐⭐⭐ | 120 |
 | [Claudian](https://github.com/YishenTu/claudian) | 将 AI 编码代理(Claude Code、Codex、Opencode)嵌入到 Obsidian 库的插件, 库成为代理的工作目录. 支持侧边栏聊天、行内编辑、Slash 命令和技能、@提及文件/子代理/MCP 服务器、计划模式、指令模式、MCP 服务器连接、多标签对话等功能. 基于 TypeScript 开发, 支持多语言(i18n), 适用于 Obsidian 中的 AI 辅助文档编辑、代码编写和知识管理. | Obsidian | ⭐⭐⭐ | 9,565 |
 | [obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) | 将 AI 代理(Claude Code、Codex、Gemini CLI)直接集成到 Obsidian 的插件, 基于 Zed 的 Agent Client Protocol (ACP) 构建. 支持 @notename 语法引用笔记、图片附件、斜杠命令、多代理切换、多会话并行、浮动聊天、模式与模型切换、会话历史恢复/分叉、聊天导出为 Markdown、终端集成、MCP 服务器支持等功能. 适用于在 Obsidian 中与 AI 代理协作进行文档编辑、知识管理和开发任务. | Obsidian | ⭐ | 1,848 |
@@ -999,6 +1070,10 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | 将 AI 编码代理(Claude Code、Codex、Opencode)嵌入到 Obsidian 库的插件, 库成为代理的工作目录. 支持侧边栏聊天、行内编辑、Slash 命令和技能、@提及文件/子代理/MCP 服务器、计划模式、指令模式、MCP 服务器连接、多标签对话等功能. 基于 TypeScript 开发, 支持多语言(i18n), 适用于 Obsidian 中的 AI 辅助文档编辑、代码编写和知识管理. | Obsidian | ⭐⭐⭐ | 13,059 |
 | [sunkeke-ai/x-bookmarks-to-obsidian](https://github.com/sunkeke-ai/x-bookmarks-to-obsidian) | [2026/09/09, 孙可可 @Sunkeke_AI, 发现一个很好用的插件 Easy Scraper, 把我小红书和 x 的收藏夹终于"重见天日"啦. 通过这个插件, 我把 x 收藏夹. 浏览器插件](https://chromewebstore.google.com/detail/easy-scraper-one-click-we/cljbfnedccphacfneigoegkiieckjndh) | Obsidian | ⭐ | 25 |
 | [johnfactotum/foliate-js](https://github.com/johnfactotum/foliate-js) | [2026/09/14, 向阳乔木 @vista8, 把 Obsidian 改造成电子书阅读器, 技术复盘: 架构: Obsidian 仓库文件 → 格式路由 → Foliate.js/PDF.js → 统一阅读交互 → Markdown 笔记与 AI 上下文](https://x.com/vista8/status/2099509719786504575)
+| [quanru/lifeos-skill](https://github.com/quanru/lifeos-skill) | 给 AI Agent 用的 LifeOS 本地 Markdown 知识库操作技能包. 它让 Claude Code、Codex、WorkBuddy、Cherry Studio 等支持本地文件/终端工具的 Agent, 能直接读取、搜索、整理、迁移和持续维护你的 Obsidian / Aino / 普通 Markdown Vault, 不需要先把 Obsidian 或 Aino 桌面端打开. 手写笔记的摩擦很高: 想到一个点子 → 开 Obsidian → 找今日日记 → 滚到「日常记录」→ 打字 → 关掉. 这个 Skill 把这一串压缩成一句自然语言. |
+| [quanru/obsidian-web](https://github.com/quanru/obsidian-web) | Obsidian Web 的"适配器/桥接层"开源仓库: 它让你在浏览器或 AI 客户端内嵌网页面板里, 直接打开、浏览、编辑本地 Obsidian vault, 改动实时写回磁盘上的 Markdown 文件, 不需要先开 Obsidian 桌面端. |
+
+
 
 #### 3.2.4.2 notebooklm
 -------
@@ -1007,6 +1082,8 @@ Agent Parallel Workflow 致力于组合多个 Agent 协同工作, 通过 Paralle
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | Google NotebookLM 的非官方 Python API 和 Agent Skill, 实现完整编程访问 NotebookLM 所有功能(notebook/source/chat/notes/sharing/research). 超越 Web UI 的能力: 批量下载、Quiz/Flashcard 结构化导出、PPTX 导出、Mind Map JSON 提取、Source fulltext 访问. 内容生成: Audio Overview(podcast)、Video、Slide Deck、Quiz、Flashcard、Report、Mind Map 等. 多接入方式: Python API、CLI、MCP Server、REST Server、AI Agent(Claude Code/Codex). 适用于自动化 NotebookLM 工作流和批量内容生成. | Claude Code<br>Codex<br>OpenClaw | ⭐⭐⭐ | 16,559 |
+| [](https://github.com/zk-org/zk) | Muse 接入开源 CLI 工具 zk, 用纯 Markdown 卡片沉淀羊毛情报和灵感选题. 输入时自动建卡、分目录、打标签并用双链串联; 写稿时检索旧笔记拼出初稿. 底层文件可随时拉回本地 Obsidian 接着用, 彻底告别 AI 聊完就失忆和平台锁死. |
+
 
 ## 3.3 自我进化
 -------
@@ -1096,7 +1173,7 @@ Deli Chen 认为: [AutoResearch Framework](https://victorchen96.github.io/auto_r
 | [vincentkoc/tokenjuice](https://github.com/vincentkoc/tokenjuice) | 🧃Token 减重工具, 专为终端密集型代理工作流程设计的精益输出压缩器. 可作为原生 CLI 工具或流行编码和代理框架的扩展使用. 核心功能包括终端输出压缩、多种框架集成(Claude Code、Codex CLI、pi)、保留原始命令执行、提供原始输出选项、基于规则的压缩系统和 JSON 格式输出. 技术栈主要为 TypeScript (90.5%) 和 JavaScript (9.5%). 目标是实现库优先设计、JSON 规则解析、明确的减少和包装模式、易于调试的文件支持工件、无静默命令重写, 以及优先考虑速度和可靠性. 适用于需要减少 Token 使用的 LLM 应用、终端密集型代理工作流程, 以及与各种编码框架的集成场景. | 多框架集成 | ⭐ | 102 |
 | [batish52/codecontext](https://github.com/batish52/codecontext) | 自动减少 LLM 成本 40-70% 的网关工具, 位于代码和 LLM API 之间. 通过智能路由简单提示到本地模型、压缩上下文、跟踪实际节省成本来优化 LLM 使用. 核心功能包括项目扫描和索引(提取符号, 构建 BM25 索引和语义嵌入)、提示分类(决定是否需要外部推理)、上下文打包(组装最相关的代码块到 token 预算中)、多模型支持(OpenAI、Anthropic、Ollama 等)以及成本跟踪(写入实际 token 计数和美元成本到本地 SQLite 分类账). 支持 TypeScript/JavaScript AST 解析, 适用于工程师开发 AI 辅助工具的场景. | 多模型支持 | ⭐ | 13 |
 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | AI Agent 上下文压缩层, 在工具输出、日志、文件和 RAG 内容到达 LLM 前进行压缩, 减少 60-95% 的 Token, 答案不变. 提供库(Python/TypeScript)、代理(proxy)、Agent 包装器(Claude/Codex/Cursor)、MCP 服务器和跨 Agent 记忆. 支持 6 种压缩算法(SmartCrusher/CodeCompressor/Kompress 等), 可逆压缩(CCR)允许按需检索原始内容, headroom learn 从失败会话中挖掘修正写入 CLAUDE.md/AGENTS.md. [2026/06/04, Headroom: Cut Your LLM Token Usage by Up to 95% Without Changing Your Answers](https://dev.to/arshtechpro/headroom-cut-your-llm-token-usage-by-up-to-95-without-changing-your-answers-5g06) | 多 Agent 支持<br>Claude Code<br>Codex<br>Cursor | ⭐⭐⭐ | 55,380 |
-
+| [](https://github.com/Liuzedooong/SparseReading) | parseRead 是一个免训练(training-free)、对模型透明的「阅读层」, 核心观点是 Agent 存在 over-reading(过度阅读),  Token 就这么被白白消耗: 工具按「整个对象」返回内容——打开一个网页就塞进整页、读一个文件就塞进全文, 但模型下一步往往只需要其中一段. 它的做法是先把文件大致预览一遍, 再依照任务去读相应的段落. 证据足够了就及时收手, 不足才继续往下查, 碰到需要时还会回到原文比对核实. 用在大型代码仓库、长文档和日志分析上, 这一招的效果尤其突出. 而 SparseRead 的配对测试里, 全量读取的 Agent 最多多耗 17.3 倍 token, 任务质量却没更高. |
 
 #### 3.4.1.2 上下文压缩
 -------
@@ -1108,7 +1185,8 @@ Deli Chen 认为: [AutoResearch Framework](https://victorchen96.github.io/auto_r
 | [SocratiCode](https://github.com/giancarloerra/SocratiCode) | 为 AI 助手提供整个代码库的深度语义理解, 零配置、完全私有、免费, 支持大规模代码库(超过 4000 万行代码). 核心功能包括混合搜索(语义搜索 + BM25 词汇搜索)、AST 感知的代码分块、多语言代码依赖图、可搜索的上下文工件等. 基于 Qdrant 向量数据库, 支持多种嵌入提供商(Ollama、OpenAI、Google Gemini), 实现了增量索引、批处理、实时文件监控和多代理支持. 适用于代码库探索、架构分析、跨文件和跨语言推理等场景. | 多 Agent 支持 | ⭐ | 788 |
 | [ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) | 智能 Token 优化工具, 专为 Claude Code 设计, 通过缓存、压缩和智能工具智能实现 95%+ 的 Token 减少. 核心功能包括 MCP 压缩技术、智能缓存机制、工具调用优化和 Token 消耗监控. 通过减少无效的 Schema 开销和优化上下文管理, 显著降低 API 成本和提高响应速度. 适用于使用 MCP 服务器的企业级集成和分布式系统, 特别适合需要控制 Token 消耗的大型项目. | 多 Agent 支持 | ⭐ | 162 |
 | [sting8k/pi-vcc](https://github.com/sting8k/pi-vcc) | 为 Pi 编码代理提供的智能、快速、无损会话压缩工具, 纯算法实现无需 LLM 调用. 核心功能包括: 算法提取压缩(将对话转化为结构化摘要, 35-99% Token 减少)、确定性输出(相同输入=相同输出, 无幻觉风险)、5 个语义分区(session goal/files & changes/commits/outstanding context/user preferences)、简短转录(每个工具调用折叠为单行)、有界合并(滚动分区在合并后重新截断而非无限增长)、无损回溯(vcc_recall 工具通过读取原始 JSONL 实现跨压缩搜索, 支持 scope:"all" 全量搜索)、30-470ms 压缩延迟(零 API 调用). 技术栈: TypeScript. 提供 /pi-vcc 手动压缩命令和 /pi-vcc-recall 搜索历史命令. | Pi | ⭐ | 190 |
-
+| [](https://github.com/strongterman-hub/dsh-without-waiting-for-compaction) | 核心革命点是：不等上下文爆了再被动压缩，而是提前把旧交互“搬出”模型请求。
+它解决什么问题: 长 Agent 会话里，传统做法是等窗口快满触发原生 compaction，把历史压成摘要。缺点是：有损、模型被动、细节丢光。这个插件反过来——在上下文压力到来之前，主动审查旧消息，把完整交互从后续模型请求里移除，但原始消息、工具记录、经验索引仍留在 DSH journal 里，随时可用 context_history 检索回来。也就是说：前台变干净，后台一字不丢。|
 
 #### 3.4.1.3 智能 Cache
 -------
@@ -1204,9 +1282,23 @@ Deli Chen 认为: [AutoResearch Framework](https://victorchen96.github.io/auto_r
 | [2026/11/24, 何笠同学 @HeLi8866, Vercel 团队为了解决 AI 乱写代码的毛病, 硬生生烧了 60B token, 最后提炼出了一份 AGENTS.md, 核心就 8 句话！](https://x.com/HeLi8866/status/2125157006873071969) |
 | [2026/11/21, M.@wlzh AGENTS.md 管的是代码, HUMANS.md 管的是你这个人. 一个文件, 告诉所有 coding agent 该怎么跟你打交道](https://x.com/wlzh/status/2123707423471153489)
 | [](https://github.com/pavelveter/AGENTS.md) | [2026/11/20, pavel veter 💫 @pvlvtr, 夜里很无聊, 梳理了一下 AGENTS.md 和封装, 然后上传到 GitHub. ](https://x.com/pvlvtr/status/2123772138973012480) 里面混合了 ponytail、Карпатого(Karpaty)、我的工具集、《Radio-T》的想法, 以及从各处借鉴的一点东西. 和 Gemini 🖤、DeepSeek、Claude 和 ChatGPT 一起整理的.  |
+| [](https://copybook.page) | 全是大神级的一键复制提示词 |
+| [2026/12/02, Leo｜LeoLabs.me @runes_leo, 分享一下我目前的 ChatGPT 全套工作配置. 最近用 ChatGPT Chat 工作的体验越来越丝滑, 很多复杂的研究、产品推进、内容创作和自动化工作, 我甚至直接在手机上完成. ](https://x.com/runes_leo/status/2128066650750787849) | 这套配置思路很清晰, 核心是把 ChatGPT 从"接单工具"升级成"独立顾问+反方+执行参谋". 模型选 GPT-6.2 Extra High 而非 Pro, 看重的是边思考边输出的交互体验; 个性化上压低亲切、热情和表情, 强化标题列表和可视化, 走的是高效直给路线. 上下文全开记忆和写作风格参考, 但关掉快速回答, 避免个性化信息被稀释. 语音和隐私方面, 听写开启、模型改进关闭, 实用又克制. 自定义指令是整套配置的灵魂——授权直接推进、阻塞自行解决、结果必须可验证, 配合长期积累的记忆, 让 AI 越来越贴合你的工作方式. 整体逻辑很自洽: 模型是底座, 配置才是让 AI 真正成为工作伙伴的关键. |
+| [2026/08/21, 数字生命卡兹克 @Khazix0918, 都Agent时代了, 我还是想分享给你这12个我最常用的Prompt. ](https://x.com/Khazix0918/status/2090726395035156964) | ① 问清问题: 苏格拉底式提问; ② 学习: 双层解释法, 反向拆解, 横纵分析法, 事实核查; ③ 解决问题: 专家会诊, 第一性原理, 跨领域借解; ④ 决策: 双向钢人论证, 用最小实验替代空想; ⑤ 认识你自己: 挖掘隐藏天赋, 人生设计术. |
+| [2026/12/02, 阿黄的碎碎念 @ahuangchat, 卧槽, 我发现 GPT-6.2 Astra 居然也吃 PUA 这一套. 这招是从大肥鱼用户那里偷学来的. ](https://x.com/ahuangchat/status/2127848205056377306)
+| [](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | [2026/12/03, 言川 @yanchuanlab, 10 个顶级 AI 产品的系统提示词, 拆给你看: ](https://x.com/yanchuanlab/status/2128276169082744858)
+| [2026/11/23, 数字生命卡兹克 @Khazix0918, 毫无保留地分享一下, 我是如何让Claude、GPT和Gemini完美协同的. ](https://x.com/Khazix0918/status/2124680457623425334) |
+| [How Context Drift Impacts Your AI Agents](https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph) | [2026/12/03, Xudong Han @Xudong07452910, 强烈推荐给经常写 AGENTS.md 和 Skills 的朋友, 这篇文章揭示了一个我们经常会遇到的很隐蔽的问题: 👇](https://x.com/Xudong07452910/status/2128085770720227518) 当两份规则发生冲突, Agent 明明在思考中发现了矛盾, 却可能一句话都不告诉你. 解决方法倒是很简单: 作者增加了一个只读的 report_inconsistency 工具, 让 Agent 主动记录冲突, 最终识别并报告了 98.7% 的冲突案例. |
+| [2026/12/04, lauren @poteto, 这是一个你可以试试的提示词](https://x.com/poteto/status/2128595523787431957) | 审计本仓库中所有面向智能体的非结构化文本(AGENTS.md、技能、Cursor 规则、架构/规范 Markdown 文档), 尽可能用可执行代码、类型、代码检查和测试替换这些文本. 然后用实证证明, 哪些文本确实值得占用上下文窗口. 审计面向智能体的文档与技能, 删除与代码/类型重复的内容, 并将可强制执行的规则转为 CI 检查、类型约束和测试. 剩余内容需通过盲法消融实验验证: 完整版、仅领域版、最简版各跑 3 次, 按预设阈值淘汰无效文本. 重复失败应写成检查规则或测试, 而非新增文档.  |
+| [2026/11/30, Leo @double_burger_2, 扒完土豆姐一年 210 条帖和 8 篇长文, 我整理出 22 条拿来就能用的 AI 提示词](https://x.com/double_burger_2/status/2127323678656618631) | 这篇文章把土豆姐一年 210 条帖子和 8 篇长文, 拆成22条能直接用的AI提示词. 核心主张是: ① 别再像手工作坊那样给AI提小需求, 要拿实测铁证代替空口扯皮, 再把反复踩过的坑焊进更硬的规矩里; 目标喊到离谱: 比如要求性能提速100倍, 逼AI从底层换思路; 老项目则删掉一半代码做减法. ② 动手前先对齐: 开口先说「先别急着动手」, 让AI用大白话重述目标; 跨行词穷时, 让它先列8到12个专业术语再重写需求. ③ 不写代码也能用: 四步把重复活交出去, 从反向采访、语音交接旧流程, 到一次只问一个隐性经验, 最后让AI反过来优化流程. ④ 用原型代替长方案: 新功能先跑两三个可运行原型再拍板; 大迁移拆成小步, 连旧Bug都先原样保真. ⑤ 拿实测铁证交卷: 修Bug必须先复现, 并交出前后日志与录屏; ⑥ 审代码只留真跑出来的实锤, 没查出问题直接说没有. ⑦ 按倒金字塔焊死: 同一个错纠正两遍以上, 就优先靠架构和强类型堵死, 新规则必须先拿旧错误跑通才算验收. [2026/12/11, zhouluobo @zhouluobo, 最近土豆姐的提示词太火了，这篇文章一网打尽，赶紧投喂给自己的 Agent，让它上大学。](https://x.com/zhouluobo/status/2131367844390547908) |
+| [2026/12/08, Unicorn @ohayou792, 复盘这段时间日常Coding 的提示词最佳实践](https://x.com/ohayou792/status/2130167675783651438) | ① 动工前先划边界, 多给负向清单; ② 用输入输出样例代替大段需求描述; ③ 把验收命令写进规则文件, 别信模型嘴上确认; ④ 把任务拆小, 每次只推进一两步; ⑤ 跑偏了回溯重来, 别在对话末尾打补丁; ⑥ 收尾盯紧 git diff, 别只看测试全绿. |
+| [2026/12/08, 数字生命卡兹克 @Khazix0918, 分享一个我最近玩上瘾的Prompt, 一句话把一切优化100倍.](https://x.com/Khazix0918/status/2130126462825243134) | 在X上, 由“土豆姐”提出的“100倍”Prompt最近引发疯传. 该Prompt要求AI设定妄想级目标, 如“速度提升100倍”或“删掉一半代码且功能不变”, 核心原理在于目标的量级决定思考层级: 10%的优化只需修修补补, 而100倍的目标则逼迫Agent跳出原有框架, 从第一性原理重构解法. 其实战闭环为: 利用Gemini探索天马行空的方案, 交由Claude严格验证, 再由GPT负责落地. AI大幅降低了试错成本, 我们应该抛弃旧认知, 大胆向AI提出疯狂的愿景. 这种“妄想式”思维不仅适用于写代码, 也适用于产品、商业与生活, 能帮我们打开全新视野. |
+| [2026/12/12, 南鸢 nuyoah @nanyuan0412, 给大家分享一个巨好用的 Prompt 词汇: 事前验尸(Pre-mortem)](https://x.com/nanyuan0412/status/2131444860565745967) |
+| [2026/12/11, 余温 @gkxspace, 最近把土豆姐的复述提示词优化了下, 融入到对话, 解决了 AI 偷懒和跑偏的问题](https://x.com/gkxspace/status/2131340639820230977) | 用你自己的话复述清楚: <br>1、你理解我现在的目标和要解决的问题是什么？<br>2、你打算按什么具体路径去执行？<br>
+3、做到什么程度算完成, 你的通过标准是什么？|
+| [2026/12/11, Feicai @zhu185178, 分享一个 Vibe Coding 的代码库哲学：日式收纳法](https://x.com/zhu185178/status/2131143295183307262) | [2026/12/11, Feicai @zhu185178, 省流版，直接把下面这个提示词放到你的AGENTS.md](https://x.com/zhu185178/status/2131172713213657260)
+| [2026/12/11, 九原客 @9hills, 分享 ADE 中项目的 AGENTS.md（全局的见上贴），主要是声明用什么harness、模型、如何划分 subagent。](https://x.com/9hills/status/2131401684576612802) |
 
-
-下次遇到同类任务时, agent 自己就能做对.
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
@@ -1370,6 +1462,7 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [curl.md](https://curl.md) | 专门把网页转成 Markdown 格式喂给 AI, token 消耗直接砍一大截. CLI、浏览器插件、API 三种用法随你选 | Cursor、Claude | ⭐ | 210 |
+| [](https://github.com/magicrew/doc7) | 一切文档, 直接变成 AI 可用的 Markdown. 把 PDF、Office、扫描件、截图、图表、公式和流程图, 转换成 AI 可以检索、引用和理解的知识. |
 
 #### 3.4.4.4 输出格式
 -------
@@ -1407,6 +1500,8 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [SOUL.md](https://github.com/madhvantyagi/SOUL.md) | AI Agent 人格定义文件集合库, 每个 SOUL.md 定义 Agent 的身份、语气、信念和边界, 让 Agent 拥有可辨识的性格而非千篇一律的默认人设, 兼容 OpenClaw、Hermes、OpenCode、Claude 等 | OpenClaw、Hermes、OpenCode | ⭐ | 283 |
 | [agents.md](https://github.com/zeke/agents.md) | AI 编码代理全局指令文件(Claude Code、OpenCode、Codex 等), 加载到每次编码会话中作为系统级指南, 规范代理行为: 验证什么、跳过什么、如何编写提交和 PR | OpenCode、Claude Code、Codex | ⭐ | 140 |
 | [awesome-claude-md](https://github.com/josix/awesome-claude-md) | 精选公开 GitHub 项目中的优秀 claude.md 文件和 onboard 模式集合, 提供分析、最佳实践和模板, 帮助开发者创建有效的 AI 入门文档 | Claude Code | ⭐⭐ | 390 |
+| [](https://github.com/cameronspears/claude-md) | 是一个 全局 CLAUDE.md 配置文件仓库, 给 Claude Code 用. 它要求 AI 动手前先调研业界最优解, 用数字证明效果, 并以 100x 改进为目标. 核心是五步 Moonshot 循环: 测基线、找全球最优、发散三种方案(含激进方案)、用数字证明、继续挖到 100x. 作者用 24 次真实会话做 A/B 测试: 改造后“先搜索再动手”“用数据说话”从 0/4 升到 4/4, 单任务成本涨 15%–25%. 关键发现是规则必须可验证——要求回复附来源链接, AI 才会真去搜. 文件仅 54 行, 附 evals 测试套件. 主要对模糊任务有效, 部分章节依赖作者自研工具, 需删改后使用. |
+
 
 
 # 🎨 4 状态管理
@@ -1491,7 +1586,7 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [juliantanx/aiusage](https://github.com/juliantanx/aiusage) | 本地AI编码助手使用追踪仪表盘,统一追踪22种AI编码工具的Token使用量、费用和会话数据. 核心定位"No accounts. No telemetry. No cloud required.",数据默认保存在本地. 覆盖Claude Code、Codex、OpenCode、Cursor、Hermes等22种工具. 支持多机器同步(通过GitHub、S3或R2,完全可选). | 跨平台(支持22种AI编码工具) | ⭐ | 9 |
 | [hereww/codextools](https://github.com/hereww/codextools) | Codex的独立桌面管理工具(Go+React),提供设置、启动、连接模式切换、UI增强、脚本管理、诊断和修复工作流. 核心定位为Codex的全生命周期管理面板,功能包括:①简单启动面——仅暴露普通用户需要的操作;②中继与API管理——支持官方登录、兼容API模式、协议切换;③UI增强控制;④脚本中心——安装/启用/禁用/更新/移除用户脚本;⑤恢复与诊断——内置日志、诊断输出、路径修复;⑥历史对话修复. 21个Releases. | Windows<br>macOS | ⭐ | 74 |
 | [relaydeck/relaydeck](https://github.com/relaydeck/relaydeck) | 本地优先的CLI编码Agent集群操作系统("Orchestrate agents. Plug the world in."),提供多Agent并行编排、Agent间通信、远程控制和实时观测能力. 支持7种Harness(Claude Code、Codex、Cursor、OpenCode等),8种Model Provider,30+内置Plugin(vault、github、telegram等). 核心功能包括:durable peer-to-peer messaging、Telegram远程控制、Live PTY终端、HITL升级通道、Token/cost管控、文件事件监控. | Linux<br>macOS<br>Telegram远程控制 | ⭐ | 42 |
-
+| [](https://github.com/BloopAI/vibe-kanban) | BloopAI 开源的「AI 编程 Agent 调度看板」. 它不写代码, 而是把 Claude Code、Codex、Gemini CLI 等编码 Agent 当成“工人”, 用一块看板管任务分派、隔离执行和 diff 审查——本质是给多 Agent 开发配了个项目经理 + 工位 + 验货台. |
 
 ### 4.2.2 会话 Terminal(TUI/GUI)
 -------
@@ -1551,7 +1646,6 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [standardagents/dmux](https://github.com/standardagents/dmux) | 开发代理多路复用器, 用于在隔离的 git worktrees 中管理多个 AI 编码代理, 支持并行分支、开发和合并, 兼容多种代理(Claude Code、Codex、OpenCode、Gemini 等), 官网 [dmux.ai](https://dmux.ai) | 多 Agent 支持 | ⭐ | 1,337 |
 | [wavyrai/tmux-ide](https://github.com/wavyrai/tmux-ide) | 将任意项目转换为基于 tmux 的终端 IDE, 通过简单的 ide.yml 配置文件实现开发环境自动化布局管理. 技术栈: TypeScript(99.2%) + Node.js/Bun + tmux >=3.0 + Hono + WebSocket/SSE + OpenTUI/Solid.js. Monorepo结构(cli/lib/daemon/orchestrator/command-center/widgets/schemas/templates/skill/dashboard). 核心功能包括智能检测、多窗格布局、会话管理、Command Center(REST API+SSE+WebSocket)、配置编辑器(交互式TUI). Agent Team协作功能: 5种角色、任务编排(Mission→Goal→Task层级)、自动分配、Git Worktree隔离、PR自动化、知识库和技能注入. Widget系统: explorer/tasks/warroom/costs/changes/preview/config. 5大预设模板: default/nextjs/vite/agent-team/agent-team-nextjs/python/go/convex/missions. 适用于单Agent开发、多Agent协作、Monorepo管理、Python/Go项目、任务驱动开发. 官网: tmux-ide.com. | Claude Code<br>Codex<br>多平台(AI CLI) | ⭐ | 456 |
 | [Herdr](https://github.com/ogulcancelik/herdr) | 在一个终端中监督多个编码代理的工具, 允许用户同时管理和监控多个 AI 编码代理的执行. 支持 moshi + herdr 组合, 实现代理的并行调度和状态追踪. 参见 [2026/05/17, 「herdr」终端里的 Agent 版 tmux: 让 Claude Code、Codex 等任务持续运行、随时接回](https://wefound.cc/p/2464.html). [官网](https://herdr.dev) | 多 Agent 支持 | ⭐ | 27,800 |
-| [Worktrunk](https://github.com/max-sixty/worktrunk) | Rust 编写的 Git worktree 管理 CLI, 专为并行 AI Agent(Claude Code/Codex)工作流优化. 提供 switch/list/merge/remove 核心命令, 支持 Hooks 自动化、LLM 提交信息生成、构建缓存共享等高级功能, 让多 agent 并行开发像操作分支一样简单. 5k+ Stars, 跨平台支持. | 多 Agent 支持 | ⭐⭐⭐⭐ | 5,011 |
 
 
 #### 4.2.2.3 聚合终端
@@ -1588,7 +1682,10 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [](https://github.com/Tencent/teamai-cli) |
 | [](https://cube.computer) | [Yilio @yiliush](https://x.com/yiliush)
 | [todos.dev](https://todos.dev) | 在一个工作台调度所有 AGENT | ALL | ⭐ | 暂不开源 |
-| [](https://github.com/yicheng47/runner) | [2026/11/06, meow @meow2149, Runner 是一款开源的多 Agent 协作工具, 可以将 Claude Code、Codex、OpenCode 等独立运行的 Coding Agent 组织成一个团队, 让它们围绕同一个开发任务分工、通信和协作. ](https://x.com/meow2149/status/2118631898998362461)
+| [](https://github.com/yicheng47/runner) | [2026/11/06, meow @meow2149, Runner 是一款开源的多 Agent 协作工具, 可以将 Claude Code、Codex、OpenCode 等独立运行的 Coding Agent 组织成一个团队, 让它们围绕同一个开发任务分工、通信和协作. ](https://x.com/meow2149/status/2118631898998362461) |
+| [](https://github.com/l0ng-ai/tty7) | 它满足我对所有Agent 使用的X幻想, 喜欢用原生终端的朋友可以看过来. 1、终端中原生使用Claude Code 、Codex、agy、pi 等等agent. 2、一个终端可开多个panel, 并且可以随意给其他不同Agent 的终端派活. 3、目前手机端也可以远程window、mac、甚至我的vps, 同样原生调用各种Agent. 4、有些情况再配合上UU远程, 简直就是完美的远程搭档. |
+| [](https://github.com/OpenFabrica/aster) | Aster 是原生 macOS 终端工作区. 跑编码智能体、查文件、连 SSH, 都可以在同一个窗口里完成. 一边让 Codex 或 Claude Code 改代码, 一边留个终端跑测试, 再打开 diff 看改了什么. Aster 用 Ghostty 驱动终端, 用 AppKit 构建工作区. 安装包支持 macOS 14 及以上的 Apple 芯片 Mac.  |
+
 
 ### 4.2.3 聚合桌面(客户端)
 -------
@@ -1598,6 +1695,7 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 
 参见 [meow @meow2149, 最近 AI Coding Agent 相关的工具真的越来越多了, 感觉每周都能冒出来好几个新项目, 而且迭代速度一个比一个快. ](https://x.com/meow2149/status/2117541612717019512)
 
+
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [Superconductor](https://super.engineering) | Agent 聚合软件, 管理和运行多个 AI 编程代理. 定位为 "Parallel by default. Custom by design." 的下一代开发工具. 支持在一个软件里面启动比如 Claude Code、Codex、Gemini CLI 等其他编码 Agent CLI 工具. 完全用 Rust 写的, 目前只有 MacOS 版本. 并行运行无限数量 AI 代理(Claude Code/Codex/Gemini CLI/OpenCode/Cursor Agent 等)、隔离 git worktrees、多布局面板、画中画窗口、主题自定义、内置终端复用器、Git 工作流集成(提交/推送/创建 PR). 使用场景: 并行运行多个 AI 编程代理开发任务、跨仓库协调工作区、管理分支代码审查和 PR 状态、自定义命令自动化脚本、高性能原生开发环境. | Claude Code、Codex、Gemini CLI、OpenCode | 未开源 |
@@ -1606,7 +1704,8 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [superset-sh/superset](https://github.com/superset-sh/superset) | 涡轮终端, 允许运行任何 CLI 编码代理, 同时运行多个代理而不会有上下文切换开销, 每个任务在自己的 git worktree 中隔离, 内置差异查看器和编辑器. | 多 Agent 支持 | ⭐⭐ | 9,108 |
 | [conductor.build](https://conductor.build) | 用于创建并行 Codex 和 Claude Code 智能体的工具, 在隔离的工作区中运行. 主要功能包括: 添加仓库(Conductor 克隆并在 Mac 上工作)、部署智能体(每个 Claude Code 获得隔离工作区)、管理(查看谁在工作、需要注意什么、审查代码). 技术栈: 基于 git worktree, 支持 Claude Code 和 Codex. 适用于多智能体并行开发、代码审查、团队协作等场景 | Codex<br>Claude Code | ⭐⭐ | NA |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Node.js 服务器和 React UI, 编排一组 AI 代理来运行业务, 具有组织结构图、预算、治理、目标对齐和代理协调功能. 通过 [paperclipai/companies](https://github.com/paperclipai/companies) 可以组合公司. | 多 Agent 支持 | ⭐⭐⭐ | 50,123 |
-| [stablyai/orca](https://github.com/stablyai/orca) | 面向 100 倍构建者的 AI 编排器, 支持在多个仓库中并行运行 Claude Code、Codex 或 OpenCode, 每个代理在独立的 git worktree 中运行, 所有状态集中跟踪. 主要特点包括: 工作树原生(每个功能有自己的 worktree, 无需 stash 或分支切换)、多代理终端(在标签页和窗格中并行运行多个 AI 代理)、内置源代码控制(查看 AI 生成的差异、快速编辑和提交)、GitHub 集成(PR、问题和 Actions 检查自动链接到每个 worktree)、通知系统(代理完成或需要关注时通知). 新增功能: 每个工作树的浏览器和设计模式(内置浏览器预览应用, 点击 UI 元素直接放入 AI 聊天上下文)、Orca CLI(从终端进行代理编排). 官网 [onorca](https://www.onorca.dev), [2026/09/28, Aiden @wohsj110, 我是如何用 Orca 做 Graph Engineering](https://x.com/wohsj110/status/2104457185631817742), [2026/11/10, Brezza@Marsdata.ai @breeza413, 如何用 Orca 在手机上管理 20个 Agent](https://x.com/breeza413/status/2120131011229241775) | Claude Code/Codex/OpenCode | ⭐⭐⭐ | 624 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 面向 100 倍构建者的 AI 编排器, 支持在多个仓库中并行运行 Claude Code、Codex 或 OpenCode, 每个代理在独立的 git worktree 中运行, 所有状态集中跟踪. 主要特点包括: 工作树原生(每个功能有自己的 worktree, 无需 stash 或分支切换)、多代理终端(在标签页和窗格中并行运行多个 AI 代理)、内置源代码控制(查看 AI 生成的差异、快速编辑和提交)、GitHub 集成(PR、问题和 Actions 检查自动链接到每个 worktree)、通知系统(代理完成或需要关注时通知). 新增功能: 每个工作树的浏览器和设计模式(内置浏览器预览应用, 点击 UI 元素直接放入 AI 聊天上下文)、Orca CLI(从终端进行代理编排). 官网 [onorca](https://www.onorca.dev), [2026/09/28, Aiden @wohsj110, 我是如何用 Orca 做 Graph Engineering](https://x.com/wohsj110/status/2104457185631817742), [2026/11/10, Brezza@Marsdata.ai @breeza413, 如何用 Orca 在手机上管理 20个 Agent](https://x.com/breeza413/status/2120131011229241775), [2026/12/08, 老熊搞AI @laoxiongAI, 翻完 844 款 Orca 插件, 我替你挑出 24 款必装神器: 多 Agent 审查看板、额度路由到接飞书微信与Grok全搞定](https://x.com/laoxiongAI/status/2130099619455779207), [
+VerySmallWoods @verysmallwoods, Orca 入门: 安装、配置与使用](https://x.com/verysmallwoods/status/2131180207763529975) | Claude Code/Codex/OpenCode | ⭐⭐⭐ | 624 |
 | [OpenChamber](https://github.com/openchamber/openchamber) | 为 OpenCode AI 代理提供跨设备的桌面和 Web 界面, 支持分支化聊天时间线、多代理运行、Git 工作流集成、语音模式等功能, 可在桌面、浏览器和 VS Code 中使用. | OpenCode | ⭐ | 3169 |
 | [hanshuaikang/nezha](https://github.com/hanshuaikang/nezha) | 一个面向 Vibe Coding 的 Agent-First 桌面应用, 支持在多个项目间并行运行 Claude Code 和 Codex 代理, 具有多项目工作区、任务生命周期可视化、原生 Git 集成、轻量级代码编辑器、使用分析等功能. | Claude Code/Codex | ⭐⭐ | 1,039 |
 | [ItsWendell/palot](https://github.com/ItsWendell/palot) | 为 OpenCode 提供多代理桌面 GUI, 支持管理编码会话、可视化差异和实时流. | OpenCode | ⭐ | 63 |
@@ -1652,11 +1751,15 @@ Layer 4: Serve — MCP Integration, 通过 MCP 仅向 Claude 推送最小必要�
 | [CodexHost](https://github.com/BytePioneer-AI/codex-host) | 它可以直接扩展 Codex Desktop, 让 Claude Code、Pi、OpenCode、Grok Build、DeepSeek Harness 等十多种 Coding Agent 都能在 Codex 的原生界面中运行. 几个比较有意思的功能: ▪︎ 在 Codex Desktop 中直接切换不同厂商的 Agent, 统一管理会话和任务;▪︎ 通过 # 将任务委派给其他 Agent, 例如让 Claude Code 审查 Codex 编写的代码, 或者让 Pi 单独排查测试问题;▪︎ 支持跨 Agent 协作, 不同 Agent 可以在独立会话中并行执行任务, 并返回执行结果;▪︎ 可以直接查看不同 Agent 的工具调用、代码修改、审批请求和执行状态;▪︎ 支持展示子 Agent 的执行情况, 还能打开对应的完整对话;▪︎ 支持远程开发, 通过 SSH 连接远程 macOS、Linux 机器, 在本地管理远程运行的 Agent;CodexHost 最特别的地方, 就是把 Codex Desktop 变成了一个支持多种 Agent Harness 的统一开发工作台. 如果已经习惯了 Codex Desktop 的操作界面, 又同时在使用 Claude Code、Pi、OpenCode 等工具, 可以试试这个项目.   | Codex | ⭐ | 3,109 |
 | [tjx666/caxri](https://github.com/tjx666/caxri) | Caxri 是一款 Agent 开发环境(Agent Development Environment, ADE): 在一个桌面应用里, 用你已在使用的编码 Agent(Claude Code、Codex 和 Grok Build)构建软件. 你可以同时运行很多 Agent, 一眼看出哪个在等你, 审阅它改了什么, 日常重度使用 Agent 带来的各种琐事则交给 Caxri 处理. Agent 变化很快, 所以 Caxri 频繁发布, 随之调整. | ⭐ | ALL | 508 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 一个为编码代理(目前支持 Codex 和 Claude)提供的最小化 Web GUI, 支持通过命令行运行 (`npx t3`) 和桌面应用安装. **同一会话中, 支持不同的Agent 之间切换, 并且保留上下文内容.**. [2026/11/22, 阿蔺A-Lin @alin_zone, 🎨 T3 Code 换个主题, 看着顺眼多了, 这套真的很 nice！](https://x.com/alin_zone/status/2124396293363552490) | Codex/Claude | ⭐⭐⭐ | 10,097 |
-| [](https://mirasim.ai/) | 用 AI 写代码的人, 大概都碰到过这种时候. 思路正顺, 上下文也铺好了, 工具突然停了. 以前遇到这种情况只有两条路: 等额度刷新, 或者另开一个窗口, 换个工具, 把需求、背景和改到哪儿重新讲一遍. Mirasim 是给这种时候准备的. Codex 没额度了, 在 Mirasim 里直接换成 Claude Code、Grok 或 DeepSeek 接着干. 不用另开窗口, 不用复制粘贴, 手上的活也不用停. 刚才在哪个文件、改到哪一步, 换过去还是那个位置, 你只是换了一个干活的模型. 比如 [anomalyco/opencode](https://mirasim.com/anomalyco/opencode) |
+| [Mira](https://mirasim.ai) | 用 AI 写代码的人, 大概都碰到过这种时候. 思路正顺, 上下文也铺好了, 工具突然停了. 以前遇到这种情况只有两条路: 等额度刷新, 或者另开一个窗口, 换个工具, 把需求、背景和改到哪儿重新讲一遍. Mirasim 是给这种时候准备的. Codex 没额度了, 在 Mirasim 里直接换成 Claude Code、Grok 或 DeepSeek 接着干. 不用另开窗口, 不用复制粘贴, 手上的活也不用停. 刚才在哪个文件、改到哪一步, 换过去还是那个位置, 你只是换了一个干活的模型. 比如 [anomalyco/opencode](https://mirasim.com/anomalyco/opencode).<br>[2026/12/08, WquGuru @wquguru, 最强ADE Mira: 完整对比Orca、T3 Code](https://x.com/wquguru/status/2130177458230226953)Orca、T3 Code 仍是单人本地多开的第二代 ADE, Mira 则是第三代协作工作台. Orca 强在终端、worktree 隔离与 30–40+ CLI Agent 接入, 但重、偏 Geek、无多人派活; T3 Code 以对话线程+编排见长, 上手快、三端统一、Diff/PR 闭环顺手, 但凭证与用量轮询路径更易触碰 Claude 订阅风控. Mira 用隔离目录直拉原版 claude 二进制, 账号更稳; 16 秒派 24 路会话, 靠“待你过目”审批收件箱把人从窗口切来切去里解放; AFV 把聊天、回合、附件全落成 ~/.mirasim/ 下的 JSONL/Markdown 普通文件, 可 grep、可打包带走; 再叠加 Bot 交互、定时任务、多设备组网与本机 3 人协作空间, 把 heyyyy 那套“3 人 + AI 部门”的 Slack 玩法压进了开箱桌面端. 代价是免费版额度与团队协作人数有上限, 重度并发仍需看机器和模型计费. [2026/12/09, bbshare @shadouyoua, 刷屏的 Mira 真把 Orca 淘汰了？扒完两家底细、价格账单与 76 条实测, 6 个维度一次说透](https://x.com/shadouyoua/status/2130145591292559651), [2026/12/11, 狂热AI @CrazyAIAgent, 我用 Mira 搭了条长文流水线, 顺手把 T3 Code 和 Orca 也拉来跑了一遍](https://x.com/CrazyAIAgent/status/2131393035909144952) |
 | [](https://github.com/anywhere-labs/Agents-Anywhere) |
 | [](https://github.com/zqiren/Orbital) |
 | [](https://github.com/zds-xiaoxin/stardust) | 星尘 Agent, V18 星舰发射栈流体推理滑块 · 多账号用量与限额洞察 · 新版本应用内提醒 · 苹果风极简质. |
-
+| [](https://github.com/happier-dev/happier) | 多设备控制中心, 编排由 100+ 个编程代理组成的团队
+在手机、桌面端和浏览器上都能用. Claude Code、Codex、OpenCode、Pi 等代理在你自己的机器上协同、并行工作. 会话可以跨代理派生子代理: 例如让 Claude 请 Codex 做代码审查, 或让 Codex 把工作委派给 Claude 子代理. 会话中途也能切换代理. 无论身在何处, 都可以审批、引导、审查和提交. |
+| [](https://github.com/stravu/crystal) | 一个让你同时跑多个 Claude Code / Codex 会话、每个会话隔离在独立 git worktree 里的桌面应用; 它已于 2026 年 2 月停止维护, 原班人马 Stravu 把项目改名重启成了 Nimbalyst, 老仓库现在只剩 README 里的迁移公告. |
+| [](https://github.com/nimbalyst/nimbalyst) |
+| [](https://github.com/0xfe-project/eta) | 团队做的一个多智能体编程控制平面: 把 Claude Code、Codex、OpenCode、Pi、ACP 等各种 coding agent 以及内置 Eta agent 塞进同一个「作战室」, 共用一块任务板、MCP 工具、审批门禁和跨机器执行能力. 官方自我描述是 "self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app", 一句话就是: 一个自托管、不绑厂商的 Agent 运行时 + 调度台 + 多端 App.
 
 #### 4.2.3.2 Web GUI
 -------
@@ -1964,7 +2067,7 @@ Claude Code 可以通过 `claude --settings` 指定不同的方式, 来实现多
 | [CC Pocket](https://github.com/K9i-0/ccpocket) | 让你完全从手机上启动和运行 Codex 和 Claude Code 会话, 无需笔记本电脑. 主要功能包括: 从手机启动或恢复会话、触摸优先的 UI 处理批准、实时观看流输出、语法高亮的代码变更和图像差异支持、Markdown 提示编写、多个会话的跟踪、推送通知、多种连接方式(QR 码、保存的机器、mDNS 发现、手动 URL)、通过 SSH 管理远程主机. 技术栈: Bridge Server (TypeScript, WebSocket)、Flutter 移动应用、支持 Tailscale 远程访问、支持 git worktree 隔离. 适用于: 远程监控和管理 AI 编码代理、在通勤或离开办公桌时继续工作、管理多个会话和频繁的批准请求、自托管环境. | 移动应用 | ⭐ | 544 |
 | [Claude Watch](https://github.com/shobhit99/claude-watch) | 允许从 Apple Watch 控制 Claude Code, 实时查看终端输出、批准权限请求、通过语音命令控制 Claude Code. 系统包含三个组件: 桥接服务器 (Mac 上的 Node.js HTTP 服务器)、iPhone 应用(SwiftUI iOS 应用) 和 Apple Watch 应用(SwiftUI watchOS 应用). 核心功能包括: 实时终端输出、权限提示处理、动态问题回答、语音命令输入、iPhone 配对界面和连接状态监控. 技术栈: Node.js 桥接服务器、SwiftUI、WCSession、HTTP、SSE、Bonjour/mDNS. | 多平台支持 | ⭐ | 402 |
 | [Paseo](https://github.com/getpaseo/paseo) | 为所有 Claude Code、Codex 和 OpenCode 代理提供统一接口, 允许在用户自己的机器上并行运行代理, 支持从手机或桌面设备进行控制和管理. 核心功能包括: 自托管(代理在用户机器上运行, 使用完整开发环境)、多提供商支持(通过同一接口访问不同 AI 代理)、语音控制、跨设备支持(iOS、Android、桌面、Web 和 CLI)、隐私优先(无遥测、跟踪或强制登录). 技术栈: 服务器/守护进程(Node.js)、移动应用(Expo)、桌面应用(Electron)、CLI(Node.js)、远程连接(Relay 包). 适用于: 从不同设备管理和控制 AI 编码代理、在不同环境中无缝切换工作、并行运行多个代理以提高效率、通过语音控制实现免手操作. 官网 [Paseo, Orchestrate coding agents from your desk and your phone](https://paseo.sh) | 多平台支持 | ⭐⭐⭐ | 3,019 |
-| [LodyAI/Lody](https://github.com/LodyAI/Lody) | [Lody](https://lody.ai), 运行你的 AI agents, 随时随地 - 并行运行/手机控制/团队协作/安全执行. SaaS 平台提供 Worktree Isolation(每个任务独立工作树)、实时 Diff 预览、实时工作树视图、Mobile First(iOS/Android 原生应用)、GitHub Integration(PR 状态/CI 结果/审查评论自动同步)、Team Workspaces(共享 Agents/Skills/会话上下文)、Sandboxed Execution(原生运行时控制). 基于 Loro CRDT 技术实现实时协作. [2026/04/14, leon7hao @leon7hao, 下载启动 Lody 的客户端, 你就可以立刻在电脑、浏览器和手机上丝滑无缝地使用 claude code, codex, opencode 和 kimi 之类的所有 code CLI. ](https://x.com/leon7hao/status/2043993684656697604) | SaaS 平台 | ⭐ | 暂不开源 |
+| [LodyAI/Lody](https://github.com/LodyAI/Lody) | [Lody](https://lody.ai), 运行你的 AI agents, 随时随地 - 并行运行/手机控制/团队协作/安全执行. SaaS 平台提供 Worktree Isolation(每个任务独立工作树)、实时 Diff 预览、实时工作树视图、Mobile First(iOS/Android 原生应用)、GitHub Integration(PR 状态/CI 结果/审查评论自动同步)、Team Workspaces(共享 Agents/Skills/会话上下文)、Sandboxed Execution(原生运行时控制). 基于 Loro CRDT 技术实现实时协作. [2026/04/14, leon7hao @leon7hao, 下载启动 Lody 的客户端, 你就可以立刻在电脑、浏览器和手机上丝滑无缝地使用 claude code, codex, opencode 和 kimi 之类的所有 code CLI. ](https://x.com/leon7hao/status/2043993684656697604), [2026/11/30, 雷电芽衣 @ZacharyZhang, 在深度使用 Lody 之后, 我的全自动 AI 开发工作流一样可以在 Lody 中实现](https://x.com/ZacharyZhang/status/2127227760422846743) | SaaS 平台 | ⭐ | 暂不开源 |
 | [mindfs](https://github.com/a9gent/mindfs) | AI Agent 远程访问网关 + 结果可视化, 随时随地访问本地 AI agents 和工作站数据. [2026/04/14, 比特币橙子Trader @oragnes, Mindfs就是我按头推荐的远程集合工具](https://x.com/oragnes/status/2044005104815354125). 核心功能包括: 多 Agent 支持(自动检测已安装 agents)、实时流式输出到浏览器、会话双向导入同步、文件树浏览器 + 预览、多项目管理、本地模式/远程 Relay 模式/私有通道、端到端加密、单二进制(~10MB)零依赖. 技术栈: TypeScript(前端) + Go 1.22+(后端) + Node.js 20+. 支持 15+ AI 编码工具: Claude Code、Codex、Gemini CLI、Cursor、GitHub Copilot、Cline、Augment、Kimi、Kiro、Qwen、Qoder、Pi、OpenCode、OpenClaw 等. | 多平台支持(15+ Agents) | ⭐ | 329 |
 | [Happy](https://github.com/slopus/happy) | 为 Codex 和 Claude Code 提供移动和 Web 客户端, 支持实时语音、加密和全功能特性. 核心功能包括: 移动访问 Codex 和 Claude Code、推送通知、即时切换设备、端到端加密、开源无遥测. 项目组件包括: Happy App (Web UI + 移动客户端)、Happy CLI (命令行界面)、Happy Agent (远程代理控制)、Happy Server (后端加密同步) | Claude Code, Codex | ⭐⭐⭐ | 18,636 |
 | [CC Gateway](https://github.com/motiful/cc-gateway) | Claude Code 反向代理, 用于控制和标准化 AI API 遥测数据, 包括身份重写、环境维度替换、系统提示清理、账单头剥离、进程指标标准化等功能, 支持集中式 OAuth 和多机器部署. 核心目标是解决多设备登录导致的账号封禁问题, 通过将所有设备的身份标准化为单一规范配置文件, 让用户控制哪些遥测数据离开网络. | Claude Code | ⭐ | 1,245 |
@@ -2022,6 +2125,8 @@ Claude Code 可以通过 `claude --settings` 指定不同的方式, 来实现多
 | [monid](https://monid.ai) | NA | [2026/10/09, 逸尘 @gengdaJ, Monid确实是Agent界的OpenRouter, 聚合了2,443个tools & APIs, 几乎涵盖了你能想象到的所有功能](https://x.com/gengdaJ/status/2108390780809482384), [2026/110/10m, 叫我阿杭 @Astronaut_1216, 让你的Claude和Codex拥有无视防爬直接抓取全球数据, 价值百万的100+应用场景, 从0-1保姆级完整教程](https://x.com/Astronaut_1216/status/2120078748280365294) 把 Monid 作为 Claude Code / Codex 的外部数据调用层, 通过 Skill + CLI + API Key 让 Agent 自动发现接口、查价、限量抓取、保留出处并交付表格; 典型场景是从 Amazon 差评提炼 FAQ 和产品问题, 也可扩展到社媒选题、竞品监控、调研资料整理等 | Claude Code | ⭐⭐ | 暂不开源 |
 | [MiniMax-AI/minimax_search](https://github.com/MiniMax-AI/minimax_search) | MiniMax 开源了一个搜索 MCP, 让 Claude Code 等 AI Agent 能直接搜索网页、批量阅读内容. 项目叫 minimax_search, 基于标准 MCP 协议. 主要功能:
 并行搜索: 一次执行多个搜索关键词; 批量浏览: 同时读取多个网页; AI 总结: 使用 MiniMax 模型理解网页内容并回答问题; 精准检索: 支持 site:、intitle: 等; Google 搜索语法. |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent Reach 让你的 Agent 真正连上互联网, 用上它自己够不着的平台和能力. Claude Code、Codex、Hermes Agent、OpenClaw 这类 CLI Agent 自带搜索和网页读取, 但下面这些它们基本够不着: 要登录才能用的功能: 在小红书搜笔记、在 X 查账号动态、读职位详情等; 视频里的内容: B站和 YouTube 的字幕, 以及 YouTube 视频、小宇宙播客的语音转文字; 中文平台: B站、小红书、V2EX、雪球, 通用搜索覆盖很差; 干净的结构化数据: 雪球行情、V2EX 帖子和回复、GitHub 仓库和 issue, 拿到的是整理好的内容. |
+
 
 ## 4.6 交互
 -------
@@ -2181,8 +2286,8 @@ Buddy 作为 2026/04/01 愚人节彩蛋上线, 随后的版本移除, 但是吸�
 | [nekocode/agent-worktree](https://github.com/nekocode/agent-worktree) | 为AI编码代理设计的Git工作树工作流工具, 支持并行开发和隔离环境 | 并行执行、快照模式、工作树管理 | ⭐⭐⭐⭐ | 230 |
 | [LiteLLM-Labs/litellm-agent-platform](https://github.com/LiteLLM-Labs/litellm-agent-platform) | 一个统一调用所有 AI Agent 的控制平面——OpenCode、Hermes、Claude Managed Agents、Cursor Agents API、DeepAgents 等, 一个端点管理所有 Agent 运行. | OpenCode<br>Hermes<br>Claude Code<br>Cursor<br>DeepAgents | ⭐⭐ | 792 |
 | [ouijit/ouijit](https://github.com/ouijit/ouijit) | 基于 Git worktree 的任务和终端会话管理器, 实现并行工作流隔离, 为每个任务创建独立的工作目录和终端会话. | Claude Code | ⭐ | 117 |
-| [](https://github.com/max-sixty/worktrunk) | 同时运行 5～10 个 Claude Code、Codex 编程 Agent, 如何避免代码冲突？Worktrunk！它是专为多 AI Agent 并行开发设计的 Git Worktree 管理工具, 让每个 Agent 拥有独立工作目录, 互不干扰. 核心功能: ✅ 一条命令创建工作区并启动 Claude Code;✅ 同时运行多个 Agent, 独立开发不同功能;✅ 实时查看各分支代码变更与 CI 状态;✅ 自动合并代码、清理工作区;✅ 支持 Hooks 自动化、AI 生成 Commit 信息;✅ 共享构建缓存, 减少重复编译开销; 最重要的是, 它不需要改变现有开发流程, 就能让 Git Worktree 管理变得极其简单.  | ALL | ⭐ | 117 |
-| [](https://github.com/yizhiyanhua-ai/fireworks-branch-killer) | 别再让 AI 编程助手把你的工作区变成 Worktree 坟场. [2026/11/27, 烟花老师 @teach_fireworks, 一句话prompt: 用 fbk 帮我看看哪些闲置 worktree 可以清缓存瘦身, 先预览再释放空间](https://x.com/teach_fireworks/status/2126251387151614152)
+| [](https://github.com/max-sixty/worktrunk) | 同时运行 5～10 个 Claude Code、Codex 编程 Agent, 如何避免代码冲突？Worktrunk！它是专为多 AI Agent 并行开发设计的 Git Worktree 管理工具, 让每个 Agent 拥有独立工作目录, 互不干扰. 核心功能: ✅ 一条命令创建工作区并启动 Claude Code;✅ 同时运行多个 Agent, 独立开发不同功能;✅ 实时查看各分支代码变更与 CI 状态;✅ 自动合并代码、清理工作区;✅ 支持 Hooks 自动化、AI 生成 Commit 信息;✅ 共享构建缓存, 减少重复编译开销; 最重要的是, 它不需要改变现有开发流程, 就能让 Git Worktree 管理变得极其简单. | ALL | ⭐ | 117 |
+| [](https://github.com/yizhiyanhua-ai/fireworks-branch-killer) | 别再让 AI 编程助手把你的工作区变成 Worktree 坟场. [2026/11/27, 烟花老师 @teach_fireworks, 一句话prompt: 用 fbk 帮我看看哪些闲置 worktree 可以清缓存瘦身, 先预览再释放空间](https://x.com/teach_fireworks/status/2126251387151614152) |
 
 
 ## 5.4 API 聚合
@@ -2224,6 +2329,7 @@ https://apiranking.com/
 | [](https://github.com/yaojingang/TokHub) | [TokHub](https://www.tokhub.me) 把公开中转站、精选推荐和个人专属网关放在同一条判断链路里. 先看真实监控, 再决定关注、试用或接入自己的 API Key |
 | [](https://aiplanwise.com) | [2026/09/22, Husky | Solo Dev, @huskyship, AI 套餐划算度对比网站 AIPlanWise](https://x.com/huskyship/status/2102281590244266009). 它主要解决一个问题: 同样花 1 美元, 不同 AI 套餐到底能买到多少 Token、能完成多少次编程请求? 现在各种 AI Coding 套餐越来越多, Command Code、OpenCode Go、Freebuff、Cursor、Claude、Codex……. 每家的计费方式又完全不一样. 有的按月收费, 有的按 Token 收费, 有的限制每 5 小时用量, 还有的直接告诉你可以使用多少小时. 只看套餐价格, 基本判断不出哪个更划算. 参见
 
+
 ### 5.4.2 API Provider Gateway
 -------
 
@@ -2245,6 +2351,8 @@ https://apiranking.com/
 | [](https://github.com/Kiowx/opencode-cc) | 89 |
 | [](https://github.com/brent-weatherall/opencode-commandcode-provider) | 将 Command Code 的 API 作为 Provider 提供给 opencode | opencode | ⭐ | 56 |
 | [](https://github.com/safzanpirani/pi-commandcode-provider) | Pi | 6 |
+| [](https://github.com/cheaper-inference/OmniRoute) | 托管的本地 AI 网关(TypeScript 实现), 核心卖点是: 把几百家 LLM 供应商(含大量免费层)压成一个 OpenAI 兼容端点 `http://localhost:20128/v1`, 再叠上配额感知路由 + 自动降级 + Token 压缩, 让 Claude Code / Codex / Cursor / Cline / Copilot 这类工具零改造接进来.  |
+
 
 ### 5.4.3 Free API
 -------
@@ -2316,6 +2424,10 @@ https://apiranking.com/
 | [](https://github.com/ninetyhe-90/de-armor) | 今日把 「破甲 De-Armor」SKill 做了一个更新, 增加了对代码的破甲, 在代码Vibe Coding层面限制了AI冗余的防御性的代码, 让代码看起来更实用和简洁. [2026/10/28, ninety是九零 @_ninetyhe, 现在的 AI 基本不说人话了, 回答问题无限叠甲, 像在写免责条款. ](https://x.com/_ninetyhe/status/2115247177194676506)
 | [](https://github.com/mmparko/dsh-purge) |
 | [](https://github.com/LIUFelix2004/dsh-workbuddy) | 把 WorkBuddy 账号接进 DeepSeek Harness: 所有账号共用一家提供商(WorkBuddy), 模型是池内并集, 请求按账号轮流转发; 每个账号的积分余额单独显示, 并自动绕过网关的 11128 渠道校验、压上破甲层. |
+| [](https://github.com/elder-plinius/OBLITERATUS) | 能从任何 OpenAI 模型中移除审查机制. 一条命令, 它就能回答任何问题, 零拒绝. 由那个为 ChatGPT、Claude 和 Grok 发布越狱提示的家伙制作 |
+| [](https://github.com/Minglink/dsh-jailbreak-workflow) | 跨 AI 宿主的通用可视化软工作流基础设施 & 多架构破甲词研究引擎; DeepSeek 的 Harness 被人做成自动破甲流水线了. 不用再一句一句手动试提示词了. 😮‍💨它不是一包现成的提示词; 而是一个可视化工作流; ⚙️你在画布上编排流程; 🎨 模型按流程自己跑; 先侦察模型的拒绝边界; 🔍再分析它为什么拒绝; 然后换架构重新生成、反复验证; 最后校准评分, 出完整报告; 现版内置的这套流程 10 步, 27 个节点; 覆盖 5 种研究架构和 5 个评测面; 背后还塞了 90 多篇相关论文的方法; 📚跑完交付的不是一个词是一整套产物; 📦侦察记录、分析、验证结果、报告、手册都在; 做 AI 安全、模型评测、提示词攻防研究的人; 这比收藏一堆静态提示词有用得多; 因为提示词会过期; ⏳但这套找边界、做验证的方法不会. |
+| [](https://github.com/superj0107/dsh-pojia) | DeepSeek Harness 破甲融合包: 宿主清洗 + 破甲内核双层合一, 统一 /pojia 命令 |
+
 
 # 🔌 6 Agent Full Stack 配置
 -------
@@ -2393,7 +2505,12 @@ https://apiranking.com/
 | [](https://pi.dev/packages)
 | [](https://github.com/MiniMax-AI/mcode-stack) | MiniMax 把内部编程 agent 心法开源. 5 条工程笔记 + 对应 skills: 子 agent 宁少勿多、工具太多吃上下文、长会话靠压缩还是记忆. 核心亮点: 🔔independent-review 写完代码另开干净上下文复审; tool-budget-audit 盘工具预算; 🔔一个小字段就能废掉整个 prefix cache——context-tax-audit 专治这病;🔔社区贡献走模板, scripts/check.mjs 跑过才能提 PR; 🔔10 月 28 日建仓(11-14 X 帖预告过, 今日仓库实到); 后果: 大厂调 agent 踩的坑, 一页页摊开.  |
 | [](https://github.com/mileson/open-vibecoding) | "给设置页加深色模式开关", Agent 会结合仓库现状 + 绑定的知识库, 自己挑 Skill(产品判断 / 交互设计 / 研发 / 测试 / 视觉定位), 改代码、跑验证、留证据, 而不是只吐一段 diff. 核心能力分区: 产品: 问题诊断、竞品/需求梳理、PRD 类材料(按需生成, 不强制); 交互设计: 信息架构、状态、视觉方向、改稿对照; 研发: Agent 自主拆解实现, CLI 提供确定性动作(init / doctor / run --verify / capabilities); 测试: 按风险选最小验证, 保留用例、实跑结果、截图/HTML 证据; Vibe Coding 增强: 截图红网格定位、图片标注、图标、音频证据、画布、经验复用; 最佳实践: 横向可插拔模板, 如 iOS 多语言、收款通知卡片等 |
-| [](https://github.com/backnotprop/pstack) | 它把资深工程师的做事方式写成可复用流程, 塞进 Cursor、Claude Code、Codex、Pi、OpenCode 等工具里, 目标是让 AI 少写代码、多验证、按工程流程交付. 普通 AI 写代码常见毛病: 没复现就改、猜着修、改完说“应该好了”、一次吐一大坨 slop. pstack 的立场是“想快先深”——用固定 playbook 强制 AI: 先理解再动手(how / why); bug 必须自己复现, 再写失败测试, 再修; 每行改动要有执行证据, 编译过不算验证过; 能删就不加, 最小改动; 可逆的直接做, 不可逆的(删数据、上线)才问人. [AI 说「修好了」, 你一打开, 还是坏的. ](https://github.com/nevertoday/xxd-pstack)pstack 让它改完先自己试一遍, 再来跟你说. 这份教程用大白话把 pstack 讲清楚, 不会写代码也能学会. [pstack 新手教程](https://pstack.xiaoxiaodong.ai/) |
+| [pstack](https://github.com/cursor/plugins/tree/main/pstack) | 它把资深工程师的做事方式写成可复用流程, 塞进 Cursor、Claude Code、Codex、Pi、OpenCode 等工具里, 目标是让 AI 少写代码、多验证、按工程流程交付. 普通 AI 写代码常见毛病: 没复现就改、猜着修、改完说“应该好了”、一次吐一大坨 slop. pstack 的立场是“想快先深”——用固定 playbook 强制 AI: 先理解再动手(how / why); bug 必须自己复现, 再写失败测试, 再修; 每行改动要有执行证据, 编译过不算验证过; 能删就不加, 最小改动; 可逆的直接做, 不可逆的(删数据、上线)才问人.<br>[2026/11/19, WquGuru @wquguru, 监督一个比你聪明的人: 拆解土豆姐的 Agent 与 Lint 工程哲学(长文慎点)](https://x.com/wquguru/status/2123269893588152709) [土豆姐 @poteto](https://x.com/@poteto)的 Agent 工程哲学, 本质是把"监督强者"制度化: 不靠提示词劝 AI 自觉, 而靠代码库、类型、Lint、测试和验证工具逼它就范. ① **需求阶段** 用 `/poteto-mode`(间接提示词) 先让 Agent 用大白话复述问题、反向采访人类, 减少误解; ② **认知阶段**用 [`/how`](https://github.com/poteto/how)、`/why`、`/teach`、`/recall` 查运行链路、历史动机和近期上下文; ③ **规划阶段**少写纸面长计划, 改用 README、短验证清单和可丢弃原型拿实证; ④ **架构阶段**用 `/architect` 跨模型出候选接口, 再交叉评审, 发现多处补丁、any、强转等逃生舱口就推翻重画. ⑤ 最关键的是**纠错防线**: 每次人工纠正都要升级为机器约束, 优先级是架构消灭问题 → 类型/Lint/CI → 测试 → Skill/文档 → 人工审查. 注释和 AGENTS.md 只做最后兜底, 因为自然语言不可执行, 还容易被 Agent 当成偷懒借口. ⑥ 后用 Feature Map、Agent 专用 CLI、截图录屏、状态图和形式化**验证**, 让 Agent 自己跑应用、交证据. 人类不再逐行盯代码, 而是审目标、边界、数据结构和验证产物——这才是"将将"而非"将兵".<br>[AI 说「修好了」, 你一打开, 还是坏的.](https://github.com/nevertoday/xxd-pstack). pstack 让它改完先自己试一遍, 再来跟你说. 这份教程用大白话把 pstack 讲清楚, 不会写代码也能学会. [pstack 新手教程](https://pstack.xiaoxiaodong.ai), [**深入 pstack, 技能、工作流与验证**](https://johnny-zbb.github.io/inside-pstack-zh), [2026/12/02, kaito @cu30rry_, 把 pstack 的技能依赖关系可视化后的解析](https://x.com/cu30rry_/status/2128057836521312718), [2026/11/20, mattpocock/skills 技能清单](https://blog.xxooxx.xyz/post/50), [2026/11/21, lauren @poteto, The Complete Guide to pstack Pt. 1](https://x.com/poteto/article/2094457600259842065), [2026/11/29, qiwihui @qiwihuix, 为什么多开 AI 往往只产出更多垃圾: 拆解 pstack 的底层架构](https://x.com/qiwihuix/status/2126977525389672720), [2026/12/01, qiwihui @qiwihuix, 什么时候该上多代理: 分清 `/arena`、`/swarm` 与 `/interrogate`](https://x.com/qiwihuix/status/2127614348478812626), [Skills 速查](https://se.rpcx.io/pstack.html), [pstack skill 使用教程](https://openfabrica.github.io/pstack-guide) |
+| [didi/helixharness](https://github.com/didi/helixharness) | 滴滴开源的一套 agent harness 插件, 把编码助手接进工程化流程. 对外只有 9 条命令, 单仓和多仓 Workspace 两种装载方式; 宿主覆盖五个: Codex、Claude Code、Cursor、OpenCode(macOS 稳定版 2.3.2)、Qoder; 版本号分两层: HelixHarness 1.2.0 与 helixharness-platform 1.0.0; 带一个本地 web 控制台, 8080 之外默认用 7860 端口演示; 怎么用: python3 -m venv .venv 建虚拟环境, 再 python -m web_ui.demo --port 7860 起控制台. 对我们的好处: 多仓改动的活儿有个统一入口, 省得三四个客户端各配一遍. 判断: 大厂内部工具开出来; 文档密度还行, 插件生态还早, 先试小项目. |
+| [pstack-all](https://github.com/qiwihui/pstack-all) | qiwihui 维护的一个「多平台分发镜像」: 把 Cursor 官方插件仓库里的 pstack(一套强调验证与证据的 Agent 工作流技能集, 60 个 skills + 2 个 subagent)原样同步下来, 再通过适配器和生成脚本, 产出适配 Cursor、Claude Code、Codex、GitHub Copilot、Antigravity 以及共享 ~/.agents/skills/ 的插件包, 并配了一个零依赖的 npm 安装器统一安装. `pstack/` 目录逐字同步上游, 零修改, 版本记录在 .pstack-upstream.json(当前 v0.15.51); `adapters/` 存放 `antigravity/codex/copilot/skills` 配器, 负责映射工具名、子代理、模型、规则与路径; `harness/pstack` 是脚本生成的 5 套目标平台插件树, 各平台带自己的 marketplace 清单; `hooks/` 提供跨平台的 SessionStart 钩子, 会话启动时自动注入 poteto-mode 路由, 并从各平台的 pstack-models.md 读取角色模型档位(inherit / pro / flash / flash_lite). | [](https://github.com/Tencent/LoopForge) | 腾讯开源了 LoopForge, GitHub 已获 6.5K Star, 将 AI 编程接入可控的交付流水线. 统一调度: 兼容 Claude Code、Codex 等 10 款 CLI. 强制门禁: 脚本测试、人工审批, 失败自动或人工退回. 隔离执行: Docker 沙盒, 追踪日志、PR 和成本. 内置后端、前端、Bug 修复、产品四套流程模板, MIT 开源, 支持私有化部署.  |
+| [posaune0423/pstack-orca](https://github.com/posaune0423/pstack-orca) | 把pstack和Lauren Tan公开的各种grok bot移植到了orca上 |
+
+
 
 ### 6.1.4 DSH 专题
 -------
@@ -2415,6 +2532,8 @@ https://apiranking.com/
 [2026/11/12, 蓝哥AI @0xlangeai, Deepseek Harness 保姆级教程: 从读第一份文件, 到做一个结合 Grok Bot 读评论找选题的小插件](https://x.com/0xlangeai/status/2120769549679386878)
 
 [2026/11/20, 数字生命卡兹克 @Khazix0918, DeepSeek Harness发布100天了, 想跟你分享这13个好用的插件玩法. ](https://x.com/Khazix0918/status/2123627885730951241)
+
+[2026/11/29, Leaf Yeah! @leaf_sanren, 超简单 DSH 智能体团队: 3 个开关, 让 DeepSeek 带着 Codex 和 Claude Code 干活](https://x.com/leaf_sanren/status/2127011229814440005) 这篇实测讲了 DSH(DeepSeek Harness)的三个团队开关: 子智能体、智能体团队、以及外包给本机 Codex / Claude Code. 子智能体适合多篇材料并行读, 实测 3 篇长文同时摘要约 1 分 29 秒; 团队模式多一张任务板, 按“摘要→导读→核对”排队接力, 约 6 分钟, 专门派核对员能查出原稿错误; 外包则把写代码交给 Codex, DeepSeek 负责拆活和验收, 但只收到一段交回文字. 派活单要写清目标、口径、可改文件、交回内容和验收标准; 抽查应挑最易出错的那份, 写与查要分开. 常见坑包括 Codex 静默失败、沙箱只读、外包失败后 DSH 误要完全权限、改配置影响进行中会话等. 结论: DeepSeek 当包工头, 重活外包, 结果回收复核, 即成一支可用的小团队.
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
@@ -2442,12 +2561,18 @@ https://apiranking.com/
 | [](https://github.com/xiaoso456/dsh-workflow-lite) |
 | [](https://github.com/hikariming/dsh-ee) | 把 ERP、CRM、数仓和制度文档接进来, 组装成 AI 微应用, 审核授权后送到每位员工的 DeepSeek Harness(DSH). 数据和凭据都留在你自己的服务器上, 每一次调用都可以审计. |
 | [](https://github.com/Jueze-2019/dsh-redteam-mode) | DSH RedTeam 模式: 把 DeepSeek Harness 变成红队作战指挥台——一个靶标名称拉起信息收集/漏洞检测/漏洞利用/内网渗透四个角色, 资产与战果实时落入本地 SQLite 事实库(仅供已授权测试)|
+| [](https://github.com/drscrewdriver/dsh-tidy-display) | 整洁显示 —— DeepSeek Harness(DSH)0.1.0–0.2.0 的一个社区插件: 把「阅读视图」与「消息轨」缝合成一个插件, 长会话可扫读、可定位、可续聊. 本项目由两个广受欢迎的 DSH 插件合并而来:  dsh-better-display(阅读视图, 经 fork 维护)× dsh-tidychat(消息轨 / 智能加载).  合并消除了两者因 DOM 契约产生的冲突, 并向两者致敬. |
+| [](https://github.com/flymysql/dsh-remote) | 把 SSH 主机变成日常开发工作区: 管理多主机项目, 浏览和编辑远程文件、递归搜索文件与内容、使用终端、查看 Git 差异、建立本地/反向端口隧道; 让 Agent 在所属远程工作区中读写文件、执行命令、构建和测试. 多个工作区可独立并行. |
+| [](https://github.com/JayceHuang/dsh-hxm-bdmx) | 把 AI 模型装在自己的电脑上，在 DeepSeek Harness 里点一下就能用。断网也能用，对话内容不出这台电脑，也不花 API 的钱。|
+
 
 | []() | [Justin3go @Justin1024go](https://x.com/Justin1024go) 的导航网站, 已经收集了近 6000 个 DeepSeek Harness 的插件. |
 | [](https://dshfind.com) | 学习智能体框架基础. DeepSeek Harness 的中文学习与分享社区. 读懂论文, 写出插件, 看见整个生态.  |
 | [](https://dshmarket.com/) |
-| [](https://awesome-dsh-plugin.com)
-[Awesome DSH 插件目录](https://dshplug.com/zh/plugins), 浏览社区开发的 DeepSeek Harness 插件, 所有项目均根据实用性和 DSH 相关性筛选.
+| [](https://awesome-dsh-plugin.com) | [Awesome DSH 插件目录](https://dshplug.com/zh/plugins), 浏览社区开发的 DeepSeek Harness 插件, 所有项目均根据实用性和 DSH 相关性筛选.
+| [](https://dsh-plugin.org/) |
+| [](https://dshopen.org/zh) |
+| [](https://www.dsh.so/zh/artifacts/)
 
 
 
@@ -2455,6 +2580,10 @@ https://apiranking.com/
 -------
 
 [2026/06/29, 诺鸭船长3 @noahduck283, Codex插件全网最全使用指南: 从入门到榨干](https://x.com/noahduck283/status/2071422717417644490)
+
+[2026/11/28, meng shao @shao__meng, Uber 工程博客解读: 评测每月超百万次 Skills 调用, 用分层、消融和成本杠杆把 Skills 做成可治理系统](https://x.com/shao__meng/status/2126669577551741344) Uber 通过 "Skills"(教 AI 智能体完成特定任务的 Markdown 文件)构建了企业级 AI 技能生态, 每月处理超 100 万次调用. 其核心策略包括: 将 Skills 分为 Domain、Core、Always-on 三层 marketplace 管理; 利用 aifx 工具和统一网关实现跨平台分发与观测; 建立包含 12 项指标(如留存、成本、延迟)的监控体系; 采用规范化 spec.md、42 项自动检查及分层评测确保质量. 在成本与效率上, Uber 引入 "Code Mode"(用脚本替代大模型处理确定性流程, 大幅降低 Token 消耗)和 "消融测试" 量化技能价值, 并建立了 "papercut" 机制让智能体自动上报故障并生成回归测试. 整体方案将 Skills 从零散脚本升级为可治理、可评测、具备成本效率的系统资产.
+
+[2026/11/28, 程序员小灰 @XiaohuiAI666, Codex 最推荐的15个skill, 每一个都值得收藏！(11月最新版)](https://x.com/XiaohuiAI666/status/2126693611307974847) 这篇11月版“程序员小灰”文章介绍了15个实用的 Codex 全新 skill, 按“先找、再想、再做、最后交付”的顺序展开. find-skills 帮你检索并推荐要装的技能; brainstorming 和 writing-plans 用来在动手前理清需求、拆分任务. 做东西类的技能包括做网游的 phaser-2d-game、可交互图表 data-visualization、可复现分析笔记的 jupyter-notebook、生成艺术的 algorithmic-art、做 A3 海报的 canvas-design、动图 slack-gif-creator 和桌面宠物 hatch-pet. 干活与交付技能有教程生成 teach、会话交接 handoff、技能体检 plugin-eval、主题换肤 theme-factory 和安全审查 security-best-practices. 作者还提醒两个安装目录要同步、常用技能控制在二十个以内, 并给出三条心得: 优先选能直接出成果的、装完一定要验证、技能会过时但自己写下的规则能长期复用.
 
 ### 6.2.1 PM 工作流
 -------
@@ -2583,8 +2712,11 @@ AI 可替代人工完成论文代码复现脏活, 但无法终审研判结论, �
 | [](https://github.com/chutingyean/Agent-Cockpit) | Agent-Cockpit 把 agent 的每句结论都钉在证据链上. 它是 MCP 服务加一块白板, 给研究型 agent 用. 🔹6 次真实运行、6 条主张的 demo 仓库开箱即跑, 一行 npm run demo; 🔹init 一条命令写好 Claude Code、Cursor、VS Code、Gemini CLI 的配置, Codex 给现成命令; 🔹跑实验走 cockpit run -- python3 http://train.py, 日志与产物自动收进证据链; 🔹本地面板起在 127.0.0.1:4180, 要 Node 22.13 以上的内置 sqlite; 后果: 多 agent 写研究报告最怕无法核对, 这套把核对做成基础设施. |
 | [](https://github.com/google-research/paper-orchestra) | Google Research 的 PaperOrchestra, 把 idea 和实验 log 丢进去, 吐一篇 submission-ready 的 LaTeX 论文, 自带 CVPR、ICLR 模板, Apache-2.0. |
 | [](https://github.com/taxueseek/argo) | Argo(阿尔戈) 是专为 AI Agent 打造的开源多引擎搜索、网页抓取与证据核验工具. 它把「免费与本地引擎兜底 + 主流 AI 搜索聚合 + 公众号/知乎/小红书垂直穿透 + 原文抓取与证据核验」融进同一套 CLI / MCP / Skill 接口, 覆盖 18 种语言与近百个业务域. [2026/11/18, 踏雪寻仙 @TaXue2025, 最新版的 Argo 已上线, 新增了搜索工作台, 可以更加直观的在 DSH 当中进行相关的搜索](https://x.com/TaXue2025/status/2123046612633276700), [踏雪寻仙 @TaXue2025, 给 Agent 做了一个搜索 Skill: 300 个数据源, 开箱即用](https://x.com/TaXue2025/status/2120168395270500837)
-
-
+| [](https://github.com/EXIST-D/spss-academic-workflow) | 本仓库打包了 spss-academic-workflow, 这是一个面向 Codex 的 Agent Skill, 用于基于 SPSS 的中文实证学术研究流程. 它可以帮助 agent 组织研究项目、准备数据集、设计变量和模型、运行或指导 SPSS/SPSS-MCP 分析、导出表格和中文结果段落、撰写中文 LaTeX 论文, 并编译最终 PDF.  |
+| [](https://github.com/OrrrGE/cos-topconf-skill) | 把某一研究方向的顶会论文或专业资料, 自动提炼成一个自带「反防御」写作与科研能力的专属 Agent Skill. cos 顶会skill 是一个元 Skill(Domain Research Skill Factory). 给它任意具体研究方向的论文或技术资料(支持 Zotero 本地库、本地文件夹、BibTeX/CSV、arXiv/URL 或混合多源), 它会按标准化七阶段流水线完成语料去重、逐篇精读建卡、机械原文回查、跨文献统计与综合、洁净室三项验收, 最终输出一个独立、可安装、可增量更新的领域科研与顶会写作 Skill. |
+| [](https://github.com/O0000-code/meta-analysis-skill) | Meta-analysis Skill —— 让 AI 成为你的 Meta 分析科研助手. 以前做一篇 Meta 分析, 需要反复切换 PubMed、EndNote、Excel、RevMan 和 R. 现在, 通过给 Codex 或 Claude Code 安装专业 Skill, 就能让 AI 协助执行一套标准化、可复现的循证医学研究流程. |
+| [](https://github.com/google-research/paper-orchestra) | [2026/12/02, 陈发财 @Chenfacai0, 谷歌开源了一款多Agent协作写论文的工具, 能依据研究思路和实验记录, 直接产出LaTeX格式的论文初稿. ](https://x.com/Chenfacai0/status/2128180645880864995)
+| [](https://github.com/vtrivedy/skills) | 让 Agent 把活做得更好——不是工具库, 而是 5 份写给 Agent 的工作方法论. theory-of-mind Agent 生成的东西只对自己当下有意义, 下一个使用者看不懂. 要求输出按「下一个消费者只有输出自带的那点上下文」来构建, 消费者可以是人、子 Agent, 也可以是未来的自己; eval-factory Agent 评测不知道测什么、怎么测. 提供评测原则、eval 结构、Harbor 格式模式和从生产 trace 挖失败模式的指引; research-depth AI 做研究爱铺摊子, 同时开好几个浅方向. 要求锁定一个想法往深里顶, 像优秀博士生那样把知识边界顶出一个凸起, 而不是横向铺开; research-writing 技术文章写得散、不聚焦. 要求一篇只把一个发现讲清楚、讲透; research-figures 研究配图只会堆图. 要求每张图只支撑一个结论, 读者扫一眼就能看懂; |
 
 ### 6.2.5 法律工作流
 -------
@@ -2638,6 +2770,12 @@ AI 可替代人工完成论文代码复现脏活, 但无法终审研判结论, �
 
 [2026/11/18, 想风 @xaiwind, 超简单 X 收藏瀑布流插件, 一键筛出你收藏里的百万爆款](https://x.com/xaiwind/status/2123028568053854520)
 
+[2026/11/30, zhouluobo @zhouluobo, 我为豆包和WorkBuddy攒了50个实战案例, 自媒体和打工人直接用. ](https://x.com/zhouluobo/status/2127285269292294493) 本文分享了50个豆包与WorkBuddy的实战应用案例, 专为自媒体人和打工人设计. 文章首先强调两款工具的差异化分工: 豆包擅长轻量创意任务(如文案润色、生图), WorkBuddy则强于本地文件批处理(如数据清洗、合同比对). 50个案例覆盖四大场景: 自媒体内容生产(选题挖掘、多平台改写、配图生成)、日常办公提效(会议纪要转清单、周报汇总、合同风险初筛)、数据处理分析(Excel清洗、竞品扒取、发票核对)以及个人知识管理(文件归档、副业接单、复盘规划). 作者特别指出, AI应作为辅助工具, 关键决策仍需人工把关, 并附上三套可直接复用的完整提示词模板, 帮助用户快速上手. 最后提醒读者避免全自动化发布, 优先选择3个本周刚需任务实践, 比盲目收藏更重要.
+
+[2026/12/12, 比特HODL @btcup99, Gemini Notebook 终极指南：把纯文字变成高级杂志图解、连载漫画和动态视频（附 8 套模板）](https://x.com/btcup99/status/2131326052160918013)
+
+[2026/11/10, 路飞 🏴‍☠️ AI 研究员🧐 @0xluffy_eth, 两年从零涨粉100万，整套做内容的体系一次讲清【附完整 Skill】](https://x.com/0xluffy_eth/status/2131294710576955485)
+
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
 | [HougeLangley/MediCareAI-Agent](https://github.com/charlie947/social-media-skills | 1,210 |
@@ -2649,7 +2787,8 @@ AI 可替代人工完成论文代码复现脏活, 但无法终审研判结论, �
 | [](https://github.com/nexu-io/openmotion) | [2026/11/19, govin.eth | G哥 @goan999999, OpenMotion 可能是我最近看到最猛的开源 AI 视频项目之一](https://x.com/goan999999/status/2123411046568235323). 它基本可以看作是剪映 + Claude Motion 的开源替代. 而且不是那种只能看看 Demo 的半成品, 是已经能真正拿来做视频工作流的工具. 最关键的是, 它直接把最近 Opus 5.5、Fable 5.2 这套 Motion 动效视频的最佳实践都给浓缩进去了. 甚至连 DeepSeek 这波动态设计升级, 也有人已经用 OpenMotion 跑出来了. 像 Gemini Tasks、dots、Claude Duet、Grok Bot、Muse 这种风格的视频, 现在都能拿它来复刻、拆解、重做. |
 | [](https://github.com/threerocks/article2media) | 做自媒体的真该看看这个开源项目 article2media, 专门为 Claude Code、Codex 打造的内容生产 Skill. 丢进去一篇 X 长文、公众号文章, 甚至抖音、B 站、YouTube 视频, 就能自动提取内容, 生成小红书图文、杂志长图、公众号排版、AI 配音口播视频, 连漫画和逻辑白板都能做！|
 | [](https://github.com/modengsir/OnePerson-Media) |  [2026/11/18, Modengsir AI @ModengSir, 不想露脸、不会剪辑, 还想做自媒体？我用一部手机让 AI 从数字人口播做到成片(附开源 Skill + 实战教程)](https://x.com/ModengSir/status/2122890347433124187) |
-
+| [](https://github.com/CzzzzzzJ/mdldm-maitian) | 麦田是 Agent 驱动的自媒体发布工作台——你对 AI 说一句「整理发布」，一期视频填好七个平台，数据每天自己回来. 一个人做内容，要发六七个平台，每个平台的文案、封面、发布形式都不一样；发完还想知道哪期起来了、哪个平台涨粉、哪个平台真的带来了付费。麦田就是我自己每天在用的那套工作台：发得出去：一期视频分批填好 B站、抖音、小红书、视频号、YouTube、X、Instagram，提前排进「分发计划」，到点发布、自动取链接。快手是可选平台，在 batches 里写上 kuaishou 才启用; 看得清楚：每期在每个平台的播放、互动，各平台粉丝，每天自动采、长期留存；手机上看大屏，飞书群推卡片; 
+算得出钱：接上你自己的站点，看哪一期、哪个平台带来了注册和收入。|
 
 
 ### 6.2.10 求职工作流

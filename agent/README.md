@@ -52,7 +52,9 @@ Reflection: 执行→反思→优化的三步循环, 适合追求高精度的关
 
 [Sixteen levels from writing software to shipping AI systems.](https://ai-engineer-roadmap-2026.vercel.app) 是一个交互式 AI 工程师成长路线图, 部署在 Vercel 上, 主要面向想从普通软件工程转到“AI 应用/LLM 工程”的人. 它更像一张可点击的学习地图, 而不是课程平台或代码仓库. 核心思路是: 2026 年的 AI 工程师大多数不是从零训练大模型, 而是把模型接进真实产品里——做 RAG、Agent、工具调用、评估、安全、部署和成本控制
 
+[2026/12/01, AVB @neural_avb, 发现了一篇很棒的文章, 介绍了各种智能体运行框架、它们的工作原理, 以及搭建一个框架所需的所有组件](https://x.com/neural_avb/status/2127783641787126028), [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
 
+[2026/12/08, 一页繁华 @jiangding01, [译]Anthropic 工程师如何将想法落地为 AI 智能体](https://x.com/jiangding01/status/2130141156914909438) Anthropic前线部署(FDE)团队提出企业把单个AI智能体从想法推上生产环境的5阶段13步闭环: ① 优先级排序, 用技术/商业适配度与开发就绪度两道关筛选场景, 排除更简单方案; ② 调研与设计, 形成智能体需求文档, 设计架构、平台(MCP服务器、运行时)及验收标准; ③ 构建、评测与生产验证, 搭原型、用真实生产快照建黄金评测集、对照评测集反复爬坡调优, 再搭生产环境并进影子模式并行试跑; ④ 正式上线, 凭实测证据走审批签字; ⑤ 持续运维, 分阶段推广、逐步退出人工复核, 定长期负责人盯指标、回归评测与SOP同步. 真正耗时的往往不是写代码, 而是权限、环境、专家时间与验收标准提前锁定.
 
 # Agent CLI
 -------
@@ -130,6 +132,7 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | Claude Code 20260401 代码泄露后, 增长最快的重写版本. | 协作 | ⭐⭐⭐ |
 | [](https://github.com/lsdefine/GenericAgent)
 | [](https://github.com/1jehuang/jcode) | 4,326 |
+| [](https://github.com/netease-youdao/LobsterAI) |
 
 ## DeepSeek 系列
 -------
@@ -224,7 +227,16 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 [2026/07/01, 程序员小灰 @XiaohuiAI666, WorkBuddy 保姆级入门教程(完结篇)](https://x.com/XiaohuiAI666/status/2072156656323232245)
 [2026/07/07, AI搞钱Hacker @gaoqian2580, WorkBuddy进阶玩法](https://x.com/gaoqian2580/status/2074288985325899857)
 [2026/11/25, Cheery @cheery9998, 在小红书刷到一条 5.7 万收藏的 WorkBuddy 入门攻略, 把里面最核心、新手照着做就能立刻见效的部分压缩成了 5 步清单, 分享给大家. ](https://x.com/cheery9998/status/2125477082004091355)
-[2026/11/27, 白骏知识分享 @cj3214567667, 帮你讲清楚, WorkBuddy 和 Codex 的区别在哪](https://x.com/cj3214567667/status/2126134768006054059). 写周报、做 PPT、整理表格、批量处理本地文件，找 WorkBuddy 这类办公智能体更对路。修 Bug、重构、补测试、代码审查、提 PR，那就用 Codex，或者 Claude Code、Cursor 这类编程智能体。真正把它们分开的，还是前面那几条：能自己验证的测试闭环、隔离环境、仓库级上下文、对审查友好的 diff 流程。简易用之前，先看看自己的 IP
+[2026/11/27, 白骏知识分享 @cj3214567667, 帮你讲清楚, WorkBuddy 和 Codex 的区别在哪](https://x.com/cj3214567667/status/2126134768006054059). 写周报、做 PPT、整理表格、批量处理本地文件, 找 WorkBuddy 这类办公智能体更对路. 修 Bug、重构、补测试、代码审查、提 PR, 那就用 Codex, 或者 Claude Code、Cursor 这类编程智能体. 真正把它们分开的, 还是前面那几条: 能自己验证的测试闭环、隔离环境、仓库级上下文、对审查友好的 diff 流程. 建议用之前, 先看看自己的 IP.  查归属、运营商和 ASN, 用 ipinfo.io, 信息很清楚, 还能顺手看出这个 IP 是机房还是住宅.
+查纯净度和风险, ping0.cc 在国内用的人多, 直接给 IP 类型和风控值; scamalytics.com 给 Fraud Score, 分数越低越好.
+查泄露, browserleaks.com 能看 WebRTC、DNS 和浏览器指纹, ipleak.net 看 DNS 和 WebRTC 泄露.
+想知道 Cloudflare 眼里的自己是谁, 访问 cloudflare.com/cdn-cgi/trace, 里面 loc 字段就是它认出的国家或地
+[Leaf Yeah! @leaf_sanren, 万字长文｜超详细 WorkBuddy 教程, 从入门到精通(12月最新)](https://x.com/leaf_sanren/status/2127711989682295062) 这篇教程实测了 WorkBuddy(国内版)9 月底到 11 月的 9 项新功能, 并指出新能力大多默认关闭: 浏览器操控、电脑操控、Buddy One 全应用检索、录音纪要、微信派活、定时任务、记忆、多模型和命令行. 实测显示, 浏览器能做的事优先用浏览器操控, 桌面操控更慢且有额外视觉模型计费; Buddy One 可跨腾讯会议、文档、ima 和资料库检索; 录音纪要能交付文件, 但人名、日期需人工复核. 定时任务要在手动跑通后再挂上, 并开启防休眠; 省积分可选便宜模型、经济模式. 作者建议先限定工作区逐步放权, 勤查运行记录与消耗明细.
+
+[2026/11/30, zhouluobo @zhouluobo, 我为豆包和WorkBuddy攒了50个实战案例, 自媒体和打工人直接用.](https://x.com/zhouluobo/status/2127285269292294493)
+[2026/12/03, 白骏知识分享 @cj3214567667, WorkBuddy 新手入门: 一句话就能把会议议程排好, 还自动带上物料清单. 不用再手动整理, 直接描述需求就能出结果. ](https://x.com/cj3214567667/status/2128169166758986138)
+
+[2026/11/25, Adrian Punk @AdrianPunk115, 小豆上手指南: 我押它会成为国内最火的个人 AI 助理](https://x.com/AdrianPunk115/status/2125455364263231657)
 
 | 项目 | 描述 | 支持 | 推荐星级 | Star 数量 |
 |:---:|:----:|:---:|:-------:|:--------:|
@@ -288,7 +300,7 @@ https://github.com/thtskaran/claude-code-analysis/tree/master
 | [](https://github.com/y5ez3g/facadecode) |
 | [0xfe-project/eta](https://github.com/0xfe-project/eta) | 一个跑在你自己机器上的开源多智能体工作台, 核心卖点是“本地主权 + 自带模型账号(BYOK)+ 状态完全可见可改”. 它不是又一个云端 Agent SaaS, 而是把 Claude Code / Codex 那类“助手”搬回你本地, 并且把记忆、提示词、工具、协议全部摊开给你看|
 | [](https://github.com/botiverse/oar) | 前 Kimi 大佬 @xiaoxxchan 参与的开源项目 OAR. 已经被 DeepSeek Harness 用上了   句话: 它让你的产品用同一套代码, 统一调度各种 Coding Agent 我再详细说一下, 它解决了什么问题. 假设你想做一个自己的 AI 编程工具, 让用户自己随便选: 用 Claude Code、Codex, 还是 DSH、甚至是 Pi 等等 |
-
+| | [2026/12/03, meow @meow2149, 微软研究院昨天开源了 Freehand, 一个比 Pi 更极简的 Agent Harness, 对 Agent 开发感兴趣的朋友可以研究一下](https://x.com/meow2149/status/2128180212206911613)
 
 # Design
 -------
@@ -341,6 +353,7 @@ https://github.com/kaushikb11/awesome-llm-agents
     - [Agentic AI Engineering](https://github.com/agenticloops-ai/agentic-ai-engineering), 别再只是阅读智能体了, 开始动手构建它们. [2026/06/14, YuChen 大王 @YuChen, 入门 AI Agent, 这个开源项目值得收藏](https://x.com/YuChen/status/2066114119242244255)
     - [Awesome Agent Evals](https://github.com/benchflow-ai/awesome-evals) 面向 AI 智能体(Agent)评测的精选开源资源合集, 区别于普通链接堆砌式 awesome 仓库: 所有资源人工校验、附带价值注解、淘汰废弃工具, 是 2025–2026 年最系统的 Agent 评估学习资料库, CC0 无版权协议可自由使用. 资源采集方式: 4 层递归论文引用爬虫, 梳理 11.6 万论文学术脉络; 定向挖掘行业专家(Eugene Yan、Han-Chung Lee、Nathan Lambert 等)实战文章; 转录 47 场行业演讲 / 播客, 附带时间戳深度笔记; 分章节查漏补缺、对抗式校验评测方案缺陷. 当前收录 443 + 标注链接、146 份深度研读笔记, 持续更新 2025–2026 最新评测资料(标🆕), 含避坑提示标记⚠️.
     - [claude-code-from-scratch](https://diwang.info/claude-code-from-scratch) 用 ~4300 行代码(TypeScript 和 Python 两个版本分别实现)复现了 Claude Code 的核心架构——Agent Loop、13 个工具(含并行执行 + 流式早期启动)、4 层上下文压缩、语义记忆召回、技能系统、多 Agent、MCP 集成……每一步都对照真实源码讲解它怎么做的 → 我们怎么简化的. 有 13 章内容, 每一章都是一份分步教程, 跟着动手写几千行代码, 快速理解 Claude Code 这样最好用的 coding agent 的精髓.
+    - [](https://github.com/shareAI-lab/learn-claude-code) 作者用纯 Bash 从零搭了一个 mini claude code，不依赖任何框架，模型、工具、循环、上下文管理一层层加上去。· 6 个阶段的图全在 README 里，每一层都对应一段能跑的代码，看完能说清 577 毫秒启动和 46 毫秒启动差在哪儿。· 它解决的是那个最常见的困惑：用了半年 Cursor，还是说不明白 agent 为什么能自己改文件。
 
 2. **进阶学习**:
     - [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents)
